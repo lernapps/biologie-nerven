@@ -201,18 +201,18 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Quelle-offen-Stellen (Gehirn, Rückenmark, Schutz durch Schädel/Wirbelkanal, Reaktionszeit 0,2 s) vor der nächsten Seite belegen (Lernhelfer, Studyflix, DocCheck, Klexikon, deutsche Quelle für Reaktionszeit); Unbelegtes vorsichtiger. Körperumriss mit ebene-nerven früh zeigen (diese oder nächste Seite). Vor der nächsten Seite Fachprüfer nur über die Übungen dieser Seite.
-- [ ] Körperumriss kopieren (Herkunft im Kopf), Ebenen ebene-nerven und ebene-hormone füllen (Fable-Auftrag, Kontrast prüfen), Farben und Pfeilform an den Orchestrator melden
-- [ ] Seite auge: labelled-figure mit 3D-Modell aus BodyParts3D (Auge, vier Drehungen prüfen), Netzhaut 2D, blinder Fleck, Sehfehler, Schutz, Übungen
-- [ ] Seite ohr: Servier-Schema, Schnecke und Gehörknöchelchen (3D oder Fable), Lärmschutz mit Messwerten, Übungen
-- [ ] Kapitel 2: Recap, Seite nervenzelle (Staffellauf, Bau, Hülle) mit Übungen
-- [ ] Kapitel 2: Seite synapse (Schlüssel-Schloss, Botenstoffe, Spalt) mit Übungen
-- [ ] Kapitel 2: Seite sucht (Fall, Belohnungssystem, Hilfen, Bewerten am Fall) mit Übungen
-- [ ] Kapitel 3: Recap, Seite hormone (Telefon/Post, Drüsen, Zielzelle, Körperumriss) mit Übungen
-- [ ] Kapitel 3: Seite blutzuckerregulation (Regelkreis-Thermostat, Blutzuckerkurve) mit Übungen
-- [ ] Kapitel 3: Seite diabetes (Typ 1 und 2, Fall, ohne Schuld) mit Übungen
-- [ ] Kapitel 4: Seite hormon-und-nervensystem (Vergleichstabelle, zwei Wege im Diagramm) mit Übungen
-- [ ] Kapitel 4: Seite stressreaktion (beide Wege, Strategien, Hilfen) mit Übungen
-- [ ] Glossar, Medienübersicht (Nachweise, author, licence), app.yaml, Lizenzdateien (Oliver Jägle, MIT und CC BY-SA 4.0), README
+- [x] Körperumriss kopieren (Herkunft im Kopf), Ebenen ebene-nerven und ebene-hormone füllen (Fable-Auftrag, Kontrast prüfen), Farben und Pfeilform an den Orchestrator melden
+- [x] Seite auge: labelled-figure mit 3D-Modell aus BodyParts3D (Auge, vier Drehungen prüfen), Netzhaut 2D, blinder Fleck, Sehfehler, Schutz, Übungen
+- [x] Seite ohr: Servier-Schema, Schnecke und Gehörknöchelchen (3D oder Fable), Lärmschutz mit Messwerten, Übungen
+- [x] Kapitel 2: Recap, Seite nervenzelle (Staffellauf, Bau, Hülle) mit Übungen
+- [x] Kapitel 2: Seite synapse (Schlüssel-Schloss, Botenstoffe, Spalt) mit Übungen
+- [x] Kapitel 2: Seite sucht (Fall, Belohnungssystem, Hilfen, Bewerten am Fall) mit Übungen
+- [x] Kapitel 3: Recap, Seite hormone (Telefon/Post, Drüsen, Zielzelle, Körperumriss) mit Übungen
+- [x] Kapitel 3: Seite blutzuckerregulation (Regelkreis-Thermostat, Blutzuckerkurve) mit Übungen
+- [x] Kapitel 3: Seite diabetes (Typ 1 und 2, Fall, ohne Schuld) mit Übungen
+- [x] Kapitel 4: Seite hormon-und-nervensystem (Vergleichstabelle, zwei Wege im Diagramm) mit Übungen
+- [x] Kapitel 4: Seite stressreaktion (beide Wege, Strategien, Hilfen) mit Übungen
+- [x] Glossar, Medienübersicht (Nachweise, author, licence), app.yaml, Lizenzdateien (Oliver Jägle, MIT und CC BY-SA 4.0), README
 - [ ] Beide Prüfer (Lernende und Fachprüfer) über die ganze App mit Nachträgen 4 und 7; Skripte prüfen alle Antworten jeder Übung
 <!-- tasks: pages (13 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
