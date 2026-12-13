@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: plan
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -130,8 +130,9 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja. Zwei getrennte Ebenen ebene-nerven (Linie #3d4a5c, Füllung #d5dbe5, Muster Linie mit Knoten) und ebene-hormone (Oliv/Gelb mit Tropfen, #6b5a00). Ohr: Servier 2D plus Fable-3D der Mittel- und Innenohr-Teile, NIH 3D vorher prüfen. Signalpfeil Nerv gestrichelt #3d4a5c, Hormonpfeil Strich-Punkt #6b5a00. Beim Bauen prüfen, ob zwei der 13 Seiten zusammengehören.
 
 ### Content method
 
@@ -151,9 +152,9 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 - Bewerten am Fall: `sucht`, `diabetes`, `stressreaktion`: Fall und Urteil, geprüft werden die Gründe (Fakt oder Wertung); keine Frage nach eigenem Konsum oder eigener Krankheit.
 - Vergleichen: `table` mit 3 Spalten und `matching` Nerv/Hormon an Fällen.
 
-**Wiederkehrende Bilder:** (1) Signalweg-Diagramm, (2) Körperumriss mit `ebene-nerven` (Gehirn, Rückenmark, Nerven) und neuer Ebene `ebene-hormone` (Drüsen). Farben als Vorschlag, im Code auf Kontrast prüfen: Nerven Linie #1b6b3a, Füllung #bfe6c8, Muster dünne Linien mit Knoten; Hormone Linie #6b5a00, Füllung #f4e88a, Muster Tropfen (Ring mit Punkt). Signalpfeil Nerv: gestrichelt, #1b6b3a; Hormonpfeil: Strich-Punkt, #6b5a00; Spitze und Strichstärke wie die Stoffpfeile aus #405.
+**Wiederkehrende Bilder:** (1) Signalweg-Diagramm, (2) Körperumriss mit `ebene-nerven` (Gehirn, Rückenmark, Nerven) und neuer Ebene `ebene-hormone` (Drüsen). Farben als Vorschlag, im Code auf Kontrast prüfen: Nerven (Orchestrator, Grün ist an ebene-abwehr vergeben) Linie #3d4a5c, Füllung #d5dbe5, Muster Linie mit Knoten; Hormone Linie #6b5a00, Füllung #f4e88a, Muster Tropfen (Ring mit Punkt). Signalpfeil Nerv: gestrichelt, #3d4a5c; Hormonpfeil: Strich-Punkt, #6b5a00; Spitze und Strichstärke wie die Stoffpfeile aus #405.
 
-**Bilder (Stand `bilderliste.md`):** Auge: Commons „Auge (schematisch)“, deutsch, CC BY-SA 3.0 (Gegenprüfung auf Commons offen); Netzhaut: Servier retine_20 (CC BY 4.0); Ohr: Servier Oreille; Nervenzelle: Servier neurone01; Synapse: Servier synapse_04 und Commons (gemeinfrei); Hormondrüsen: Commons Endocrine (CC BY-SA 4.0); Langerhans-Inseln: Servier; Gehirn: Servier cerveau_zones2 und cerveau_06. 3D aus BodyParts3D (CC BY 4.0): Auge (Hornhaut FJ1340, Linse FJ1356, Glaskörper FJ1382, Sehnerv FJ1364/FJ1819), Gehirn (Großhirn, Kleinhirn FJ1781/FJ1830, Hirnstamm, Hypophyse FJ1796). Die Netzhaut fehlt als eigenes Teil: 2D daneben. Ohr: nicht in BodyParts3D; NIH 3D und Smithsonian prüfen, sonst Fable. Lücke an Fable nach Prüfung: Regelkreis, Insulin-Glukagon-Schema, Reflexbogen, Drogen an der Synapse, Haarzellen. Gefunden: `ebene-nerven` in den Körperumrissen der anderen Apps ist leer (`<g id="ebene-nerven"/>`); die Bilderliste sagt das Gegenteil. Ich fülle sie hier.
+**Bilder (Stand `bilderliste.md`):** Auge: Commons „Auge (schematisch)“, deutsch, CC BY-SA 3.0 (Gegenprüfung auf Commons offen); Netzhaut: Servier retine_20 (CC BY 4.0); Ohr: Servier Oreille; Nervenzelle: Servier neurone01; Synapse: Servier synapse_04 und Commons (gemeinfrei); Hormondrüsen: Commons Endocrine (CC BY-SA 4.0); Langerhans-Inseln: Servier; Gehirn: Servier cerveau_zones2 und cerveau_06. 3D aus BodyParts3D (CC BY 4.0): Auge (Hornhaut FJ1340, Linse FJ1356, Glaskörper FJ1382, Sehnerv FJ1364/FJ1819), Gehirn (Großhirn, Kleinhirn FJ1781/FJ1830, Hirnstamm, Hypophyse FJ1796). Die Netzhaut fehlt als eigenes Teil: 2D daneben. Ohr: Servier 2D plus Fable-3D nur von Trommelfell, Hammer, Amboss, Steigbügel, ovalem Fenster und Schnecke (je ein `node`), vorher NIH 3D kurz prüfen (Orchestrator). Lücke an Fable nach Prüfung: Regelkreis, Insulin-Glukagon-Schema, Reflexbogen, Drogen an der Synapse, Haarzellen. Gefunden: `ebene-nerven` in den Körperumrissen der anderen Apps ist leer (`<g id="ebene-nerven"/>`); die Bilderliste sagt das Gegenteil. Ich fülle sie hier.
 
 **Komponenten (kein Block reicht, jede mit Text für Lesende ohne JavaScript, Logikmodul und Test, unter 20 kB gzip):** `SignalKette`, `Koerperumriss` (kopiert aus biologie-kreislauf, Herkunft im Kopf), `Reaktionstest` (Fallstrecke zu Zeit), `BlinderFleck`, `Tastpunkte`, `Blutzuckerkurve` (Mahlzeit, Sport, Insulin und Glukagon), `Regelkreis` (Thermostat).
 
