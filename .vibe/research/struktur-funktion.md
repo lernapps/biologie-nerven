@@ -44,3 +44,65 @@
 | Wirkung Nikotin | dockt an Rezeptoren, mehr Rezeptoren bei Dauergebrauch | Dopamin-Abgabe, Gewöhnung | mehr Rezeptoren = mehr Nikotin nötig | ebenda | entzug-deuten, wirkstelle |
 | Wirkung Kokain | blockiert Rückholung | Botenstoffe bleiben im Spalt | Signal bleibt an (Vorwissen Synapse) | ebenda | wirkstelle |
 | Stufen | Genuss, Gewöhnung, Sucht | Unterscheidung nach Kontrolle und Entzug | Definition teils eigene Didaktik (Klexikon: Dauerverlangen, Körper gewöhnt sich); Dreiteilung ungeprüft | Tabelle | stufen-zuordnen |
+
+## sinne/auge
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Hornhaut, Linse | durchsichtig, gewölbt, Linse elastisch | bündeln Licht, Linse stellt scharf | gewölbte durchsichtige Körper brechen Licht wie eine Lupe | „Wie das Auge gebaut ist“ | auge-teile, kurzsichtig-deuten |
+| Regenbogenhaut, Pupille | Muskelring mit Loch | regelt die Lichtmenge | im Hellen eng schützt die Netzhaut | ebenda | pupille-fall |
+| Glaskörper | durchsichtige Füllung | lässt Licht durch, hält die Form | durchsichtig = Licht kommt hindurch | ebenda | auge-teile |
+| Netzhaut | Schicht mit Sinneszellen (Stäbchen, Zapfen) | macht aus Licht Signale | Stäbchen wenig Licht, Zapfen Farbe und mehr Licht | ebenda | daemmerung |
+| Sehnerv, blinder Fleck | Bündel von Nervenfasern, dort keine Sinneszellen | leitet zum Gehirn; Lücke | Gehirn füllt die Lücke aus der Umgebung | ebenda, Einstieg-Versuch | blinder-fleck-deuten |
+| Kurzsichtigkeit | Augapfel zu lang | Bild vor der Netzhaut | Brille mit nach innen gewölbten Gläsern gleicht aus | Absatz Kurzsichtigkeit | kurzsichtig-deuten |
+
+## sinne/ohr
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Ohrmuschel, Gehörgang | Trichter und Gang | fangen Schall auf, leiten ihn zum Trommelfell | Schall kommt gebündelt an | „Wie das Ohr gebaut ist“ | ohr-teile, schallweg |
+| Trommelfell | dünne gespannte Haut | schwingt im Takt des Schalls | so dünn, dass Luft sie bewegt | ebenda | ohr-teile, schallweg |
+| Gehörknöchelchen | Hammer, Amboss, Steigbügel | geben Schwingung weiter und verstärken | Luftschall allein wäre zu schwach für die Flüssigkeit im Innenohr | ebenda | kette-unterbrochen |
+| Schnecke mit Haarsinneszellen | aufgerollt, Flüssigkeit, Härchen | wandelt Schwingung in Signale | Härchen bewegen sich im Takt der Flüssigkeit | ebenda | ohr-teile, schallweg |
+| Haarzellen und Lärm | Haarzellen wachsen nicht nach | Lärm schädigt dauerhaft | auch ohne Schmerz | Absatz Lärm | piepen-konzert, schutz |
+
+## hormone-blutzucker/hormone
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Hormondrüse | Gewebe, das ans Blut abgibt | gibt Hormone ins Blut | so gelangen kleinste Mengen überall hin | „Wie Hormone wirken“ | drueesen-benennen, hormonweg |
+| Blut | fließt durch alle Organe | verteilt das Hormon | darum langsamer und länger als ein Nervensignal | ebenda | telefon-rundbrief |
+| Rezeptor, Zielzelle | Molekül, das zu einem Hormon passt | nur Zielzellen reagieren | Schlüssel-Schloss (Grenze genannt) | ebenda | zielzelle-deuten |
+
+## hormone-blutzucker/blutzuckerregulation
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Inselzellen | Zellen in Inseln der Bauchspeicheldrüse | messen den Blutzucker, geben Hormone ab | liegen direkt am Blut | „Zwei Hormone und ein Regelkreis“ | regelkreis-saft |
+| Insulin | Hormon | senkt (Aufnahme, Glykogen) | Zellen nehmen mehr Zucker auf, Leber und Muskeln speichern | ebenda | kurve-deuten |
+| Glukagon | Hormon | hebt (Glykogenabbau in der Leber) | Leber gibt Zucker ins Blut | ebenda | sport-vorhersage |
+| Regelkreis | Fühler, Regler, Wirkung | hält Wert nahe am Sollwert | Gegenspieler in beide Richtungen; Thermostat nur Heizen | ebenda | thermostat-grenze |
+
+## hormone-blutzucker/diabetes
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Inselzellen bei Typ 1 | vom Immunsystem zerstört | Insulin fehlt | darum Insulin von außen | „Was bei Diabetes anders ist“ | insulin-vergessen |
+| Zellen bei Typ 2 | reagieren schlecht auf Insulin | Zucker bleibt im Blut | Risiken: Übergewicht, Bewegungsmangel, Ernährung, Familie | ebenda | typ2-urteil |
+| KE, Unterzucker | 1 KE = 10 g | planen, helfen | Zucker schnell aufnehmen | ebenda | ke-rechnen, unterzucker |
+
+## zusammenspiel-stress/hormon-und-nervensystem
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Nervenbahn | eigenes Netz | schnell, gezielt | Signal nimmt nur diesen Weg | „Weg, Tempo und Wirkung“ | nervenweg, situationen |
+| Blutbahn | erreicht jede Zelle | langsamer, breit | Hormon muss gebildet, verteilt, gebunden werden | ebenda | nerven-langsam |
+| Hypothalamus, Hypophyse | Gehirn steuert Drüsen | Nerven lösen Hormone aus | Schaltstelle beider Systeme | ebenda | zusammen |
+
+## zusammenspiel-stress/stressreaktion
+
+| Teil | Bau | Funktion | Grund | Stelle | Übung |
+|---|---|---|---|---|---|
+| Nerven + Nebenniere | Alarm über Nerven, Adrenalin ins Blut | schnelle Reaktion | wenige Nerven, Hormon sofort im Blut | „Zwei Wege bei Stress“ | beobachtung-weg |
+| Hormonkette | Hypothalamus, Hypophyse (ACTH), Nebennierenrinde, Cortisol | Energie für länger | Kette regt Stufe für Stufe an | ebenda | hormonkette |
+| Kurzer Stress, Dauerstress | — | Nutzen und Schaden | Erholung fehlt bei Dauerstress | Absatz Stress | urteil-stress, strategien |
