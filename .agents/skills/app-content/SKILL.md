@@ -62,7 +62,7 @@ Je Seite geöffnete Quellen aus `.vibe/research/fakten-kap1-2.md` und `fakten-ka
 Ungeprüftes bleibt draußen, bis es belegt ist (Liste dort und im Plan unter Notes). Hilfen: Nummer gegen Kummer 116 111,
 rauchfrei 0800 8 31 31 31, Zeiten vor der Veröffentlichung prüfen. Bildnachweise: `.vibe/research/bilderliste.md`.
 
-## Adding a chapter
+## Adding a chapter or round
 
 1. Karte lesen, Baustein und Voraussetzungen klären; Recap, wenn die App eine Voraussetzung nicht übt.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, je Seite eine Datei mit `competencies`.

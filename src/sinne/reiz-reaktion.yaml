@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Reiz und Reaktion"
+description: "Den Weg vom Reiz zur Reaktion Glied für Glied beschreiben und mit dem Lineal die eigene Reaktionszeit messen."
+competencies: [reiz-reaktion]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Sportunterricht wirft Jona Mia einen Ball zu. Mia fängt ihn, ohne nachzudenken. Dein Körper hat dafür eine
+          Kette, die immer gleich läuft. Nach dieser Seite kannst du sie Glied für Glied beschreiben und sagen, wozu
+          jedes Glied dient.
+  - type: section
+    id: einstieg
+    title: Erst messen, dann erklären
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Du brauchst ein Lineal und eine zweite Person. Sie hält das Lineal oben fest, die Null unten. Dein Daumen
+              und Zeigefinger sind offen, ohne das Lineal zu berühren. Ohne Ansage lässt die andere Person los. Fang
+              das Lineal und lies ab, wie viele Zentimeter es gefallen ist. Mach fünf Versuche und rechne mit dem
+              Rechner den Mittelwert aus.
+      - type: vue-component
+        component: Reaktionstest
+        props:
+          label: "Das Lineal ist gefallen (in cm)"
+          add: "In die Reihe aufnehmen"
+          clear: "Reihe löschen"
+          result: "{cm} cm Fall entsprechen etwa {ms} Millisekunden."
+          invalid: "Gib eine Zahl von 1 bis 60 ein."
+          mean: "Mittelwert aus {n} Messungen: etwa {ms} Millisekunden."
+          empty: "Gib ein, wie weit das Lineal gefallen ist."
+        nojs: |
+          Ein Rechner für den Lineal-Versuch. Du tippst ein, wie viele Zentimeter das Lineal gefallen ist, und er
+          nennt die Reaktionszeit. Die Tabelle weiter unten auf dieser Seite zeigt die Werte für 10 bis 30 Zentimeter.
+  - type: section
+    id: erklaerung
+    title: Der Weg vom Reiz zur Reaktion
+    blocks:
+      - type: text
+        text: |
+          Ein **Reiz** ist alles, was ein Sinnesorgan aufnehmen kann, zum Beispiel Licht, Schall oder eine Berührung.
+          Die **Reaktion** ist die Antwort des Körpers. Dazwischen liegt eine Kette. Tippe auf „Nächstes Glied“ und
+          lies bei jedem Glied: Wie ist es gebaut, was macht es und warum?
+      - type: vue-component
+        component: SignalKette
+        props:
+          name: "Die Reiz-Reaktions-Kette beim Ballfangen"
+          start: 1
+          nextLabel: "Nächstes Glied"
+          lupeLabel: "Mehr zu: {link}"
+          lupeClose: "Weniger"
+          hidden: "Nächstes Glied"
+          links:
+            - label: "Reiz"
+              text: "Jonas Ball fliegt auf Mia zu. Licht von ihm trifft Mias Auge."
+            - label: "Sinnesorgan mit Sinneszellen"
+              text: "Die Sinneszellen im Auge nehmen das Licht auf und machen daraus ein Signal."
+              detail: "Jede Sinneszelle ist auf einen Reiz eingestellt, im Auge auf Licht, im Ohr auf Schall, in der Haut auf Berührung. Weil jede Sinneszelle nur eine Art von Reiz aufnimmt, braucht der Körper viele verschiedene Sinneszellen."
+            - label: "Sensorischer Nerv"
+              text: "Der Nerv leitet das Signal vom Auge zum Gehirn."
+              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Fortsätze von Nervenzellen, ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du in Kapitel 2."
+            - label: "Gehirn und Rückenmark"
+              text: "Hier wird das Signal verarbeitet und die Antwort entsteht."
+              detail: "Gehirn und Rückenmark heißen zusammen Zentralnervensystem. Das Gehirn ist weich und empfindlich und liegt darum in der festen Schädelkapsel. Das Rückenmark verläuft geschützt im Kanal der Wirbelsäule."
+            - label: "Motorischer Nerv"
+              text: "Er leitet den Befehl vom Zentralnervensystem zum Muskel."
+            - label: "Muskel"
+              text: "Er zieht sich zusammen und Mias Hand schließt sich um den Ball. Das ist die Reaktion."
+        nojs: |
+          Die Reiz-Reaktions-Kette beim Ballfangen besteht aus sechs Gliedern, die durch gestrichelte Pfeile verbunden
+          sind. 1. Reiz: Der Ball fliegt auf Mia zu, Licht trifft ihr Auge. 2. Sinnesorgan mit Sinneszellen: Das Auge
+          nimmt das Licht auf und macht daraus ein Signal. 3. Sensorischer Nerv: Er leitet das Signal zum Gehirn.
+          4. Gehirn und Rückenmark: Hier wird das Signal verarbeitet und die Antwort entsteht. 5. Motorischer Nerv: Er
+          leitet den Befehl zum Muskel. 6. Muskel: Er zieht sich zusammen, Mias Hand fängt den Ball.
+      - type: definition
+        term: Zentralnervensystem
+        explanation: Gehirn und Rückenmark zusammen. Hier laufen die Signale zusammen und die Antworten entstehen.
+      - type: definition
+        term: Reflex
+        explanation: Eine schnelle Reaktion ohne Nachdenken. Das Rückenmark schaltet das Signal direkt auf den Befehl zum Muskel um, das Gehirn erfährt es erst danach.
+      - type: section
+        id: reflex
+        title: Warum ein Reflex schneller ist
+        blocks:
+          - type: text
+            text: |
+              Beim Ballfangen entscheidet das Gehirn. Bei einem **Reflex** nicht: Wer eine heiße Herdplatte berührt,
+              zieht die Hand zurück, bevor er den Schmerz spürt. Das Signal läuft nur bis ins Rückenmark. Dort
+              geht es gleich auf den motorischen Nerv über. Weil der Weg kürzer ist, ist die Hand weg, bevor das
+              Gehirn Bescheid weiß. Darum schützt ein Reflex vor Verletzungen.
+      - type: section
+        id: reaktionszeit
+        title: Wie lange dauert die Kette?
+        blocks:
+          - type: text
+            text: |
+              Das Lineal fällt immer gleich schnell. Je später du zugreifst, desto weiter ist es gefallen. Aus der
+              Strecke lässt sich die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Bei jungen
+              Menschen liegt sie meist bei etwa 0,2 Sekunden. Deine Werte können davon abweichen.
+          - type: table
+            caption: "Fallstrecke des Lineals und Reaktionszeit"
+            header: ["Fallstrecke", "Reaktionszeit"]
+            rows:
+              - ["10 cm", "0,14 s"]
+              - ["15 cm", "0,17 s"]
+              - ["20 cm", "0,20 s"]
+              - ["25 cm", "0,23 s"]
+              - ["30 cm", "0,25 s"]
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Reiz → Sinnesorgan → Nerv zum Gehirn → Gehirn und Rückenmark → Nerv zum Muskel → Reaktion. Ein Reflex
+              nimmt den kurzen Weg über das Rückenmark.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: kette-wecker
+        text: Jonas Wecker klingelt, und er drückt den Knopf. Bring die Schritte in die richtige Reihenfolge.
+        items:
+          - Der Wecker klingelt, der Schall erreicht Jonas Ohr.
+          - Sinneszellen im Ohr machen aus dem Schall ein Signal.
+          - Ein sensorischer Nerv leitet das Signal zum Gehirn.
+          - Das Gehirn verarbeitet das Signal, die Antwort entsteht.
+          - Ein motorischer Nerv leitet den Befehl zum Armmuskel.
+          - Der Armmuskel zieht sich zusammen, die Hand drückt den Knopf.
+        explanation: Die Kette ist immer gleich, auch wenn der Reiz ein anderer ist. Der Reiz kommt zuerst und die Reaktion zuletzt, dazwischen liegen Aufnahme, Leitung, Verarbeitung und wieder Leitung.
+      - type: single-choice
+        id: heisser-topf
+        text: Jona fasst an einen heißen Topf und zieht die Hand weg. Erst danach spürt er den Schmerz. Wie passt das zusammen?
+        options:
+          - text: Das Gehirn verarbeitet Hitze besonders schnell, weil es gewarnt ist.
+            correct: false
+            info: Der Reflex läuft am Gehirn vorbei.
+          - text: Die Sinneszellen in der Hand ziehen den Muskel selbst zusammen.
+            correct: false
+            info: Sinneszellen nehmen nur Reize auf. Den Muskel steuert der motorische Nerv.
+          - text: Das Rückenmark gibt das Signal direkt auf den motorischen Nerv. Das Gehirn erfährt es erst danach.
+            correct: true
+            info: Weil der Weg über das Rückenmark kurz ist, ist die Hand weg, bevor das Signal im Gehirn ankommt.
+          - text: Die Nerven leiten Schmerzsignale bei Hitze schneller als andere Signale.
+            correct: false
+            info: Nicht die Leitung ist schneller, sondern der Weg ist kürzer.
+        explanation: Bei einem Reflex wird im Rückenmark umgeschaltet. Das spart den Weg bis zum Gehirn und zurück.
+      - type: number
+        id: lineal-selin
+        text: "Selin fängt das Lineal bei 18 cm. Wie lange hat ihre Reaktion etwa gedauert? Lies die Tabelle ab und schätze zwischen den Werten. Antworte in Sekunden."
+        answer: 0.19
+        tolerance: 0.02
+        unit: s
+        mistakes:
+          - answer: 18
+            message: "18 sind die Zentimeter, die das Lineal gefallen ist. Gefragt ist die Zeit in Sekunden."
+          - answer: 0.14
+            message: "0,14 s gehört zu 10 cm. Selins Lineal ist weiter gefallen."
+        explanation: Bei 15 cm sind es 0,17 s und bei 20 cm 0,20 s. 18 cm liegen dazwischen, also etwa 0,19 s.
+      - type: single-choice
+        id: nerv-durchtrennt
+        text: Nach einem Unfall ist der motorische Nerv zum Daumenmuskel durchtrennt. Auge, Sinnesnerven und Gehirn sind gesund. Ein Ball fliegt auf den Daumen zu. Was ist jetzt so?
+        options:
+          - text: Der Daumen zuckt wenigstens durch einen Reflex weg.
+            correct: false
+            info: Auch ein Reflex braucht den motorischen Nerv zum Muskel.
+          - text: Die Person sieht den Ball nicht mehr.
+            correct: false
+            info: Sehen läuft über Auge und Sinnesnerv. Beide sind gesund.
+          - text: Die Person sieht den Ball kommen, kann den Daumen aber nicht bewegen.
+            correct: true
+            info: Der Reiz wird aufgenommen und verarbeitet. Es fehlt nur der Weg vom Zentralnervensystem zum Muskel.
+          - text: Die Person spürt den Aufprall nicht, kann den Daumen aber bewegen.
+            correct: false
+            info: Spüren läuft über sensorische Nerven, und die sind gesund.
+        explanation: Fällt der motorische Nerv aus, kommt der Befehl nicht beim Muskel an, auch wenn alle anderen Glieder arbeiten.
+      - type: matching
+        id: glied-aufgabe
+        text: Ordne jedem Glied der Kette seine Aufgabe zu.
+        pairs:
+          - left: Sinneszelle
+            right: nimmt einen Reiz auf und macht ein Signal daraus
+          - left: Sensorischer Nerv
+            right: leitet das Signal zum Zentralnervensystem
+          - left: Zentralnervensystem
+            right: verarbeitet das Signal, die Antwort entsteht
+          - left: Motorischer Nerv
+            right: bringt den Befehl zum Muskel
+        distractors: [macht den Reiz stärker]
+        explanation: Die Sinneszelle nimmt auf, der sensorische Nerv leitet hin, das Zentralnervensystem verarbeitet, der motorische Nerv leitet weg.

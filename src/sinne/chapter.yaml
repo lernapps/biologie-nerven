@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sinne: vom Reiz zur Reaktion"
+summary: "Du folgst einem Signal vom Sinnesorgan über Nerven und Gehirn bis zum Muskel."
+pages: [reiz-reaktion]

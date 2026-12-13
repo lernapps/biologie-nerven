@@ -1,10 +1,28 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/mensch
+title: "Sinne, Nerven und Hormone"
+intro: |
+  Mia fängt einen Ball, Jona hat einen heißen Topf berührt, Selin lernt für eine Prüfung. Wie weiß dein Körper, was um
+  ihn herum los ist, und wie sorgt er dafür, dass du richtig reagierst? Die Klasse 7b mit Jona, Selin, Mia und ihrer
+  Lehrerin Frau Berg begleitet dich. Du folgst dem Weg eines Signals vom Auge und Ohr über die Nerven bis zum Muskel und
+  lernst dann die zweite Leitung des Körpers kennen: die Hormone. Am Ende vergleichst du beide Wege am Beispiel Stress.
+  Für die Klassen 7 und 8; die erste Seite passt schon für die Klassen 5 und 6.
 languages: [de]
-chapters: [thema]
+tasks:
+  start: first
+chapters: [sinne]
+tutor:
+  rules: |
+    Frag Kinder nie nach ihrem eigenen Konsum von Alkohol, Nikotin oder anderen Mitteln, nach ihrer eigenen Gesundheit oder
+    einer eigenen Krankheit. Bewerte nie Menschen mit einer Sucht oder einer Krankheit; es geht um den Körper und die
+    Fälle der Seiten. Fragt ein Kind nach der eigenen Situation, sage freundlich, dass Eltern, die Schulärztin oder
+    der Schularzt, eine Lehrkraft oder die Nummer gegen Kummer (116 111, kostenlos und anonym) gute Ansprechpersonen
+    sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Tieren.
+sources:
+  - title: "Studyflix, Reiz-Reaktions-Schema"
+    url: https://studyflix.de/biologie/reiz-reaktions-schema-4913
+  - title: "Lernhelfer, Auge"
+    url: https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/auge
+  - title: "Klexikon, Hormon"
+    url: https://klexikon.zum.de/wiki/Hormon
