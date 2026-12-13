@@ -97,10 +97,10 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 - Aufgabe: Ben hat Typ 1 und hat vergessen, Insulin zu spritzen. Er isst ein Brötchen. Was erwartest du, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sein Blutzucker steigt hoch und bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
-  - ✗ Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate nicht aufnimmt. – Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
-  - ✗ Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker abbaut. – Glukagon hebt den Blutzucker und senkt ihn nicht.
-- Lösung: Sein Blutzucker steigt hoch und bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+  - ✗ Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt. – Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
+  - ✗ Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut. – Glukagon hebt den Blutzucker und senkt ihn nicht.
+  - ✓ Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
+- Lösung: Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
 - Erklärung: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
 - Link: [../?via=tutor#insulin-vergessen](../?via=tutor#insulin-vergessen)
 

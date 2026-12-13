@@ -96,10 +96,10 @@ Zu viel Zucker im Blut: Insulin senkt. Zu wenig: Glukagon hebt. Beide arbeiten a
 - Aufgabe: In der Kurve steigt der Blutzucker nach dem Mittagessen und sinkt in den nächsten Stunden wieder auf etwa 90 mg/dl. Wie erklärst du den Rückgang?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Körper verbraucht den Zucker sofort vollständig, deshalb sinkt der Wert. – Zucker wird nicht sofort verbraucht. Er wird aus dem Blut aufgenommen und teils gespeichert.
-  - ✓ Insulin lässt die Zellen Zucker aufnehmen und Leber und Muskeln ihn speichern. – So sinkt der Blutzucker wieder in Richtung des Sollwerts.
-  - ✗ Glukagon baut den überschüssigen Zucker im Blut ab. – Glukagon hebt den Blutzucker, es senkt ihn nicht.
-- Lösung: Insulin lässt die Zellen Zucker aufnehmen und Leber und Muskeln ihn speichern.
+  - ✗ Der Körper verbraucht den Zucker in den Zellen sofort vollständig, darum fällt der Wert. – Zucker wird nicht sofort verbraucht. Er wird aus dem Blut aufgenommen und teils gespeichert.
+  - ✗ Glukagon baut den überschüssigen Zucker im Blut ab und senkt so den Wert wieder. – Glukagon hebt den Blutzucker, es senkt ihn nicht.
+  - ✓ Insulin lässt Zellen Zucker aufnehmen, Leber und Muskeln speichern ihn. – So sinkt der Blutzucker wieder in Richtung des Sollwerts.
+- Lösung: Insulin lässt Zellen Zucker aufnehmen, Leber und Muskeln speichern ihn.
 - Erklärung: Nach dem Essen senkt Insulin den Blutzucker, bis er wieder nahe am Sollwert liegt.
 - Link: [../?via=tutor#kurve-deuten](../?via=tutor#kurve-deuten)
 
@@ -108,10 +108,10 @@ Zu viel Zucker im Blut: Insulin senkt. Zu wenig: Glukagon hebt. Beide arbeiten a
 - Aufgabe: Jona rennt nüchtern eine halbe Stunde. Sein Blutzucker sinkt. Was geschieht im Körper, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Mehr Insulin wird abgegeben, damit die Muskeln mehr Zucker aufnehmen. – Insulin senkt den Blutzucker noch weiter. Das wäre bei sinkendem Wert das falsche Signal.
-  - ✓ Es wird mehr Glukagon abgegeben, und die Leber gibt Zucker ins Blut ab. – Glukagon hebt den Blutzucker und gleicht den Verbrauch der Muskeln aus.
-  - ✗ Nichts, der Körper hat dafür keinen Ausgleich. – Genau dafür gibt es den Regelkreis.
-- Lösung: Es wird mehr Glukagon abgegeben, und die Leber gibt Zucker ins Blut ab.
+  - ✓ Mehr Glukagon wird abgegeben, die Leber gibt Zucker ins Blut ab. – Glukagon hebt den Blutzucker und gleicht den Verbrauch der Muskeln aus.
+  - ✗ Mehr Insulin wird abgegeben, damit die Muskeln mehr Zucker aus dem Blut aufnehmen. – Insulin senkt den Blutzucker noch weiter. Das wäre bei sinkendem Wert das falsche Signal.
+  - ✗ Nichts geschieht, denn der Körper hat dafür keinen Ausgleich und wartet aufs Essen. – Genau dafür gibt es den Regelkreis.
+- Lösung: Mehr Glukagon wird abgegeben, die Leber gibt Zucker ins Blut ab.
 - Erklärung: Sinkt der Blutzucker, geben die Inselzellen Glukagon ab. Die Leber baut Glykogen ab.
 - Link: [../?via=tutor#sport-vorhersage](../?via=tutor#sport-vorhersage)
 
@@ -128,9 +128,9 @@ Zu viel Zucker im Blut: Insulin senkt. Zu wenig: Glukagon hebt. Beide arbeiten a
 - Aufgabe: Wo passt der Vergleich zwischen Thermostat und Blutzucker-Regelkreis nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Körper hat zwei Hormone, die den Wert in entgegengesetzte Richtungen verändern, der Thermostat nur eine Heizung. – Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.
-  - ✗ Ein Thermostat hat keinen Sollwert, der Körper schon. – Auch ein Thermostat hat einen Sollwert, die gewünschte Temperatur.
-  - ✗ Der Körper misst den Wert nicht, der Thermostat schon. – Die Inselzellen messen den Blutzucker.
-- Lösung: Der Körper hat zwei Hormone, die den Wert in entgegengesetzte Richtungen verändern, der Thermostat nur eine Heizung.
+  - ✗ Ein Thermostat hat keinen Sollwert, der Körper dagegen hat einen festen Sollwert. – Auch ein Thermostat hat einen Sollwert, die gewünschte Temperatur.
+  - ✓ Der Körper hat zwei Gegenspieler-Hormone, der Thermostat nur eine Heizung. – Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.
+  - ✗ Der Körper misst seinen Wert gar nicht, der Thermostat misst die Temperatur ständig. – Die Inselzellen messen den Blutzucker.
+- Lösung: Der Körper hat zwei Gegenspieler-Hormone, der Thermostat nur eine Heizung.
 - Erklärung: Die Gegenspieler sind der Unterschied: Der Körper kann den Blutzucker in beide Richtungen verändern.
 - Link: [../?via=tutor#thermostat-grenze](../?via=tutor#thermostat-grenze)

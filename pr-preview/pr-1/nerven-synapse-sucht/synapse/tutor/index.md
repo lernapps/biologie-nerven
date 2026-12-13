@@ -106,11 +106,11 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 - Aufgabe: Ein Wirkstoff besetzt alle Rezeptoren einer Empfängerzelle, löst aber selbst kein Signal aus. Wie geht es an dieser Synapse weiter?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Botenstoffe werden abgegeben, finden aber keine freien Rezeptoren. In der Empfängerzelle entsteht kein Signal. – Ohne freie Rezeptoren kann kein neues Signal entstehen, auch wenn Botenstoffe im Spalt sind.
-  - ✗ Das Signal springt am Wirkstoff vorbei direkt in die Empfängerzelle. – Das Signal kann den Spalt nicht überspringen. Es braucht die Botenstoffe und ihre Rezeptoren.
+  - ✗ Das Signal springt am Wirkstoff vorbei und erreicht die Empfängerzelle trotzdem. – Das Signal kann den Spalt nicht überspringen. Es braucht die Botenstoffe und ihre Rezeptoren.
+  - ✓ Botenstoffe finden keine freien Rezeptoren, und es entsteht kein Signal. – Ohne freie Rezeptoren kann kein neues Signal entstehen, auch wenn Botenstoffe im Spalt sind.
   - ✗ Die Bläschen geben keine Botenstoffe mehr ab, weil sie den Wirkstoff erkennen. – Das Endknöpfchen merkt nicht, was auf der Empfängerseite geschieht.
-  - ✗ Das Signal läuft rückwärts in die sendende Zelle zurück. – Die Synapse leitet das Signal nur in eine Richtung.
-- Lösung: Die Botenstoffe werden abgegeben, finden aber keine freien Rezeptoren. In der Empfängerzelle entsteht kein Signal.
+  - ✗ Das Signal läuft rückwärts in die sendende Zelle zurück und bleibt dort. – Die Synapse leitet das Signal nur in eine Richtung.
+- Lösung: Botenstoffe finden keine freien Rezeptoren, und es entsteht kein Signal.
 - Erklärung: Das neue Signal entsteht nur, wenn Botenstoffe an freie Rezeptoren andocken.
 - Link: [../?via=tutor#rezeptoren-blockiert](../?via=tutor#rezeptoren-blockiert)
 
@@ -119,10 +119,10 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 - Aufgabe: Ein Stoff verhindert, dass Botenstoffe im Spalt abgebaut oder zurückgeholt werden. Was folgt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Botenstoffe bleiben im Spalt, und die Empfängerzelle bekommt das Signal immer wieder. – Solange Botenstoffe im Spalt sind, docken sie an Rezeptoren an und lösen Signale aus.
-  - ✗ Die Empfängerzelle bekommt gar kein Signal mehr. – Das wäre bei blockierten Rezeptoren so. Hier sind die Rezeptoren frei.
+  - ✗ Die Empfängerzelle bekommt gar kein Signal mehr, weil der Abbau fehlt. – Das wäre bei blockierten Rezeptoren so. Hier sind die Rezeptoren frei.
   - ✗ Die Bläschen werden kleiner und geben weniger Botenstoff ab. – Der Abbau im Spalt ändert nicht, wie viel das Endknöpfchen abgibt.
-- Lösung: Die Botenstoffe bleiben im Spalt, und die Empfängerzelle bekommt das Signal immer wieder.
+  - ✓ Die Botenstoffe bleiben im Spalt, und das Signal bleibt an. – Solange Botenstoffe im Spalt sind, docken sie an Rezeptoren an und lösen Signale aus.
+- Lösung: Die Botenstoffe bleiben im Spalt, und das Signal bleibt an.
 - Erklärung: Der Abbau beendet das Signal. Fehlt er, bleibt das Signal an.
 - Link: [../?via=tutor#abbau-gehemmt](../?via=tutor#abbau-gehemmt)
 
@@ -131,9 +131,9 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 - Aufgabe: Mia vermutet, ein Signal könne an einer Synapse auch zurück in die sendende Zelle laufen. Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bläschen mit Botenstoffen gibt es nur im Endknöpfchen und Rezeptoren nur in der Empfängerzelle. – Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
   - ✗ Der Spalt ist so schmal, dass nur eine Richtung hindurchpasst. – Ein Spalt hat keine Richtung. Die liegt in der Anordnung von Bläschen und Rezeptoren.
-  - ✗ Nerven leiten Signale grundsätzlich nur nach vorn. – Das ist keine Begründung. Die Richtung ergibt sich erst aus dem Bau der Synapse.
-- Lösung: Bläschen mit Botenstoffen gibt es nur im Endknöpfchen und Rezeptoren nur in der Empfängerzelle.
+  - ✓ Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle. – Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
+  - ✗ Nerven leiten Signale grundsätzlich nur nach vorn, das ist ein festes Naturgesetz der Nerven. – Das ist keine Begründung. Die Richtung ergibt sich erst aus dem Bau der Synapse.
+- Lösung: Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle.
 - Erklärung: Der Bau der Synapse legt die Richtung fest.
 - Link: [../?via=tutor#richtung](../?via=tutor#richtung)

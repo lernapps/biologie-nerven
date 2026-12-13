@@ -108,10 +108,10 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 - Aufgabe: Selins Augapfel ist etwas zu lang gebaut. Wo entsteht das scharfe Bild von der Tafel, und was sieht sie?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Hinter der Netzhaut, und sie sieht alles unscharf. – Das wäre bei einem zu kurzen Auge so.
-  - ✗ Auf der Netzhaut, aber sie sieht trotzdem unscharf. – Liegt das Bild genau auf der Netzhaut, sieht man scharf.
-  - ✓ Vor der Netzhaut, und Entferntes sieht sie unscharf. – Das Licht wird zu früh gebündelt. Nahes liegt dichter und ist darum noch scharf.
-- Lösung: Vor der Netzhaut, und Entferntes sieht sie unscharf.
+  - ✓ Vor der Netzhaut, Entferntes sieht sie unscharf. – Das Licht wird zu früh gebündelt. Nahes liegt dichter und ist darum noch scharf.
+  - ✗ Hinter der Netzhaut, und alles sieht sie unscharf. – Das wäre bei einem zu kurzen Auge so.
+  - ✗ Auf der Netzhaut, und sie sieht trotzdem unscharf. – Liegt das Bild genau auf der Netzhaut, sieht man scharf.
+- Lösung: Vor der Netzhaut, Entferntes sieht sie unscharf.
 - Erklärung: Bei einem zu langen Auge liegt der Brennpunkt vor der Netzhaut. Eine Brille mit nach innen gewölbten Gläsern gleicht das aus.
 - Link: [../?via=tutor#kurzsichtig-deuten](../?via=tutor#kurzsichtig-deuten)
 
@@ -120,10 +120,10 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 - Aufgabe: In der Dämmerung erkennt Jona Formen, aber die Farben der Fahrräder sind kaum zu unterscheiden. Wie erklärst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Für Farben brauchen die Zapfen mehr Licht. Die Stäbchen sehen nur hell und dunkel. – Bei wenig Licht arbeiten vor allem die Stäbchen.
-  - ✗ Die Linse ist im Dunkeln zu flach und lässt keine Farben durch. – Die Linse bündelt Licht, sie filtert keine Farben.
-  - ✗ Die Pupille ist weit, darum reicht das Licht für Farben nicht. – Eine weite Pupille lässt mehr Licht herein, nicht weniger.
-- Lösung: Für Farben brauchen die Zapfen mehr Licht. Die Stäbchen sehen nur hell und dunkel.
+  - ✗ Die Linse ist im Dunkeln zu flach und lässt darum keine Farben mehr hindurch. – Die Linse bündelt Licht, sie filtert keine Farben.
+  - ✓ Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel. – Bei wenig Licht arbeiten vor allem die Stäbchen.
+  - ✗ Die Pupille ist weit, darum reicht das Licht für Farben leider nicht mehr aus. – Eine weite Pupille lässt mehr Licht herein, nicht weniger.
+- Lösung: Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel.
 - Erklärung: Für Farben und scharfes Sehen sind die Zapfen zuständig, und die brauchen mehr Licht.
 - Link: [../?via=tutor#daemmerung](../?via=tutor#daemmerung)
 
@@ -132,9 +132,9 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 - Aufgabe: Mia tritt aus dem dunklen Keller in die helle Sonne und blinzelt. Was ändert sich in ihrem Auge, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Pupille wird weit, damit mehr Licht auf die Netzhaut gelangt. – Das geschieht im Dunkeln, nicht im Hellen.
+  - ✗ Die Linse wird dicker, damit das helle Bild schärfer auf der Netzhaut liegt. – Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
   - ✓ Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt. – Die Regenbogenhaut regelt die Lichtmenge.
-  - ✗ Die Pupille wird weit, damit mehr Licht ins Auge kommt. – Das geschieht im Dunkeln, nicht im Hellen.
-  - ✗ Die Linse wird dicker, damit die Sonne schärfer erscheint. – Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
 - Lösung: Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt.
 - Erklärung: Die Pupille wird im Hellen eng und im Dunkeln weit.
 - Link: [../?via=tutor#pupille-fall](../?via=tutor#pupille-fall)

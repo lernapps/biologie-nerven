@@ -137,10 +137,10 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Der Daumen zuckt zurück, weil der Reflex nur den motorischen Nerv braucht. – Ohne sensorischen Nerv kommt kein Signal im Rückenmark an.
-  - ✓ Der Daumen bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt. – Ohne Signal gibt es keinen Befehl an den Muskel.
   - ✗ Der Daumen zuckt langsamer zurück, weil dann das Gehirn den Weg übernimmt. – Auch das Gehirn bekommt kein Signal vom Daumen.
-  - ✗ Der Muskel am Daumen kann sich nicht mehr zusammenziehen. – Muskel und motorischer Nerv sind heil. Es fehlt das Signal.
-- Lösung: Der Daumen bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
+  - ✓ Er bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt. – Ohne Signal gibt es keinen Befehl an den Muskel.
+  - ✗ Der Muskel am Daumen kann sich gar nicht mehr zusammenziehen. – Muskel und motorischer Nerv sind heil. Es fehlt das Signal.
+- Lösung: Er bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
 - Erklärung: Fällt der sensorische Nerv aus, kommt kein Signal an, auch wenn Muskel und motorischer Nerv gesund sind.
 - Link: [../?via=tutor#nerv-durchtrennt](../?via=tutor#nerv-durchtrennt)
 

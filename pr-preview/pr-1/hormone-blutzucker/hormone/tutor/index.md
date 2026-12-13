@@ -116,11 +116,11 @@ Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganz
 - Aufgabe: Welche Aufgabe übernimmt eher das Hormonsystem als das Nervensystem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Körper stellt sich über viele Wochen auf eine neue Aufgabe ein, zum Beispiel Wachstum im Jugendalter. – Hormone wirken über das Blut langsam und lange.
-  - ✗ Die Hand zieht sich von einer heißen Platte zurück. – Das ist eine schnelle, gezielte Reaktion über Nerven.
+  - ✗ Die Hand zieht sich blitzschnell von einer heißen Herdplatte zurück. – Das ist eine schnelle, gezielte Reaktion über Nerven.
   - ✗ Die Augenlider schließen sich, wenn Staub ins Auge fliegt. – Auch das ist ein schneller Reflex über Nerven.
-  - ✗ Mia fängt einen Ball. – Beim Ballfangen laufen Signale in Bruchteilen von Sekunden über Nerven.
-- Lösung: Der Körper stellt sich über viele Wochen auf eine neue Aufgabe ein, zum Beispiel Wachstum im Jugendalter.
+  - ✗ Mia fängt einen Ball, den Jona ihr zuwirft. – Beim Ballfangen laufen Signale in Bruchteilen von Sekunden über Nerven.
+  - ✓ Der Körper wächst im Jugendalter über viele Wochen und Monate. – Hormone wirken über das Blut langsam und lange.
+- Lösung: Der Körper wächst im Jugendalter über viele Wochen und Monate.
 - Erklärung: Was schnell und gezielt sein muss, läuft über Nerven. Was lange und im ganzen Körper wirkt, über Hormone.
 - Link: [../?via=tutor#telefon-rundbrief](../?via=tutor#telefon-rundbrief)
 

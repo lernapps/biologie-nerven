@@ -103,10 +103,10 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 - Aufgabe: Jona sagt, Hormone seien einfach langsame Nerven. Was stimmt daran nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Hormone laufen nicht an Nervenzellen entlang, sondern mit dem Blut zu allen Zellen mit passendem Rezeptor. – Es ist ein anderer Weg und ein anderes Prinzip, nicht nur ein anderes Tempo.
-  - ✗ Hormone sind schneller als Nerven. – Nerven sind meist deutlich schneller.
-  - ✗ Hormone wirken nur im Gehirn. – Hormondrüsen sitzen im ganzen Körper und die Hormone wirken über das Blut an vielen Organen.
-- Lösung: Hormone laufen nicht an Nervenzellen entlang, sondern mit dem Blut zu allen Zellen mit passendem Rezeptor.
+  - ✗ Hormone sind schneller als Nerven, weil sie direkt im Blut schwimmen und nicht umgeleitet werden. – Nerven sind meist deutlich schneller.
+  - ✓ Hormone laufen mit dem Blut zu allen Zellen mit Rezeptor, nicht an Nerven. – Es ist ein anderer Weg und ein anderes Prinzip, nicht nur ein anderes Tempo.
+  - ✗ Hormone wirken nur im Gehirn, weil sie dort allein gebildet und gespeichert werden. – Hormondrüsen sitzen im ganzen Körper und die Hormone wirken über das Blut an vielen Organen.
+- Lösung: Hormone laufen mit dem Blut zu allen Zellen mit Rezeptor, nicht an Nerven.
 - Erklärung: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
 - Link: [../?via=tutor#nerven-langsam](../?via=tutor#nerven-langsam)
 

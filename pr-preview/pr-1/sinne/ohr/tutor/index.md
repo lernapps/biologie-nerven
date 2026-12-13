@@ -59,6 +59,8 @@ Jona war auf einem Konzert. Danach piept es in seinen Ohren. Nach dieser Seite k
 
 Bild: Schnitt durch das Ohr. 1 Ohrmuschel, die große Falte links außen. 2 Gehörgang, der Gang nach innen. 3 Trommelfell, die dünne Haut am Ende des Gehörgangs. 4 Gehörknöchelchen, drei kleine braune Knochen hinter dem Trommelfell. 5 Schnecke, die aufgerollte lila Röhre. 6 Hörnerv, der gelbe Strang rechts oben. Bildunterschrift: Das Ohr im Schnitt: außen die Ohrmuschel, in der Mitte das Trommelfell mit den Gehörknöchelchen, innen die Schnecke. Beschriftungen: 1 Ohrmuschel, 2 Gehörgang, 3 Trommelfell, 4 Gehörknöchelchen, 5 Schnecke, 6 Hörnerv
 
+Bild: Das rechte Mittel- und Innenohr als Modell. 1 Trommelfell, die rosa Scheibe links. 2 Hammer, der orange Knochen daran. 3 Amboss, der grüne Knochen. 4 Steigbügel, der blaue Knochen. 5 Schnecke, die violette aufgerollte Röhre rechts unten. Bildunterschrift: Die Kette aus Trommelfell, drei Gehörknöchelchen und Schnecke als Modell. Du kannst es drehen. Beschriftungen: 1 Trommelfell, 2 Hammer, 3 Amboss, 4 Steigbügel, 5 Schnecke
+
 Der Weg des Schalls, Teil für Teil: Bau → Aufgabe, weil …
 
 - **Ohrmuschel und Gehörgang:** ein Trichter und ein Gang → fangen den Schall auf und leiten ihn zum Trommelfell, weil der Schall so gebündelt ankommt.
@@ -111,10 +113,10 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Aufgabe: Bei einem Unfall sind die drei Gehörknöchelchen von Jonas Ohr beschädigt. Trommelfell, Schnecke und Hörnerv sind heil. Was erwartest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht richtig erreicht. – Die Gehörknöchelchen verbinden das Trommelfell mit der Schnecke und verstärken die Schwingung.
-  - ✗ Er hört alles lauter, weil das Trommelfell frei schwingt. – Die Gehörknöchelchen verstärken den Schall, sie dämpfen ihn nicht.
-  - ✗ Er hört gar nichts mehr, weil der Hörnerv kein Signal bekommt. – Etwas Schall gelangt noch zur Schnecke. Er ist aber deutlich leiser.
-- Lösung: Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht richtig erreicht.
+  - ✗ Er hört alles lauter, weil das Trommelfell dann ganz frei und ungebremst schwingen kann. – Die Gehörknöchelchen verstärken den Schall, sie dämpfen ihn nicht.
+  - ✓ Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht erreicht. – Die Gehörknöchelchen verbinden das Trommelfell mit der Schnecke und verstärken die Schwingung.
+  - ✗ Er hört überhaupt nichts mehr, weil der Hörnerv dann gar kein Signal mehr bekommt. – Etwas Schall gelangt noch zur Schnecke. Er ist aber deutlich leiser.
+- Lösung: Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht erreicht.
 - Erklärung: Ohne die Kette der Gehörknöchelchen kommt viel weniger Schwingung in der Schnecke an.
 - Link: [../?via=tutor#kette-unterbrochen](../?via=tutor#kette-unterbrochen)
 
@@ -123,10 +125,10 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Aufgabe: Nach dem Konzert piept es in Jonas Ohren. Am nächsten Morgen ist das Piepen weg. Selin sagt: „Dann war alles nicht schlimm.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Piepen war ein Warnsignal, denn laute Musik kann Haarsinneszellen schädigen, die nicht nachwachsen. – Schäden entstehen auch, wenn es nicht wehtut und das Piepen vergeht.
-  - ✗ Das Piepen zeigt, dass die Haarzellen sich erholt haben und besser hören. – Das Piepen ist keine Erholung. Es ist ein Warnzeichen.
-  - ✗ Schäden gibt es nur, wenn es wehtut, und davon hat Jona nichts gemerkt. – Haarzellen gehen auch ohne Schmerz kaputt.
-- Lösung: Das Piepen war ein Warnsignal, denn laute Musik kann Haarsinneszellen schädigen, die nicht nachwachsen.
+  - ✗ Das Piepen zeigt, dass die Haarzellen sich erholt haben und nun besser hören. – Das Piepen ist keine Erholung. Es ist ein Warnzeichen.
+  - ✗ Schäden gibt es erst, wenn es wehtut, und davon hat Jona nichts gemerkt. – Haarzellen gehen auch ohne Schmerz kaputt.
+  - ✓ Das Piepen war ein Warnsignal, denn laute Musik kann Haarzellen schädigen. – Schäden entstehen auch, wenn es nicht wehtut und das Piepen vergeht.
+- Lösung: Das Piepen war ein Warnsignal, denn laute Musik kann Haarzellen schädigen.
 - Erklärung: Ein Piepen nach Lärm ist ein Warnsignal. Zerstörte Haarzellen wachsen nicht nach.
 - Link: [../?via=tutor#piepen-konzert](../?via=tutor#piepen-konzert)
 

@@ -122,11 +122,11 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 - Aufgabe: Bei einer Krankheit werden die Myelinscheiden von Axonen beschädigt. Was ändert sich in diesen Nerven?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Dendriten empfangen keine Signale mehr. – Die Dendriten haben keine Myelinscheide. Sie sind nicht betroffen.
-  - ✓ Das Signal wird langsamer weitergeleitet oder kommt nicht an. – Ohne Isolierung kann das Signal nicht mehr von Schnürring zu Schnürring springen.
-  - ✗ Das Signal läuft rückwärts zum Zellkörper zurück. – Die Hülle bestimmt die Geschwindigkeit, nicht die Richtung.
+  - ✓ Das Signal wird langsamer oder kommt gar nicht an. – Ohne Isolierung kann das Signal nicht mehr von Schnürring zu Schnürring springen.
+  - ✗ Die Dendriten dieser Zellen können keine Signale mehr empfangen. – Die Dendriten haben keine Myelinscheide. Sie sind nicht betroffen.
+  - ✗ Das Signal läuft rückwärts zum Zellkörper zurück statt nach vorn. – Die Hülle bestimmt die Geschwindigkeit, nicht die Richtung.
   - ✗ Das Signal wird stärker, weil die Hülle nicht mehr bremst. – Die Hülle bremst nicht. Sie macht die Leitung schnell.
-- Lösung: Das Signal wird langsamer weitergeleitet oder kommt nicht an.
+- Lösung: Das Signal wird langsamer oder kommt gar nicht an.
 - Erklärung: Die Myelinscheide macht die Leitung schnell. Ist sie beschädigt, wird das Signal langsamer oder gestört.
 - Link: [../?via=tutor#huelle-zerstoert](../?via=tutor#huelle-zerstoert)
 
@@ -135,9 +135,9 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 - Aufgabe: Zwei Nervenzellen im Vergleich. Zelle A hat wenige, kurze Dendriten. Zelle B hat viele, stark verzweigte. Welche kann Signale von mehr anderen Zellen empfangen, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zelle A, weil kurze Dendriten die Signale schneller aufnehmen. – Es kommt auf die Zahl der Kontakte an, nicht auf die Länge.
-  - ✗ Beide gleich, weil der Zellkörper alle Signale aufnimmt. – Die Signale kommen über die Dendriten. Der Zellkörper sammelt sie nur.
   - ✓ Zelle B, weil die Verzweigungen viel Platz für Kontakte bieten. – Je mehr Verzweigungen, desto mehr Zellen können sich an den Dendriten anheften.
+  - ✗ Zelle A, weil kurze Dendriten die Signale schneller aufnehmen können. – Es kommt auf die Zahl der Kontakte an, nicht auf die Länge.
+  - ✗ Beide gleich, weil der Zellkörper alle Signale selbst aufnimmt. – Die Signale kommen über die Dendriten. Der Zellkörper sammelt sie nur.
 - Lösung: Zelle B, weil die Verzweigungen viel Platz für Kontakte bieten.
 - Erklärung: Wo viele Zellen Kontakt aufnehmen sollen, braucht eine Zelle viel Oberfläche. Das schaffen viele verzweigte Dendriten.
 - Link: [../?via=tutor#zelle-vergleich](../?via=tutor#zelle-vergleich)
