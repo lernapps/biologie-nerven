@@ -118,28 +118,59 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Seiten (13 in 4 Kapiteln; Figuren Klasse 7b: Jona, Selin, Mia, Frau Berg):**
+- Kap 1 `sinne`: `reiz-reaktion` (Ball fangen, Kette wächst, Versuch Reaktionszeit), `auge` (Bau, Linse, Netzhaut, blinder Fleck, Sehfehler, Schutz; 3D), `ohr` (Schall, Trommelfell, Gehörknöchelchen, Schnecke, Haarzellen, Lärmschutz).
+- Kap 2 `nervenzelle-synapse-sucht`: Recap (tierzelle-pflanzenzelle, rauchen), `nervenzelle`, `synapse`, `sucht` (Fall).
+- Kap 3 `hormone-blutzucker`: Recap (herz-und-blutkreislauf), `hormone`, `blutzuckerregulation`, `diabetes` (Fall).
+- Kap 4 `zusammenspiel-stress`: `hormon-und-nervensystem` (Vergleich, Tabelle höchstens 3 Spalten), `stressreaktion` (Fall, Strategien).
+`auge` und `ohr` üben beide `auge-und-ohr`. Voraussetzungen, die die App nicht übt, stehen im Recap des Kapitels.
+
+**Muster (gehen nach `create` in `.agents/skills/app-content/SKILL.md`):**
+- Teile und Aufgaben: `labelled-figure` (bei Auge und Gehirn mit `model`), Text „Bau → Aufgabe, weil …“, `matching` Teil und Aufgabe. Tabelle Teil | Bau | Funktion | Grund | Stelle | Übung in `.vibe/research/struktur-funktion.md`, nach jeder Seite geführt.
+- Kette und Weg: Komponente `SignalKette` (wachsende Reiz-Reaktions-Kette, Lupe öffnet ein Glied, ab Kap 3 zweiter Weg); `ordering` mit neuem Fall (ordering+ vermerkt).
+- Versuch mit Messwerten: Anleitung für Klasse oder Zuhause (ohne Tiere), `number`-Aufgabe mit typischen Fehlwerten, Messwerte erfunden.
+- Deuten: Kurve (Blutzucker über den Tag, Daten in `src/data`) mit `single-choice` und Fehlvorstellungen als Ablenkern.
+- Modell anwenden: Staffellauf (Nervenzelle), Schlüssel-Schloss (Synapse, Hormon), Thermostat (Blutzucker): je eine Vorhersage und die Grenze des Modells.
+- Bewerten am Fall: `sucht`, `diabetes`, `stressreaktion`: Fall und Urteil, geprüft werden die Gründe (Fakt oder Wertung); keine Frage nach eigenem Konsum oder eigener Krankheit.
+- Vergleichen: `table` mit 3 Spalten und `matching` Nerv/Hormon an Fällen.
+
+**Wiederkehrende Bilder:** (1) Signalweg-Diagramm, (2) Körperumriss mit `ebene-nerven` (Gehirn, Rückenmark, Nerven) und neuer Ebene `ebene-hormone` (Drüsen). Farben als Vorschlag, im Code auf Kontrast prüfen: Nerven Linie #1b6b3a, Füllung #bfe6c8, Muster dünne Linien mit Knoten; Hormone Linie #6b5a00, Füllung #f4e88a, Muster Tropfen (Ring mit Punkt). Signalpfeil Nerv: gestrichelt, #1b6b3a; Hormonpfeil: Strich-Punkt, #6b5a00; Spitze und Strichstärke wie die Stoffpfeile aus #405.
+
+**Bilder (Stand `bilderliste.md`):** Auge: Commons „Auge (schematisch)“, deutsch, CC BY-SA 3.0 (Gegenprüfung auf Commons offen); Netzhaut: Servier retine_20 (CC BY 4.0); Ohr: Servier Oreille; Nervenzelle: Servier neurone01; Synapse: Servier synapse_04 und Commons (gemeinfrei); Hormondrüsen: Commons Endocrine (CC BY-SA 4.0); Langerhans-Inseln: Servier; Gehirn: Servier cerveau_zones2 und cerveau_06. 3D aus BodyParts3D (CC BY 4.0): Auge (Hornhaut FJ1340, Linse FJ1356, Glaskörper FJ1382, Sehnerv FJ1364/FJ1819), Gehirn (Großhirn, Kleinhirn FJ1781/FJ1830, Hirnstamm, Hypophyse FJ1796). Die Netzhaut fehlt als eigenes Teil: 2D daneben. Ohr: nicht in BodyParts3D; NIH 3D und Smithsonian prüfen, sonst Fable. Lücke an Fable nach Prüfung: Regelkreis, Insulin-Glukagon-Schema, Reflexbogen, Drogen an der Synapse, Haarzellen. Gefunden: `ebene-nerven` in den Körperumrissen der anderen Apps ist leer (`<g id="ebene-nerven"/>`); die Bilderliste sagt das Gegenteil. Ich fülle sie hier.
+
+**Komponenten (kein Block reicht, jede mit Text für Lesende ohne JavaScript, Logikmodul und Test, unter 20 kB gzip):** `SignalKette`, `Koerperumriss` (kopiert aus biologie-kreislauf, Herkunft im Kopf), `Reaktionstest` (Fallstrecke zu Zeit), `BlinderFleck`, `Tastpunkte`, `Blutzuckerkurve` (Mahlzeit, Sport, Insulin und Glukagon), `Regelkreis` (Thermostat).
+
+**Engagement je Seite (Eröffnung | Wechsel | Belohnung | Geschichte):**
+- reiz-reaktion: Lineal fangen | Kette ordnen | eigene Messreihe deuten | Mia fängt den Ball.
+- auge: blinden Fleck suchen | Bau lesen, 3D drehen | Sehfehler-Fall | Selin braucht eine Brille.
+- ohr: Weg des Schalls raten lassen nur mit Messwerten | Bau lesen | Schutzentscheidung | Jona beim Konzert.
+- nervenzelle: Staffellauf | Bau | Vorhersage „Hülle fehlt“ | Frau Berg erklärt.
+- synapse: Schlüssel und Schloss | Bau | Fehlerfall | Selin fragt „Springt der Strom?“.
+- sucht: Fall lesen | Mechanismus | Urteil mit Gründen | erfundene Figur, kein Stigma.
+- hormone: Telefon gegen Post | Drüsen | Zielzelle | Brief an alle.
+- blutzuckerregulation: Kurve lesen | Regelkreis | Vorhersage | Jonas Sporttag.
+- diabetes: Fall | Typ 1 gegen Typ 2 | Plan am Fall | Frau Berg zeigt das Messgerät.
+- hormon-und-nervensystem: Fallpaare | Tabelle | Urteil | der Hund.
+- stressreaktion: Prüfung (schnell) und Dauerstress (langsam) | beide Wege zusammen | Strategien wählen | die ganze Kette.
+
+**Neue Seite später:** Datei in `src/<kapitel>/`, `competencies` setzen, Zeile in `struktur-funktion.md`.
 
 ## Code
 
@@ -159,12 +190,26 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite reiz-reaktion: SignalKette-Komponente (Kette wächst, Lupe), Reaktionstest, Text mit Bau→Aufgabe→Grund, vier bis fünf Übungen (mind. die Hälfte Anwenden/Deuten), Quelle und Tabelle struktur-funktion
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Körperumriss kopieren (Herkunft im Kopf), Ebenen ebene-nerven und ebene-hormone füllen (Fable-Auftrag, Kontrast prüfen), Farben und Pfeilform an den Orchestrator melden
+- [ ] Seite auge: labelled-figure mit 3D-Modell aus BodyParts3D (Auge, vier Drehungen prüfen), Netzhaut 2D, blinder Fleck, Sehfehler, Schutz, Übungen
+- [ ] Seite ohr: Servier-Schema, Schnecke und Gehörknöchelchen (3D oder Fable), Lärmschutz mit Messwerten, Übungen
+- [ ] Kapitel 2: Recap, Seite nervenzelle (Staffellauf, Bau, Hülle) mit Übungen
+- [ ] Kapitel 2: Seite synapse (Schlüssel-Schloss, Botenstoffe, Spalt) mit Übungen
+- [ ] Kapitel 2: Seite sucht (Fall, Belohnungssystem, Hilfen, Bewerten am Fall) mit Übungen
+- [ ] Kapitel 3: Recap, Seite hormone (Telefon/Post, Drüsen, Zielzelle, Körperumriss) mit Übungen
+- [ ] Kapitel 3: Seite blutzuckerregulation (Regelkreis-Thermostat, Blutzuckerkurve) mit Übungen
+- [ ] Kapitel 3: Seite diabetes (Typ 1 und 2, Fall, ohne Schuld) mit Übungen
+- [ ] Kapitel 4: Seite hormon-und-nervensystem (Vergleichstabelle, zwei Wege im Diagramm) mit Übungen
+- [ ] Kapitel 4: Seite stressreaktion (beide Wege, Strategien, Hilfen) mit Übungen
+- [ ] Glossar, Medienübersicht (Nachweise, author, licence), app.yaml, Lizenzdateien (Oliver Jägle, MIT und CC BY-SA 4.0), README
+- [ ] Beide Prüfer (Lernende und Fachprüfer) über die ganze App mit Nachträgen 4 und 7; Skripte prüfen alle Antworten jeder Übung
+<!-- tasks: pages (13 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
