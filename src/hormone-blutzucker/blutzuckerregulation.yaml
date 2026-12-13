@@ -28,7 +28,7 @@ blocks:
           hormoneTexts:
             insulin: "Insulin, es senkt den Blutzucker"
             glukagon: "Glukagon, es hebt den Blutzucker"
-            keins: "von beiden nur wenig, der Blutzucker bleibt gleich"
+            keins: "beide Hormone, sie halten den Wert im Gleichgewicht"
           points:
             - { hour: 0, value: 88 }
             - { hour: 6, value: 82 }
@@ -63,7 +63,7 @@ blocks:
           Der Körper hält den Blutzucker wie ein Thermostat die Temperatur: Er misst, vergleicht und gleicht aus. Wähle unten einen Fall und lies die Schritte. Zu jedem Teil: Bau → Aufgabe, weil …
 
           - **Inselzellen der Bauchspeicheldrüse:** Zellen in kleinen Inseln im Gewebe der Drüse → messen den Blutzucker und geben Hormone ab, weil sie direkt am Blut liegen.
-          - **Insulin:** ein Hormon → senkt den Blutzucker, weil die Zellen mehr Zucker aufnehmen und Leber und Muskeln ihn als Glykogen speichern.
+          - **Insulin:** ein Hormon → senkt den Blutzucker, weil die Zellen mehr Zucker aufnehmen und Leber und Muskeln ihn als Glykogen speichern, einen Speicherstoff aus vielen Zuckermolekülen.
           - **Glukagon:** ein Hormon → hebt den Blutzucker, weil die Leber Glykogen abbaut und Zucker ins Blut abgibt.
       - type: vue-component
         component: Regelkreis

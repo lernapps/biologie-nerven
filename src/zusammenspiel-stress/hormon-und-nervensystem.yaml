@@ -70,7 +70,7 @@ blocks:
         pairs:
           - left: Eine Mücke landet auf Jonas Arm, und er schlägt in einem Sekundenbruchteil zu.
             right: das Nervensystem
-          - left: Nach dem Essen sinkt Leas Blutzucker über zwei Stunden langsam wieder.
+          - left: Nach dem Essen sinkt Selins Blutzucker über zwei Stunden langsam wieder.
             right: das Hormonsystem
           - left: Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später.
             right: beide nacheinander
@@ -91,16 +91,16 @@ blocks:
         explanation: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
       - type: number
         id: nervenweg
-        text: "Ein Nervensignal läuft mit 100 m/s von Selins Rückenmark zum Fuß, 1,2 m weit. Wie viele Millisekunden braucht es? Ein Hormon braucht für denselben Weg mit dem Blut mindestens einige Sekunden."
-        answer: 12
+        text: "Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?"
+        answer: 297
         tolerance: 1
         unit: ms
         mistakes:
-          - answer: 0.012
-            message: "0,012 sind Sekunden. Gefragt sind Millisekunden."
-          - answer: 120
-            message: "Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit."
-        explanation: 1,2 m durch 100 m/s gleich 0,012 s, das sind 12 ms. Das ist weit schneller als die Sekunden bis Stunden der Hormone.
+          - answer: 300
+            message: "300 ms braucht das Signal in der marklosen Faser insgesamt. Gefragt ist der Unterschied zur markhaltigen."
+          - answer: 3
+            message: "3 ms braucht das Signal in der markhaltigen Faser. Gefragt ist, wie viel länger die marklose braucht."
+        explanation: Markhaltig 0,3 m durch 100 m/s gleich 3 ms, marklos 0,3 m durch 1 m/s gleich 300 ms. Das sind 297 ms Unterschied.
       - type: multiple-choice
         id: zusammen
         text: Welche Aussagen beschreiben, wie Nerven und Hormone zusammenwirken?

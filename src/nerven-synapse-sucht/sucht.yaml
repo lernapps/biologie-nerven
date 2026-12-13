@@ -40,6 +40,8 @@ blocks:
             ]
       - type: text
         text: |
+          Das ist ein vereinfachtes Schulmodell. Ob jemand süchtig ist, entscheidet eine Fachperson.
+
           Fehlt das Mittel, reagiert der Körper mit **Entzug**: Unruhe, Gereiztheit, starkes Verlangen. Sucht ist keine Willensschwäche. Das Gehirn hat sich verändert und erinnert sich an die Belohnung. Hilfe zu holen ist kein Versagen: Du erreichst die **Nummer gegen Kummer** unter 116 111, kostenlos und anonym, montags bis samstags von 14 bis 20 Uhr. Beim Rauchen hilft **rauchfrei-info.de**, Telefon 0800 8 31 31 31.
       - type: definition
         term: Sucht

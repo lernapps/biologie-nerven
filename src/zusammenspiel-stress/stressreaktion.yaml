@@ -32,7 +32,7 @@ blocks:
             - label: "Nerven aktivieren den Alarm"
               text: "Das Gehirn schaltet den Teil der Nerven an, der den Körper auf Leistung bringt."
             - label: "Adrenalin ins Blut"
-              text: "Die Nebenniere gibt Adrenalin ab. Herzschlag, Atmung und Blutdruck steigen, der Blutzucker steigt."
+              text: "Das Nebennierenmark, der innere Teil der Nebenniere, gibt Adrenalin ab. Herzschlag, Atmung und Blutdruck steigen, der Blutzucker steigt."
               detail: "Weil das Signal nur wenige Nerven braucht und Adrenalin sofort ins Blut geht, ist die Wirkung nach Sekunden da."
           second:
             name: "Der langsamere Hormonweg bei anhaltendem Stress"
@@ -42,7 +42,7 @@ blocks:
               - label: "Hypophyse"
                 text: "Sie setzt das Hormon ACTH frei."
               - label: "Nebennierenrinde"
-                text: "Sie gibt Cortisol ins Blut ab."
+                text: "Sie ist der äußere Teil der Nebenniere und gibt Cortisol ins Blut ab."
               - label: "Cortisol"
                 text: "Es stellt Energie für länger bereit, zum Beispiel Traubenzucker."
         nojs: |
@@ -78,9 +78,10 @@ blocks:
         pairs:
           - left: Als der Hund bellt, rast Selins Herz sofort.
             right: Nerven und Adrenalin
-          - left: Eine halbe Stunde nach dem Schreck ist Selins Blutzucker noch erhöht.
+          - left: Hält der Stress an, stellt ein Hormon der Nebennierenrinde länger Energie bereit.
             right: Cortisol
-        distractors: [Insulin]
+          - left: Nach einer Mahlzeit sinkt Selins Blutzucker wieder.
+            right: Insulin
         explanation: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
       - type: ordering
         id: hormonkette

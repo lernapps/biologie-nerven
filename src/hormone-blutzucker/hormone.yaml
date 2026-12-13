@@ -125,21 +125,21 @@ blocks:
         explanation: Das Hormon erreicht alle Zellen, aber reagieren können nur Zellen mit dem passenden Rezeptor.
       - type: single-choice
         id: telefon-rundbrief
-        text: Welche Aufgabe übernimmt eher das Hormonsystem als das Nervensystem?
+        text: "Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Wochen ein und hält Monate an. Welche Zuordnung passt?"
         options:
-          - text: Die Hand zieht sich blitzschnell von einer heißen Herdplatte zurück.
+          - text: A und B laufen über Nerven, nur C über Hormone.
             correct: false
-            info: Das ist eine schnelle, gezielte Reaktion über Nerven.
-          - text: Die Augenlider schließen sich, wenn Staub ins Auge fliegt.
-            correct: false
-            info: Auch das ist ein schneller Reflex über Nerven.
-          - text: Mia fängt einen Ball, den Jona ihr zuwirft.
-            correct: false
-            info: Beim Ballfangen laufen Signale in Bruchteilen von Sekunden über Nerven.
-          - text: Der Körper wächst im Jugendalter über viele Wochen und Monate.
+            info: Eine Wirkung, die erst nach 40 Sekunden einsetzt und 20 Minuten anhält, ist für Nerven zu langsam und zu lang.
+          - text: A läuft über Nerven, B und C laufen über Hormone.
             correct: true
-            info: Hormone wirken über das Blut langsam und lange.
-        explanation: Was schnell und gezielt sein muss, läuft über Nerven. Was lange und im ganzen Körper wirkt, über Hormone.
+            info: Schnell und kurz passt zu Nerven, langsam und lange zu Hormonen.
+          - text: Alle drei laufen über Nerven, nur verschieden stark.
+            correct: false
+            info: Nerven wirken in Bruchteilen von Sekunden. Sekunden bis Stunden gehören zu Hormonen.
+          - text: A und B laufen über Hormone, nur C über Nerven.
+            correct: false
+            info: Eine Wirkung nach 0,2 Sekunden ist für Hormone viel zu schnell.
+        explanation: Nerven wirken schnell und kurz, Hormone brauchen Sekunden bis Stunden und wirken länger.
       - type: ordering
         id: hormonweg
         text: Das Hormon Adrenalin soll bei einem Schreck das Herz schneller schlagen lassen. Bring die Schritte in die richtige Reihenfolge.

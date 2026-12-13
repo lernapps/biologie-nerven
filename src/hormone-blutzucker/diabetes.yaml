@@ -40,11 +40,11 @@ blocks:
           - **Inselzellen:** bilden Insulin → bei Typ 1 gehen sie zugrunde, darum muss Insulin von außen kommen, weil die Zellen es sonst nicht bekommen.
           - **Zellen mit Rezeptoren für Insulin:** nehmen mit Insulin Zucker auf → bei Typ 2 reagieren sie schlecht, darum bleibt Zucker im Blut.
 
-          Typ 1 hat niemand verursacht. Typ 2 hat viele Ursachen: Übergewicht, Bewegungsmangel, eine ballaststoffarme, fett- und zuckerreiche Ernährung, Rauchen und die Familie. **Vorbeugen** kann man durch ausgewogenes Essen und viel Bewegung. Das verzögert den Beginn oft um Jahre.
+          Niemand ist an Diabetes „schuld“. Typ 1 hat niemand verursacht. Typ 2 hat viele Ursachen: Übergewicht, Bewegungsmangel, eine ballaststoffarme, fett- und zuckerreiche Ernährung, Rauchen und die Familie. **Vorbeugen** kann man durch ausgewogenes Essen und viel Bewegung. Das verzögert den Beginn oft um Jahre.
 
-          Zu viel Zucker im Blut macht durstig und müde. Über Jahre kann er Augen, Nerven, Nieren und Gefäße schädigen. Gute Behandlung senkt dieses Risiko.
+          Zu viel Zucker macht durstig und müde und kann über Jahre Augen, Nerven, Nieren und Gefäße schädigen.
 
-          **Unterzucker** ist unter etwa 70 mg/dl. Anzeichen: Zittern, Schwitzen, Heißhunger. Hilfe: schnell wirkender Zucker wie Traubenzucker oder Saft. Lea rechnet Kohlenhydrate in **KE**: 1 KE sind 10 g Kohlenhydrate.
+          **Unterzucker** ist unter etwa 70 mg/dl, mit Zittern, Schwitzen, Heißhunger. Hilfe: zuerst schnell wirkender Zucker wie Traubenzucker oder Saft, nach etwa 15 Minuten neu messen, dann eine kleine Mahlzeit. Keine Schokolade, denn Fett bremst. Wer bewusstlos ist, braucht den Notruf 112. Lea rechnet in **KE**: 1 KE sind 10 g Kohlenhydrate, früher 1 BE (Broteinheit) mit 12 g.
       - type: definition
         term: Diabetes
         explanation: Eine Krankheit, bei der zu viel Zucker im Blut bleibt, weil Insulin fehlt oder nicht richtig wirkt.
@@ -72,22 +72,24 @@ blocks:
           - text: Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut.
             correct: false
             info: Glukagon hebt den Blutzucker und senkt ihn nicht.
-          - text: Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+          - text: Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
             correct: true
             info: Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
         explanation: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
       - type: number
         id: ke-rechnen
-        text: "Lea isst Nudeln mit 70 g Kohlenhydraten. 1 KE sind 10 g Kohlenhydrate. Wie viele KE sind das?"
-        answer: 7
+        text: "Jonas alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?"
+        answer: 6
         tolerance: 0
-        unit: KE
+        unit: g
         mistakes:
-          - answer: 70
-            message: "70 sind die Gramm. Gefragt ist die Zahl der KE zu je 10 g."
-          - answer: 5.8
-            message: "Du hast durch 12 geteilt. Das gilt für die Broteinheit, hier sind es aber KE zu 10 g."
-        explanation: 70 g geteilt durch 10 g pro KE gleich 7 KE.
+          - answer: 36
+            message: "36 g sind 3 BE. Gefragt ist der Unterschied zu 3 KE."
+          - answer: 30
+            message: "30 g sind 3 KE. Gefragt ist der Unterschied zu 3 BE."
+          - answer: 0
+            message: "BE und KE sind verschieden groß: 1 BE sind 12 g, 1 KE sind 10 g."
+        explanation: 3 BE sind 36 g, 3 KE sind 30 g. Der Unterschied sind 6 g.
       - type: multiple-choice
         id: typ2-urteil
         text: "Jona sagt: „Typ 2 bekommt man nur vom Zuckeressen.“ Welche Fakten sprechen dagegen?"
@@ -98,9 +100,9 @@ blocks:
           - text: Auch Veranlagung in der Familie erhöht das Risiko.
             correct: true
             info: Nicht jeder Mensch ist gleich anfällig.
-          - text: Typ 2 ist eine Folge von zu wenig Schlaf.
+          - text: Typ 2 entsteht, weil zu viel Insulin im Blut ist.
             correct: false
-            info: Das ist keiner der bekannten Hauptrisikofaktoren.
+            info: Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
           - text: Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung.
             correct: false
             info: Diabetes ist nicht ansteckend.
