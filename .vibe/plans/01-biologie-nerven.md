@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -28,7 +28,28 @@ Lernende der Klasse 7-8 (und der Baustein `reiz-reaktion` für 5-6) verstehen, w
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+**Strang und Karte:** `biologie/mensch`, Stufe 7-8 (plus `reiz-reaktion` 5-6). Karte: https://lernapps.net/apps/map/biologie.json. Kapitel und Bausteine (ids): 1 Sinne: reiz-reaktion, auge-und-ohr (zwei Seiten Auge, Ohr); 2 Nervenzelle, Synapse, Sucht: nervenzelle, synapse, sucht; 3 Hormone und Blutzucker: hormone, blutzuckerregulation, diabetes; 4 Stress: hormon-und-nervensystem, stressreaktion. Recaps (Voraussetzungen, nicht geübt): tierzelle-pflanzenzelle (Kap 2), rauchen (Kap 2), herz-und-blutkreislauf (Kap 3).
+
+**Quellen:** `.vibe/research/fakten-kap1-2.md`, `fakten-kap3-4.md` (nur geöffnete Quellen), `bilderliste.md` (Agent läuft).
+**Ungeprüft, bleibt draußen bis belegt:** Flächenverhältnis 17:1, Hebel, Verstärkung 22x; Weitsichtigkeit; Zweipunktschwelle Rücken (nur grobe Spanne); Zweitquelle Synapse; Regelkreisbegriffe, A-/B-Zellen, Schlüssel-Schloss (mit Lernhelfer, Studyflix, Schulbuchverlag belegen); Cortisol-Zeitverlauf; gedämpfte Verdauung bei Stress; Amphetamin; Genuss-Gewöhnung-Sucht-Definition. Blutzucker: „etwa 70 bis unter 100 mg/dl nüchtern“ mit Quelle. Nervenleitung: „über 100 m/s“ markhaltig.
+
+**Orchestrator-Vorgaben:** Figuren Klasse 7b (Jona, Selin, Mia, Frau Berg). Sucht und Diabetes sachlich ohne Schuld oder Stigma; Sucht als „Bewerten am Fall“, Hilfen nennen (116 111; rauchfrei 0800 8 31 31 31). Keine Übung fragt nach eigenem Konsum oder eigener Krankheit. Bilderliste vor der Musterseite. Lücken nach Servier/NIH/BodyParts3D und Commons-Versuch gehen an Fable; je Bild steht, was geprüft wurde.
+
+**Didaktik:** Wachsende Reiz-Reaktions-Kette (Signalpfeil gestrichelt), Lupe pro Kapitel; zweiter Weg (Hormone: Post statt Telefon); Thermostat für den Regelkreis; Körperumriss mit Ebene `ebene-nerven` und Hormondrüsen. Versuche: Reaktionszeit, blinder Fleck, Tastpunkte; Messwerte in Übungen erfunden.
+
+**Kompetenzen, wie Lernende dahin kommen und welche Fehlvorstellung das Feedback fängt:**
+- reiz-reaktion: Kette an Fangversuch selbst ordnen; Reaktionszeit messen und deuten. Fehlvorstellung: Auge „sieht“ allein; Reflex läuft über das Gehirn.
+- auge-und-ohr: Bau→Funktion→Grund; Fall: Sehfehler aus Bild herleiten; Versuch blinder Fleck. Fehlvorstellung: Linse macht das Bild aufrecht; Lärm nur laut = schädlich.
+- nervenzelle: Staffellauf-Modell, Fall: was fällt aus, wenn die Hülle fehlt. Fehlvorstellung: Nerv leitet Strom wie ein Kabel.
+- synapse: Schlüssel-Schloss-Modell, Vorhersage bei blockiertem Rezeptor. Fehlvorstellung: Strom springt über die Lücke.
+- sucht: Fall mit Abwägen (Fakt/Wertung). Fehlvorstellung: Sucht ist Willensschwäche.
+- hormone: Telefon/Rundbrief-Vergleich anwenden. Fehlvorstellung: Hormone wirken nur im Gehirn.
+- blutzuckerregulation: Kurve deuten, Regelkreis ordnen. Fehlvorstellung: Insulin ist Zucker.
+- diabetes: Typen vergleichen, Plan am Fall. Fehlvorstellung: Diabetes kommt nur von Zucker.
+- hormon-und-nervensystem: Vergleich nach Weg und Geschwindigkeit an Fällen. Fehlvorstellung: Hormone sind einfach langsamere Nerven.
+- stressreaktion: schnelle und langsame Phase an einem Fall trennen. Fehlvorstellung: Stress ist immer schlecht.
+
+**Umfang:** Drin: 10 Bausteine, Stufe 7-8, Deutsch. Raus: Zyklus (#413), Rauchen-Schäden (#411), Verhalten (#416). Datenbereich: Reaktionszeit 0,15-0,25 s; Blutzucker Spanne; Diabetes-Zahlen nur grob mit Jahr. Sprache: nur Deutsch.
 
 ## Explore
 
@@ -53,20 +74,21 @@ Lernende der Klasse 7-8 (und der Baustein `reiz-reaktion` für 5-6) verstehen, w
       skills and adds the archetype's tasks to this plan.
 - [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so; Plan-Checkpoint jetzt, Bilderliste vor der Musterseite; Lücken nach Servier/NIH/BodyParts3D und Commons-Versuch an Fable; Klasse 7b ok; Auge und Ohr auf zwei Seiten; ungeprüfte Fakten draußen, Blutzucker als Spanne; Sucht und Diabetes ohne Schuld, keine Übung nach eigenem Konsum oder eigener Krankheit.
 
 ### Answers
 
