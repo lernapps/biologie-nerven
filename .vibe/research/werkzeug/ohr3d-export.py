@@ -18,7 +18,7 @@ TEILE = {
     "Incus.r": "amboss",
     "Stapes.r": "steigbuegel",
     "Cochlea.r": "schnecke",
-    "Vestibule.r": "vestibulum",
+    "Vestibule.r": "bogengaenge",
 }
 bpy.ops.wm.open_mainfile(filepath=blend, use_scripts=False)
 os.makedirs(out, exist_ok=True)

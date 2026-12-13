@@ -1,0 +1,16 @@
+# Nachweis zu models/ohr.glb, den die Medienübersicht aufführt. Gebaut mit .vibe/research/werkzeug/ohr3d-export.py
+# und ohr3d.mjs.
+title: Mittelohr und Innenohr (rechtes Ohr)
+source: >-
+  Bearbeitung von Z-Anatomy, Blender-Vorlage "Z-Anatomy.zip" (Datei Z-Anatomy/Startup.blend) aus
+  https://github.com/Z-Anatomy/Models-of-human-anatomy, Stand des Commits 9fbdbc3a vom 2026-12-13, abgerufen am
+  2026-12-13: "Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0" (ursprüngliche Lizenz CC BY-SA 4.0, laut
+  Readme und Z-LICENSE gilt sie für alles vor 2027 Geteilte). Z-Anatomy beruht auf "BodyParts3D, © The Database Center
+  for Life Science" und nennt als Referenzmodell für das Innenohr "Anatomy of the Inner Ear" (University of Dundee
+  School of Medicine). Benutzte Teile, nur rechtes Ohr: Trommelfell (Tympanic membrane.r), Hammer (Malleus.r), Amboss
+  (Incus.r), Steigbügel (Stapes.r), Schnecke (Cochlea.r), Vorhof und Bogengänge (Vestibule.r). Bearbeitet: die sechs
+  Teile aus dem ganzen Körper herausgelöst, Glättung der Vorlage angewendet, gedreht (Blick von vorn, außen ist
+  links), zentriert und verkleinert, jedes Teil mit einer eigenen Farbe eingefärbt, Trommelfell sowie Vorhof und
+  Bogengänge durchscheinend (Farben sind nicht naturgetreu). Die Formen sind nicht verändert und nicht vereinfacht.
+author: Z-Anatomy (Gauthier Kervyn und Mitwirkende) nach BodyParts3D (Kousaku Okubo, DBCLS), bearbeitet für diese App
+licence: CC-BY-SA-4.0

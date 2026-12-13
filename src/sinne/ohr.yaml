@@ -32,6 +32,21 @@ blocks:
         source: "Servier Medical Art, Ear (Oreille.png), https://smart.servier.com; verkleinert, als WebP gespeichert"
         author: Servier Medical Art
         licence: CC-BY-4.0
+      - type: labelled-figure
+        image: images/ohr-3d-poster.webp
+        model: models/ohr.glb
+        alt: "Das rechte Mittel- und Innenohr als Modell. 1 Trommelfell, die rosa Scheibe links. 2 Hammer, der orange Knochen daran. 3 Amboss, der grüne Knochen. 4 Steigbügel, der blaue Knochen. 5 Schnecke, die violette aufgerollte Röhre rechts unten."
+        caption: "Die Kette aus Trommelfell, drei Gehörknöchelchen und Schnecke als Modell. Du kannst es drehen."
+        legend: true
+        labels:
+          - { marker: "1", x: 35.2, y: 69.6, text: Trommelfell, node: trommelfell }
+          - { marker: "2", x: 30.9, y: 37.7, text: Hammer, node: hammer }
+          - { marker: "3", x: 39.5, y: 49.8, text: Amboss, node: amboss }
+          - { marker: "4", x: 47, y: 55, text: Steigbügel, node: steigbuegel }
+          - { marker: "5", x: 66.1, y: 72.2, text: Schnecke, node: schnecke }
+        source: "Bearbeitung von Z-Anatomy, Fassung unter CC BY-SA 4.0, abgerufen am 2026-12-13 (github.com/Z-Anatomy/Models-of-human-anatomy); Poster ist ein Rendering des Modells"
+        author: "Z-Anatomy, bearbeitet von Oliver Jägle"
+        licence: CC-BY-SA-4.0
       - type: text
         text: |
           Der Weg des Schalls, Teil für Teil: Bau → Aufgabe, weil …
