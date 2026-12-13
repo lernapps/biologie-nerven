@@ -79,8 +79,7 @@ zieht die Hand zurück, fast bevor er den Schmerz spürt. Das Signal läuft nur 
 
 #### Wie lange dauert die Kette?
 
-Das Lineal fällt bei jedem Versuch gleich und wird dabei immer schneller. Je später du zugreifst, desto weiter ist es gefallen. Aus der Strecke lässt sich darum die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Bei jungen
-Menschen liegt sie meist bei etwa 0,2 Sekunden.
+Das Lineal fällt bei jedem Versuch gleich und wird dabei immer schneller. Je später du zugreifst, desto weiter ist es gefallen. Aus der Strecke lässt sich darum die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Sie beträgt meist einige Zehntelsekunden.
 
 Fallstrecke des Lineals und Reaktionszeit:
 - Fallstrecke | Reaktionszeit
@@ -111,10 +110,10 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 - Aufgabe: Jona tritt barfuß auf einen Legostein und zieht den Fuß sofort weg. Mia sieht einen Ball und fängt ihn. Worin unterscheiden sich die beiden Wege?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet. – Der Weg über das Rückenmark ist kürzer. Darum zieht Jona den Fuß weg, fast bevor er den Schmerz spürt.
+  - ✗ Beim Legostein läuft das Signal zuerst ins Gehirn und erst von dort zurück zum Fuß. – Das ist der lange Weg des Balls.
   - ✗ Beim Legostein braucht der Körper keinen motorischen Nerv, weil der Fuß von selbst reagiert. – Auch ein Reflex braucht den Befehl über einen motorischen Nerv zum Muskel.
-  - ✗ Beim Ball laufen die Signale in den Nerven langsamer, weil das Gehirn sie bremst. – Die Signale laufen nicht langsamer. Der Weg ist länger, weil das Gehirn mit beteiligt ist.
-  - ✗ Nur beim Ball nimmt eine Sinneszelle einen Reiz auf, der Legostein wird direkt vom Muskel gespürt. – In beiden Fällen nehmen Sinneszellen den Reiz auf. Muskeln spüren nichts, sie führen Befehle aus.
+  - ✓ Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet. – Der Weg über das Rückenmark ist kürzer.
+  - ✗ Beim Ball laufen die Signale in den Nerven langsamer, weil das Gehirn sie bremst. – Die Signale sind nicht langsamer, der Weg ist länger.
 - Lösung: Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet.
 - Erklärung: Wo umgeschaltet wird, bestimmt die Länge des Weges.
 - Link: [../?via=tutor#legostein-ball](../?via=tutor#legostein-ball)
@@ -126,21 +125,22 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 - Lösung: 0,17 s (erlaubte Abweichung: 0,01 s)
 - Erklärung: Der Wert 31 cm passt nicht zu den anderen. Die vier übrigen haben den Mittelwert 15 cm, und dazu gehören laut Tabelle 0,17 s.
 - Typische Fehler und was die App sagt:
-  - 0.19: Dann hast du den Wert 31 cm mitgerechnet. Er stammt aus einem Versuch, bei dem Tim nicht aufgepasst hat.
-  - 0.15: 0,15 ist nicht die Strecke: Das Lineal ist 15 cm gefallen. Gefragt ist die Zeit, die du in der Tabelle für diese Strecke findest.
+  - 0.19: Du hast 31 cm mitgerechnet. Tim hat dort nicht aufgepasst.
+  - 0.15: 0,15 sind nicht die Zentimeter: Das Lineal ist etwa 15 cm gefallen. Gefragt ist die Zeit, die du in der Tabelle zu dieser Strecke findest.
+  - 0.2: Gefragt ist der Wert zu Tims Messungen. Lies ihn in der Tabelle ab.
   - 15: 15 sind die Zentimeter. Gefragt ist die Zeit in Sekunden.
 - Link: [../?via=tutor#lineal-tim](../?via=tutor#lineal-tim)
 
 ### Aufgabe nerv-durchtrennt
 
-- Aufgabe: Bei einem Unfall wird der sensorische Nerv vom Daumen zum Rückenmark durchtrennt. Der motorische Nerv zum Daumenmuskel und der Muskel sind heil. Der Daumen liegt auf einer heißen Herdplatte. Was geschieht?
+- Aufgabe: Bei einem Unfall wird der sensorische Nerv vom Daumen zum Rückenmark durchtrennt. Der motorische Nerv zum Daumenmuskel und der Muskel sind heil. Der Daumen liegt unbemerkt auf einer heißen Herdplatte. Was geschieht beim Reflex?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Daumen bleibt liegen, weil das Signal nie im Rückenmark ankommt. – Ohne Signal vom Daumen gibt es keinen Befehl an den Muskel, auch bei einem Reflex nicht.
-  - ✗ Der Daumen zuckt zurück, weil der Reflex nur den motorischen Nerv braucht. – Der Befehl entsteht erst, wenn ein Signal vom Daumen im Rückenmark ankommt. Dafür braucht es den sensorischen Nerv.
-  - ✗ Der Daumen zuckt langsamer zurück, weil das Gehirn den Weg übernimmt. – Das Gehirn bekommt ohne den sensorischen Nerv auch kein Signal vom Daumen.
-  - ✗ Der Muskel am Daumen kann sich nicht mehr zusammenziehen. – Der Muskel und sein motorischer Nerv sind heil. Es fehlt nur das Signal, das den Befehl auslöst.
-- Lösung: Der Daumen bleibt liegen, weil das Signal nie im Rückenmark ankommt.
+  - ✗ Der Daumen zuckt zurück, weil der Reflex nur den motorischen Nerv braucht. – Ohne sensorischen Nerv kommt kein Signal im Rückenmark an.
+  - ✓ Der Daumen bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt. – Ohne Signal gibt es keinen Befehl an den Muskel.
+  - ✗ Der Daumen zuckt langsamer zurück, weil dann das Gehirn den Weg übernimmt. – Auch das Gehirn bekommt kein Signal vom Daumen.
+  - ✗ Der Muskel am Daumen kann sich nicht mehr zusammenziehen. – Muskel und motorischer Nerv sind heil. Es fehlt das Signal.
+- Lösung: Der Daumen bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
 - Erklärung: Fällt der sensorische Nerv aus, kommt kein Signal an, auch wenn Muskel und motorischer Nerv gesund sind.
 - Link: [../?via=tutor#nerv-durchtrennt](../?via=tutor#nerv-durchtrennt)
 
@@ -148,6 +148,6 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 
 - Aufgabe: Drei Kinder haben verschiedene Probleme. Wo ist die Kette jeweils unterbrochen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Hand spürt nichts, lässt sich aber normal bewegen. – der sensorische Nerv der Hand; Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist. – der motorische Nerv der Hand; Licht fällt ins Auge, aber das Kind sieht nichts. Spüren und Bewegen sind normal. – die Sinneszellen im Auge
-- Erklärung: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Sieht das Auge nichts, fehlt schon die Aufnahme des Reizes.
+- Lösung: Die Hand spürt nichts, lässt sich aber normal bewegen. – der sensorische Nerv der Hand; Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist. – der motorische Nerv der Hand; Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Sehnerv und Gehirn sind in Ordnung. – die Sinneszellen im Auge
+- Erklärung: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Nimmt das Auge kein Licht auf, fehlt schon die Aufnahme des Reizes.
 - Link: [../?via=tutor#ausfall-glied](../?via=tutor#ausfall-glied)
