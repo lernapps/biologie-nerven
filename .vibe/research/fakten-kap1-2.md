@@ -238,3 +238,13 @@ Kennzeichnung: [gesichert] = mind. 2 geöffnete Quellen oder 1 Fachquelle plus F
 
 ## Zusammenfassung "nicht geprüft" (Pflichtliste)
 Flächenverhältnis 17:1, Hebel 1,4, Gesamtverstärkung 22x; Zweipunktschwelle Rücken eindeutig; Weitsichtigkeit; Nerv als Axonbündel (wörtlich); 120 m/s (nur "über 100 m/s" gesehen); Lineal-Versuch aus Schul-PDF (nicht lesbar); Verordnungstext Lärm (80/85 dB(A) nur über UBA); Amphetamin; Glücksspiel; Alkohol-Jugendschutz; Genuss/Gewöhnung/Sucht-Definition; Stärken-Codierung durch Häufigkeit (nur teilweise).
+
+---
+
+## Nachtrag 2026-12-13: Belege für die Musterseite reiz-reaktion
+
+Geöffnet (nur diese):
+- Klexikon Gehirn https://klexikon.zum.de/wiki/Gehirn: Gehirn „gut geschützt im Schädel“; Nervenzellen „über feine Ausläufer mit anderen Nervenzellen verbunden“, „riesiges Netz“, ca. 100 Milliarden; „verarbeitet sie und sendet Befehle“. (Belegt: Schutz durch Schädel, Verschaltung, Verarbeitung.)
+- Studyflix https://studyflix.de/biologie/reiz-reaktions-schema-4913: Gehirn verarbeitet und sendet ein Signal; „Reflexe … nur im Rückenmark umgeschaltet“; Zentrales Nervensystem = Rückenmark, Gehirn. (Belegt: Reflex im Rückenmark. „Gehirn erfährt es erst danach“ steht nicht wörtlich da.)
+- Wikipedia Reaktionszeit (Begriffsklärung): nur „mindestens einige Zehntelsekunden“ (Schreckzeit). Seite formuliert deshalb: „Sie beträgt meist einige Zehntelsekunden.“
+Nicht erreichbar (404/503): Klexikon Nervensystem, Klexikon Rückenmark, Lernhelfer Nervensystem, Lernhelfer Reflex, DocCheck Rückenmark. Weiter ungeprüft: Rückenmark im Kanal der Wirbelsäule (Schulwissen aus Klasse 5-6, Klexikon Skelett), „Nerven von Haut und Muskeln liegen im Rückenmark dicht beieinander“.
