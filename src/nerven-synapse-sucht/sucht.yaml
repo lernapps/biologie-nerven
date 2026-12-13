@@ -1,0 +1,116 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sucht"
+description: "Genuss, Gewöhnung und Sucht unterscheiden und erklären, wie Suchtmittel und Verhaltenssüchte das Belohnungssystem verändern."
+competencies: [sucht]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mias Onkel Tom hat zwanzig Jahre geraucht. Jetzt möchte er aufhören und schafft es nicht. Mia fragt Frau Berg, warum das so schwer ist. Nach dieser Seite kannst du Genuss, Gewöhnung und Sucht unterscheiden und erklären, was dabei im Gehirn geschieht.
+  - type: section
+    id: erklaerung
+    title: Was im Gehirn geschieht
+    blocks:
+      - type: text
+        text: |
+          Dein Gehirn hat ein **Belohnungssystem**. Wenn dir etwas gelingt oder gut schmeckt, geben Nervenzellen den Botenstoff **Dopamin** ab. Er ist ein Lernsignal: Das Gehirn merkt sich, was sich gelohnt hat, und will es wiederholen. Das ist sinnvoll, weil du so zum Beispiel Essen suchst.
+
+          Suchtmittel nutzen dieses System aus, jedes an einer anderen Stelle der Synapse:
+
+          - **Nikotin** passt an Rezeptoren der Empfängerzelle wie ein Botenstoff und löst die Abgabe von Dopamin aus. Wer oft raucht, bildet mehr Rezeptoren und braucht mehr Nikotin für dieselbe Wirkung.
+          - **Kokain** blockiert, dass Botenstoffe aus dem Spalt zurückgeholt werden. Sie bleiben länger dort, und das Signal bleibt an.
+          - **Verhaltenssüchte** wie Spiele oder soziale Medien brauchen keinen Stoff. Neue Nachrichten oder Spielerfolge wirken auf dasselbe Belohnungssystem.
+      - type: table
+        caption: "Drei Stufen im Überblick"
+        header: ["Stufe", "Woran du sie erkennst", "Beispiel"]
+        rows:
+          - ["**Genuss**", "Man mag etwas und kann es auch lassen.", "Jona spielt am Wochenende gern ein Spiel."]
+          - [
+              "**Gewöhnung**",
+              "Der Körper braucht immer mehr für dieselbe Wirkung.",
+              "Ben braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.",
+            ]
+          - [
+              "**Sucht**",
+              "Starkes Dauerverlangen, Kontrollverlust, Unruhe beim Weglassen.",
+              "Ben spielt nachts weiter, obwohl er aufhören will.",
+            ]
+      - type: text
+        text: |
+          Fehlt das Mittel, reagiert der Körper mit **Entzug**: Unruhe, Gereiztheit, starkes Verlangen. Sucht ist keine Willensschwäche. Das Gehirn hat sich verändert und erinnert sich an die Belohnung. Hilfe zu holen ist kein Versagen: Du erreichst die **Nummer gegen Kummer** unter 116 111, kostenlos und anonym, montags bis samstags von 14 bis 20 Uhr. Beim Rauchen hilft **rauchfrei-info.de**, Telefon 0800 8 31 31 31.
+      - type: definition
+        term: Sucht
+        explanation: Ein starkes Dauerverlangen nach einem Stoff oder einem Verhalten. Betroffene wollen aufhören und schaffen es nicht, und der Körper reagiert, wenn es fehlt.
+      - type: definition
+        term: Belohnungssystem
+        explanation: Nervenzellen im Gehirn, die Dopamin abgeben, wenn etwas gut gelaufen ist. So lernt das Gehirn, was es wiederholen soll.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für dieselbe Wirkung. Sucht heißt: Kontrollverlust und Entzug beim Weglassen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: stufen-zuordnen
+        text: Ordne jeden Fall der richtigen Stufe zu.
+        pairs:
+          - left: Selin spielt gern am Sonntag und hört auf, wenn sie etwas anderes vorhat.
+            right: Genuss
+          - left: Leo braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule.
+            right: Gewöhnung
+          - left: Nico spielt nachts weiter, obwohl er Streit hat und aufhören will, und wird ohne Spiel gereizt.
+            right: Sucht
+        explanation: Für die Stufen zählt, ob man kontrollieren kann, was man tut, und wie der Körper reagiert, wenn es fehlt.
+      - type: single-choice
+        id: entzug-deuten
+        text: Onkel Tom raucht eine Woche lang gar nicht. Er ist unruhig und gereizt und denkt ständig an Zigaretten. Was erklärt das am besten?
+        options:
+          - text: Er hat zu wenig Willenskraft.
+            correct: false
+            info: Das Gehirn hat sich an Nikotin gewöhnt. Willenskraft allein erklärt es nicht.
+          - text: Sein Körper reagiert auf das fehlende Nikotin mit Entzug.
+            correct: true
+            info: Das Gehirn hat sich auf das Nikotin eingestellt, und fehlt es, entsteht Unruhe.
+          - text: Zigaretten beruhigen ihn, weil Rauch die Nerven entspannt.
+            correct: false
+            info: Nikotin wirkt an den Rezeptoren. Die Unruhe entsteht beim Weglassen.
+        explanation: Das Gehirn hat sich auf Nikotin eingestellt. Fehlt es, entsteht Entzug.
+      - type: matching
+        id: wirkstelle
+        text: Auf drei verschiedene Weisen wirkt etwas auf das Belohnungssystem. Ordne jede Wirkung dem richtigen Beispiel zu.
+        pairs:
+          - left: Der Stoff bindet an Rezeptoren der Empfängerzelle und ahmt einen Botenstoff nach.
+            right: Nikotin
+          - left: Der Stoff verhindert, dass Botenstoffe aus dem Spalt zurückgeholt werden.
+            right: Kokain
+          - left: Es gibt keinen Stoff. Spielerfolge und neue Nachrichten lösen die Belohnung aus.
+            right: Eine Verhaltenssucht
+        explanation: Alle drei greifen am Belohnungssystem an, aber an verschiedenen Stellen der Synapse oder ganz ohne Stoff.
+      - type: multiple-choice
+        id: urteil
+        text: "Jona sagt über Onkel Tom: „Der ist selbst schuld und soll einfach aufhören.“ Welche Gründe sprechen gegen diese Aussage?"
+        options:
+          - text: Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht.
+            correct: true
+            info: Das ist ein Fakt über das Gehirn.
+          - text: Hilfe wie Beratung am Telefon macht das Aufhören leichter.
+            correct: true
+            info: Beratung wie rauchfrei-info.de gibt es kostenlos.
+          - text: Wer raucht, kann jederzeit aufhören, wenn er nur will.
+            correct: false
+            info: Genau das gilt bei Sucht nicht.
+          - text: Tom hat die Sucht mit Absicht gewählt.
+            correct: false
+            info: Eine Sucht entsteht schrittweise, niemand entscheidet sich für sie.
+        explanation: Fakten sind Gründe. Dass jemand „selbst schuld“ ist, ist eine Wertung, die die Fakten nicht stützen.
