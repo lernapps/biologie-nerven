@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier"
+recap: [biologie/tierzelle-pflanzenzelle, biologie/rauchen]
+blocks:
+  - type: section
+    id: wiederholung
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Für dieses Kapitel brauchst du zwei Dinge aus anderen Apps. Prüfe dich selbst.
+
+          - **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma, Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden. Hier brauchst du vor allem: Eine Tierzelle hat eine Zellmembran, Zellplasma und einen Zellkern, der die Zelle steuert.
+          - **Rauchen:** Ich kann beschreiben, wie Rauchen Lunge und Kreislauf schädigt und warum Nikotin abhängig macht. Hier brauchst du vor allem: Nikotin gelangt mit dem Blut ins Gehirn.
+      - type: self-test
+        question: "Welchen Teil hat jede Tierzelle, aber keine Pflanzenzelle als feste Begrenzung außen?"
+        options:
+          - text: "Eine Zellwand."
+            correct: false
+            info: "Eine Zellwand haben Pflanzenzellen, nicht Tierzellen."
+          - text: "Nur die Zellmembran."
+            correct: true
+            info: "Tierzellen werden außen nur von der Zellmembran begrenzt."
+          - text: "Einen Chloroplasten."
+            correct: false
+            info: "Chloroplasten gibt es nur in grünen Pflanzenzellen."
+        right: "Stimmt. Auch die Nervenzelle ist eine Tierzelle, sie hat nur ungewöhnlich lange Fortsätze."
+        wrong: "Schau noch einmal bei „Tierzelle und Pflanzenzelle“ nach."

@@ -22,11 +22,16 @@ koerper-atmung.svg                 nur Atmungsorgane, transparent
 koerper-kreislauf.svg              nur Herz und Blutgefäße, transparent
 koerper-atmung-mit-umriss.svg      Atmung auf Umriss
 koerper-kreislauf-mit-umriss.svg   Kreislauf auf Umriss
-koerper-gesamt.svg                 alle Ebenen übereinander + leerer Platzhalter (Nerven)
+koerper-nerven.svg                 nur Gehirn, Rückenmark und Nerven, transparent
+koerper-hormone.svg                nur Hormondrüsen (mit Gehirn-Linie und Nieren zur Orientierung), transparent
+koerper-nerven-mit-umriss.svg      Nerven auf Umriss
+koerper-hormone-mit-umriss.svg     Hormondrüsen auf Umriss
+koerper-gesamt.svg                 alle Ebenen übereinander
 koerper-umriss-README.txt          diese Datei
 werkzeug/ebenen.mjs                Erzeuger-Skript für Atmung und Kreislauf: schreibt die vier
                                    Dateien oben neu und setzt die Gruppen in koerper-gesamt.svg
                                    (mehrfach ausführbar); gibt die Kontrastwerte aus
+werkzeug/ebenen-nerven-hormone.mjs Erzeuger-Skript für Nerven und Hormone, gleiche Arbeitsweise
 werkzeug/zeichnung.mjs             setzt koerper-gesamt.svg in src/components/
                                    KoerperumrissZeichnung.ts um (formatiert mit vp fmt)
 werkzeug/preview.cjs               Vorschau-Skript (Playwright), schreibt nach preview/
@@ -36,16 +41,16 @@ preview/                           PNG-Kontrollbilder (360/1280 px, weiß/dunkel
                                    je Ebene "gesamt-<ebene>-*", Ausschnitte "zoom-*")
 
 Alle SVGs: viewBox="0 0 400 900", Hintergrund transparent, kein Text, kein Skript,
-keine externen Verweise, keine Schriften. Größe: 3-64 kB (gesamt: 64 kB).
-KoerperumrissZeichnung.ts (alle Ebenen) ist gzip 11,2 kB groß (Grenze 20 kB).
+keine externen Verweise, keine Schriften. Größe: 3-77 kB (gesamt: 77 kB).
+KoerperumrissZeichnung.ts (alle Ebenen) ist gzip 13,5 kB groß (Grenze 20 kB).
 Jede Datei hat <title> und <desc> (deutsch) und role="img".
 
 GRUPPEN-IDs
 -----------
-ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf
-Platzhalter (leer, nur in koerper-gesamt.svg): ebene-nerven
+ebene-umriss, ebene-skelett, ebene-muskeln, ebene-verdauung, ebene-atmung, ebene-kreislauf,
+ebene-nerven, ebene-hormone
 Reihenfolge in koerper-gesamt.svg von unten nach oben:
-umriss, skelett, muskeln, verdauung, atmung, kreislauf, nerven.
+umriss, skelett, muskeln, verdauung, atmung, kreislauf, nerven, hormone.
 Schalten z. B. per CSS  #ebene-muskeln{display:none}  oder Attribut display="none".
 In koerper-gesamt.svg sind alle Ebenen sichtbar; die Muskeln verdecken dann große
 Teile des Skeletts. Für die Seiten also Ebenen gezielt ein-/ausblenden.
@@ -74,6 +79,15 @@ Kreislauf  Linie #6b1a6b (Violett-Purpur), Füllung #e3b5e3
            Arterien DURCHGEZOGEN, Venen GESTRICHELT (Stärke 3, Aorta und Hohlvene 5).
            Keine Rot/Blau-Kodierung: Arterie und Vene unterscheiden sich nur über die
            Strichart, die Ebene von allen anderen über Farbe UND Gitter/Hülle.
+Nerven     Linie #3d4a5c (Schiefergrau-Blau), Füllung #d5dbe5
+           Muster: dünne durchgezogene Nervenlinien (Stärke 1,3-2,2) auf heller Hülle mit
+           kleinen Knoten (helle Kreise mit dunklem Rand) am Rückenmark und an Verzweigungen;
+           Rückenmark als dunkler Strang mit hellem Kern; Großhirn glatt gefüllt mit
+           Furchen-Linien, Kleinhirn mit feinen Querlinien (Muster)
+Hormone    Linie #6b5a00 (Olivgold), Füllung #f4e88a; Nieren nur hell (#fbf7d9, gestrichelt)
+           Muster: kleine Tropfen in Schilddrüse, Nebennieren und Bauchspeicheldrüse;
+           Hypophyse als Kreis mit Punkt am Stiel unter der Kappe des Hypothalamus;
+           Großhirn-Umriss nur als gestrichelte Orientierungslinie
 
 Muster-IDs (<pattern> in <defs>, Präfix je Datei, keine Konflikte):
 koerper-muskeln.svg              mu-faser-laengs, mu-faser-arm, mu-faser-delta, mu-faser-brust, mu-faser-schraeg
@@ -84,8 +98,13 @@ koerper-atmung.svg               at-blaeschen
 koerper-atmung-mit-umriss.svg    atu-blaeschen
 koerper-kreislauf.svg            kr-gitter
 koerper-kreislauf-mit-umriss.svg kru-gitter
-koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter
-title/desc-IDs: um-, sk-, mu-, vd-, at-, kr-, sku-, muu-, vdu-, atu-, kru-, ge-
+koerper-nerven.svg               ne-blaetter
+koerper-nerven-mit-umriss.svg    neu-blaetter
+koerper-hormone.svg              ho-tropfen
+koerper-hormone-mit-umriss.svg   hou-tropfen
+koerper-gesamt.svg               ge-mu-faser-…, ge-vd-punkte, ge-at-blaeschen, ge-kr-gitter,
+                                 ge-ne-blaetter, ge-ho-tropfen
+title/desc-IDs: um-, sk-, mu-, vd-, at-, kr-, ne-, ho-, sku-, muu-, vdu-, atu-, kru-, neu-, hou-, ge-
 (jeweils …titel / …beschr)
 
 Kontrast (WCAG-Verhältnis, gerechnet):
@@ -96,6 +115,8 @@ Muskeln          6,6                              3,7                          7
 Verdauung        5,1                              3,6                          5,8
 Atmung           6,0                              4,9                          6,8
 Kreislauf        9,3                              6,0                         10,6
+Nerven           8,0                              6,5                          9,0
+Hormone          6,0                              5,4                          6,8
 Gegen die helle Körperfläche liegen alle Linien über 4,5:1. Auf der EIGENEN Füllung
 erreichen Muskel- und Verdauungslinien nur ca. 3,6-3,7:1 (über 3:1 für Grafik, unter
 4,5:1) - das folgt aus den vorgegebenen Farbpaaren. Auf dunklem Seitenhintergrund
@@ -154,6 +175,23 @@ Lungenvene (Stumpf, rechts i.B.) 60,5 %  28,0 %   (242, 252)
 Halsarterie                      53,0 %  19,4 %   (212, 175)
 Armarterie / Armvene             77,8 %  39,7 %   (311, 357) / 79,5 % 39,3 % (318, 354)
 Beinarterie / Beinvene           58,5 %  71,1 %   (234, 640) / 60,3 % 71,1 % (241, 640)
+Gehirn (Großhirn)                50,0 %   6,9 %   (200,  62)
+Kleinhirn (rechts im Bild)       54,0 %   9,9 %   (216,  89)
+Hirnstamm                        50,0 %  12,2 %   (200, 110)
+Rückenmark (Mitte Brust)         50,0 %  28,9 %   (200, 260)
+Rumpfnerv (rechts im Bild)       58,0 %  28,7 %   (232, 258)
+Armgeflecht (Knoten Schulter)    61,5 %  23,4 %   (246, 211)
+Armnerv (Ellbogen, Knoten)       80,5 %  39,2 %   (322, 353)
+Beingeflecht (Knoten Becken)     56,5 %  49,6 %   (226, 446)
+Ischiasnerv (Oberschenkel Mitte) 62,8 %  61,1 %   (251, 550)
+Ischiasnerv (Teilung am Knie)    62,3 %  70,0 %   (249, 630)
+Hypophyse                        50,0 %  10,4 %   (200,  94)
+Hypothalamus                     50,0 %   9,3 %   (200,  84)
+Schilddrüse                      50,0 %  20,2 %   (200, 182); Lappen (210, 181) / (190, 181)
+Nebenniere rechts im Bild        56,3 %  35,2 %   (225, 317)   = linke Nebenniere
+Nebenniere links im Bild         43,8 %  35,8 %   (175, 322)   = rechte Nebenniere
+Niere rechts / links im Bild     57,0 %  38,3 %   (228, 345) / 43,0 % 38,9 % (172, 350)
+Bauchspeicheldrüse (Hormone)     55,0 %  39,7 %   (220, 357)
 Das Herz selbst (x 188-233, y 236-286) trägt keine Beschriftung; Hinweislinien von
 außen heranführen, z. B. von rechts im Bild.
 
@@ -161,7 +199,7 @@ Hilfsmaße der Figur: Scheitel y 30, Kinn ca. y 153, Schulterhöhe y 195-208,
 Achsel (262 | 246), Taille y 345, Schritt (200 | 486), Knie y 645, Sohle y 872.
 Armachse: vom Schultergelenk (272 | 212) um 17° abgespreizt.
 Der Brustraum x 150-250, y 200-285 ist jetzt mit Lunge und Herz belegt (Zwerchfell
-bis y 303). Freier Raum für spätere Ebenen: Kopf oberhalb y 120 (Gehirn).
+bis y 303). Das Gehirn belegt den Kopf von y 40 bis y 97.
 
 VEREINFACHUNGEN
 ---------------
@@ -227,6 +265,25 @@ Kreislauf
   Organgefäße (Niere, Darm, Leber), keine Kapillaren.
 - Venen und Arterien kreuzen sich an Schulter und Becken; das ist der Vereinfachung
   geschuldet.
+Nerven
+- Gehirn von vorn: Großhirn mit Längsspalte und wenigen Furchen; das Kleinhirn (liegt
+  eigentlich hinten unten) schaut als zwei gestreifte Hälften unter dem Großhirn hervor;
+  der Hirnstamm ist bis zum Hals verlängert und verdeckt Nase und Mund des Schädels.
+- Rückenmark von y 152 bis y 352 (Höhe der oberen Lendenwirbel), darunter nur noch eine
+  dünne Linie für die Nervenwurzeln. Statt 31 Nervenpaaren: 5 zum Armgeflecht, 6 im
+  Brustkorb, 3 in der Lende, 4 zum Beingeflecht.
+- Je Arm ein Nerv außen am Oberarm, am Ellbogen zwei Hauptäste bis in die Finger; je Bein
+  der Ischiasnerv außen am Oberschenkel (eigentlich hinten), am Knie Teilung in zwei Äste.
+  Sehnerv und ein Gesichtsnerv nur als kurze Fortsätze. Kein vegetatives Nervensystem.
+- Nerven und Blutgefäße liegen in Armen und Beinen dicht nebeneinander und kreuzen sich.
+Hormone
+- Nur vier Drüsen: Hypophyse (mit Hypothalamus als Kappe), Schilddrüse, zwei Nebennieren,
+  Bauchspeicheldrüse. Keine Keimdrüsen, keine Zirbeldrüse, kein Thymus.
+- Hypophyse und Schilddrüse sind größer gezeichnet als in Wirklichkeit, damit man sie
+  bei 360 px Breite noch sieht. Die Niere links im Bild liegt 5 Einheiten tiefer.
+- Die Bauchspeicheldrüse liegt an derselben Stelle wie in der Verdauungsebene, ist hier
+  aber etwas größer und reicht mit dem Kopf über die Körpermitte nach links im Bild.
 Allgemein
 - Die Figur ist streng spiegelsymmetrisch (rechte Bildhälfte gespiegelt), außer den
-  Ebenen Verdauung, Atmung (Herzbucht) und Kreislauf (Herz, Aorta, Hohlvene).
+  Ebenen Verdauung, Atmung (Herzbucht), Kreislauf (Herz, Aorta, Hohlvene) und Hormone
+  (Bauchspeicheldrüse, Höhe der Nieren).

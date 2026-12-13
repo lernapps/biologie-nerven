@@ -1,15 +1,15 @@
 <script setup lang="ts">
 // The outline of the body from the front, in which the learner switches layers (organ systems) on and off. It shows
-// what a page explains: where the skeleton, the muscles, the digestive organs, the lungs or the heart with the blood
-// vessels lie in the body. It is no exercise, so it has no check; it is the picture that many pages of this explainer
+// what a page explains: where the skeleton, the muscles, the digestive organs, the lungs, the heart with the blood
+// vessels, the brain with the spinal cord and the nerves, or the hormone glands lie in the body. It is no exercise, so it has no check; it is the picture that many pages of this explainer
 // share (and other explainers copy).
 // The drawing is the own drawing in src/images/koerper-gesamt.svg, generated into KoerperumrissZeichnung.ts.
 // Own work, CC BY-SA 4.0, Oliver Jägle.
 import { h, ref, computed } from "vue";
 import { parts, type Part } from "./KoerperumrissZeichnung.ts";
 
-/** The layers the learner can switch; the outline is always on, the layer of the nerves is still empty. */
-const known = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf"];
+/** The layers the learner can switch; the outline is always on. */
+const known = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone"];
 
 const props = defineProps<{
   /** What the drawing shows, for screen readers. */
@@ -17,9 +17,9 @@ const props = defineProps<{
   /** The heading above the switches. */
   legend: string;
   /** The layers the learner can switch, each with its name for the switch. */
-  layers: { id: "skelett" | "muskeln" | "verdauung" | "atmung" | "kreislauf"; label: string }[];
+  layers: { id: "skelett" | "muskeln" | "verdauung" | "atmung" | "kreislauf" | "nerven" | "hormone"; label: string }[];
   /** The layers that are on at the start. */
-  shown: ("skelett" | "muskeln" | "verdauung" | "atmung" | "kreislauf")[];
+  shown: ("skelett" | "muskeln" | "verdauung" | "atmung" | "kreislauf" | "nerven" | "hormone")[];
   /** The sentence that names the layers on, with {layers} for them; {none} is said when no layer is on. */
   status: string;
   /** The word for no layer on at all. */

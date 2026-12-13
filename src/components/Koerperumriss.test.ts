@@ -8,15 +8,20 @@ const ids = (list: Part[]): string[] =>
 const group = (layer: string): Part | undefined => parts.find((part) => part.a["id"] === `ebene-${layer}`);
 
 test("the drawing has the outline and each layer as a group with content, in the order from below", () => {
-  const layers = ["umriss", "skelett", "muskeln", "verdauung", "atmung", "kreislauf"];
+  const layers = ["umriss", "skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone"];
   for (const layer of layers) expect(group(layer)?.c?.length ?? 0).toBeGreaterThan(0);
   const order = parts.flatMap((part) => (part.a["id"]?.startsWith("ebene-") ? [part.a["id"].slice(6)] : []));
-  expect(order).toEqual([...layers, "nerven"]);
+  expect(order).toEqual(layers);
 });
 
-test("the layer of the nerves is still an empty placeholder", () => {
-  expect(group("nerven")).toBeDefined();
-  expect(group("nerven")?.c).toBeUndefined();
+test("the nerves and the hormone glands have their own colours and their own pattern", () => {
+  const nerves = JSON.stringify(group("nerven"));
+  expect(nerves).toContain("#3d4a5c");
+  expect(nerves).toContain("url(#ge-ne-blaetter)");
+  expect(nerves).toContain('"t":"circle"');
+  const glands = JSON.stringify(group("hormone"));
+  expect(glands).toContain("#6b5a00");
+  expect(glands).toContain("url(#ge-ho-tropfen)");
 });
 
 test("the lungs and the heart have their own pattern, not only their own colour", () => {

@@ -8,7 +8,7 @@ const path = require("node:path");
 const root = path.resolve(__dirname, "../../..");
 const bilder = path.join(root, "src/images");
 const ziel = path.join(root, ".vibe/research/preview");
-const ebenen = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf"];
+const ebenen = ["skelett", "muskeln", "verdauung", "atmung", "kreislauf", "nerven", "hormone"];
 
 (async () => {
   fs.mkdirSync(ziel, { recursive: true });

@@ -11,7 +11,7 @@ intro: |
 languages: [de]
 tasks:
   start: first
-chapters: [sinne]
+chapters: [sinne, nerven-synapse-sucht]
 tutor:
   rules: |
     Frag Kinder nie nach ihrem eigenen Konsum von Alkohol, Nikotin oder anderen Mitteln, nach ihrer eigenen Gesundheit oder
