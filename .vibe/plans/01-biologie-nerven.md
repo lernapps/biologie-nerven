@@ -24,6 +24,7 @@ Lernende der Klasse 7-8 (und der Baustein `reiz-reaktion` für 5-6) verstehen, w
 
 ## Key decisions
 
+- Kein `scope` in der App: keine `open-task` und kein eigenes Material des Menschen; sonst müsste jede Seite einen `scope` tragen.
 - Archetyp `explainer`: Seiten erklären, jede mit Übungen; Komponenten für Versuche (Reaktionszeit, blinder Fleck, Tastpunkte) und das wachsende Signalweg-Diagramm. Auftrag und Regeln im Repo (`.epic/`) legen das fest.
 
 ## Notes
@@ -187,11 +188,11 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite reiz-reaktion: SignalKette-Komponente (Kette wächst, Lupe), Reaktionstest, Text mit Bau→Aufgabe→Grund, vier bis fünf Übungen (mind. die Hälfte Anwenden/Deuten), Quelle und Tabelle struktur-funktion
+- [x] Musterseite reiz-reaktion: SignalKette-Komponente (Kette wächst, Lupe), Reaktionstest, Text mit Bau→Aufgabe→Grund, vier bis fünf Übungen (mind. die Hälfte Anwenden/Deuten), Quelle und Tabelle struktur-funktion
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
