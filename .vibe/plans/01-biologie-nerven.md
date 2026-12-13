@@ -198,8 +198,9 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster. Quelle-offen-Stellen (Gehirn, Rückenmark, Schutz durch Schädel/Wirbelkanal, Reaktionszeit 0,2 s) vor der nächsten Seite belegen (Lernhelfer, Studyflix, DocCheck, Klexikon, deutsche Quelle für Reaktionszeit); Unbelegtes vorsichtiger. Körperumriss mit ebene-nerven früh zeigen (diese oder nächste Seite). Vor der nächsten Seite Fachprüfer nur über die Übungen dieser Seite.
 - [ ] Körperumriss kopieren (Herkunft im Kopf), Ebenen ebene-nerven und ebene-hormone füllen (Fable-Auftrag, Kontrast prüfen), Farben und Pfeilform an den Orchestrator melden
 - [ ] Seite auge: labelled-figure mit 3D-Modell aus BodyParts3D (Auge, vier Drehungen prüfen), Netzhaut 2D, blinder Fleck, Sehfehler, Schutz, Übungen
 - [ ] Seite ohr: Servier-Schema, Schnecke und Gehörknöchelchen (3D oder Fable), Lärmschutz mit Messwerten, Übungen
