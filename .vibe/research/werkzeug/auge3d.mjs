@@ -29,7 +29,7 @@ if (dirs.length === 0) {
 // Die Teile: Node-Name, Quelldateien (BodyParts3D 4.0), Zieldreiecke je Datei vor dem Schnitt (0 = nicht vereinfachen),
 // Farbe (RGBA, linear wie in glTF), ob das Teil aufgeschnitten wird.
 const TEILE = [
-  { node: "lederhaut", name: "Lederhaut", dateien: [["FJ1368", 22000]], farbe: [0.9, 0.89, 0.84, 1], schnitt: true },
+  { node: "lederhaut", name: "Lederhaut", dateien: [["FJ1368", 22000]], farbe: [1, 1, 0.96, 1], schnitt: true },
   {
     node: "aderhaut",
     name: "Aderhaut",
@@ -41,7 +41,14 @@ const TEILE = [
     schnitt: true,
   },
   { node: "netzhaut", name: "Netzhaut", dateien: [["FJ1367", 13000]], farbe: [1.0, 0.2, 0.02, 1], schnitt: true },
-  { node: "glaskoerper", name: "Glaskörper", dateien: [["FJ1382", 0]], farbe: [0.6, 0.85, 0.9, 0.3], schnitt: true },
+  {
+    node: "glaskoerper",
+    name: "Glaskörper",
+    dateien: [["FJ1382", 0]],
+    farbe: [0.6, 0.85, 0.9, 0.22],
+    schnitt: true,
+    nachInnen: 0.3,
+  },
   { node: "linse", name: "Linse", dateien: [["FJ1356", 0]], farbe: [1.0, 0.9, 0.5, 1], schnitt: false },
   {
     node: "zonulafasern",
@@ -55,10 +62,8 @@ const TEILE = [
   {
     node: "sehnerv",
     name: "Sehnerv",
-    dateien: [
-      ["FJ1364", 0],
-      ["FJ1819", 0],
-    ],
+    // FJ1819 gehört auch zum rechten Sehnerv, ragt im Datensatz aber weit in den Glaskörper: nicht benutzt
+    dateien: [["FJ1364", 0]],
     farbe: [0.9, 0.6, 0.02, 1],
     schnitt: false,
     nerv: true,
@@ -66,6 +71,8 @@ const TEILE = [
 ];
 /** Wie weit der Sehnerv hinter dem Auge bleibt, in mm ab der Augenmitte nach hinten. */
 const NERV_LAENGE = 21;
+/** Ab wo der Sehnerv mit aufgeschnitten wird: so viele mm vor dem hintersten Punkt der Lederhaut. */
+const NERV_WAND = 0.2;
 
 // ---------- Netze: { pos: [[x,y,z]...], tri: [[a,b,c]...] } ----------
 
@@ -339,10 +346,21 @@ for (const teil of TEILE) {
   for (const [id, ziel] of teil.dateien) {
     let mesh = vereinfache(roh.get(id), ziel);
     mesh = { pos: mesh.pos.map(drehe), tri: mesh.tri };
+    if (teil.nachInnen) {
+      // etwas kleiner, damit die Oberfläche nicht in der Nachbarschicht liegt (sonst fleckig)
+      const n = normalen(mesh);
+      mesh = { pos: mesh.pos.map((p, i) => p.map((value, k) => value - n[i][k] * teil.nachInnen)), tri: mesh.tri };
+    }
     if (teil.nerv) {
-      // der Sehnerv: nur das Stück hinter dem Auge, eben abgeschnitten und verschlossen
-      const { flaeche, deckel } = schneide(mesh, [-1, 0, 0], -(auge.mitte[0] - NERV_LAENGE));
-      stuecke.push({ mesh: flaeche }, { mesh: deckel, fest: [-1, 0, 0] });
+      // der Sehnerv: hinten eben abgeschnitten und verschlossen; das Stück in der Augenwand wie die Wand
+      // aufgeschnitten, das Stück hinter dem Auge bleibt ganz
+      const hinten = schneide(mesh, [-1, 0, 0], -(auge.mitte[0] - NERV_LAENGE));
+      stuecke.push({ mesh: hinten.deckel, fest: [-1, 0, 0] });
+      const wand = auge.min[0] + NERV_WAND;
+      const aussen = schneide(hinten.flaeche, [1, 0, 0], wand);
+      stuecke.push({ mesh: aussen.flaeche }, { mesh: aussen.deckel, fest: [1, 0, 0] });
+      const innen = schneide(schneide(mesh, [-1, 0, 0], -wand).flaeche, [0, 0, 1], schnittZ);
+      stuecke.push({ mesh: innen.flaeche }, { mesh: innen.deckel, fest: [0, 0, 1] });
     } else if (teil.schnitt) {
       const { flaeche, deckel } = schneide(mesh, [0, 0, 1], schnittZ);
       stuecke.push({ mesh: flaeche }, { mesh: deckel, fest: [0, 0, 1] });
@@ -435,7 +453,7 @@ fertig.forEach((part, i) => {
       roughnessFactor: durchsichtig ? 0.25 : 0.7,
     },
     ...(durchsichtig ? { alphaMode: "BLEND" } : {}),
-    doubleSided: true,
+    doubleSided: !durchsichtig,
   });
   gltf.meshes.push({
     name: teil.node,
