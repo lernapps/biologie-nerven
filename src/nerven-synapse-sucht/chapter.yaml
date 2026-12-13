@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Nervenzelle, Synapse und Sucht"
 summary: "Du öffnest den Nerv: Wie eine Nervenzelle ein Signal leitet, wie die Synapse es weitergibt und was Suchtmittel dort ändern."
-pages: [das-brauchst-du, nervenzelle]
+pages: [das-brauchst-du, nervenzelle, synapse]
