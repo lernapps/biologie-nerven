@@ -57,6 +57,13 @@
       "competencies": [
         "blutzuckerregulation"
       ]
+    },
+    {
+      "path": "hormone-blutzucker/diabetes/",
+      "title": "Diabetes",
+      "competencies": [
+        "diabetes"
+      ]
     }
   ]
 }
