@@ -72,7 +72,7 @@ Eine Nervenzelle ist eine Tierzelle mit sehr langen Fortsätzen. Zu jedem Teil: 
 - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
 - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
 - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
-- **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle sind es über 100 m/s, ohne Hülle nur 0,5 bis 2 m/s.
+- **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle sind es bei schnellen Fasern über 100 m/s, ohne Hülle nur 0,5 bis 2 m/s.
 - **Endknöpfchen:** verzweigte Enden des Axons → geben das Signal an die nächste Zelle weiter (nächste Seite).
 
 Ein **Nerv** ist ein Bündel vieler solcher Axone. Der Staffellauf passt: Jedes Kind gibt das Signal weiter. Er passt nicht, weil kein Stab mitläuft. Nur das Signal wandert weiter, in der Zelle wird nichts weitertransportiert. Auch ein Kabel ist kein gutes Vorbild: Das Signal läuft viel langsamer als Strom im Kabel.

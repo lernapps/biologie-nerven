@@ -65,7 +65,7 @@ Der Weg des Schalls, Teil für Teil: Bau → Aufgabe, weil …
 
 - **Ohrmuschel und Gehörgang:** ein Trichter und ein Gang → fangen den Schall auf und leiten ihn zum Trommelfell, weil der Schall so gebündelt ankommt.
 - **Trommelfell:** dünne, gespannte Haut → schwingt im Takt des Schalls, weil sie so dünn ist, dass schon Luft sie bewegt.
-- **Gehörknöchelchen:** Hammer, Amboss und Steigbügel, die kleinsten Knochen des Körpers → geben die Schwingung weiter und verstärken sie, weil Luftschall allein zu schwach für die Flüssigkeit im Innenohr wäre.
+- **Gehörknöchelchen:** Hammer, Amboss und Steigbügel, die kleinsten Knochen des Körpers, eine Kette vom Trommelfell zur Schnecke → geben die Schwingung weiter und verstärken sie, weil Luftschall allein zu schwach für die Flüssigkeit im Innenohr wäre.
 - **Schnecke:** aufgerollt und mit Flüssigkeit gefüllt → feine **Haarsinneszellen** wandeln die Schwingung in Signale um, weil sich ihre Härchen im Takt der Flüssigkeit bewegen. Der **Hörnerv** leitet sie zum Gehirn.
 
 Laute Töne und Dauerlärm schädigen die Haarsinneszellen, auch wenn es nicht wehtut. Abgestorbene Haarzellen wachsen nicht nach. Ein Piepen nach einem Konzert ist ein Warnsignal. Schutz: Gehörschutz bei lauter Musik, Kopfhörer nicht zu laut, Pausen.
@@ -114,9 +114,9 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er hört alles lauter, weil das Trommelfell dann ganz frei und ungebremst schwingen kann. – Die Gehörknöchelchen verstärken den Schall, sie dämpfen ihn nicht.
-  - ✓ Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht erreicht. – Die Gehörknöchelchen verbinden das Trommelfell mit der Schnecke und verstärken die Schwingung.
+  - ✓ Er hört kaum noch etwas, weil die Schwingung kaum noch bis zur Schnecke gelangt. – Die Gehörknöchelchen verbinden das Trommelfell mit der Schnecke und verstärken die Schwingung.
   - ✗ Er hört überhaupt nichts mehr, weil der Hörnerv dann gar kein Signal mehr bekommt. – Etwas Schall gelangt noch zur Schnecke. Er ist aber deutlich leiser.
-- Lösung: Er hört kaum noch etwas, weil die Schwingung die Schnecke nicht erreicht.
+- Lösung: Er hört kaum noch etwas, weil die Schwingung kaum noch bis zur Schnecke gelangt.
 - Erklärung: Ohne die Kette der Gehörknöchelchen kommt viel weniger Schwingung in der Schnecke an.
 - Link: [../?via=tutor#kette-unterbrochen](../?via=tutor#kette-unterbrochen)
 

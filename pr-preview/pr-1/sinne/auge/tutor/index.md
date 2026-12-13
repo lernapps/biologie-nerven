@@ -69,7 +69,7 @@ Das Auge arbeitet wie eine Kamera. Zu jedem Teil: Bau → Aufgabe, weil …
 - **Regenbogenhaut mit Pupille:** ein Muskelring mit einem Loch in der Mitte → regelt, wie viel Licht ins Auge kommt. Im Hellen wird die Pupille eng und schützt die Netzhaut, im Dunkeln weit.
 - **Glaskörper:** durchsichtige Füllung → lässt das Licht durch und hält das Auge rund.
 - **Netzhaut:** innere Schicht voller **Sinneszellen** → macht aus Licht Signale. **Stäbchen** sehen bei wenig Licht nur hell und dunkel. **Zapfen** brauchen mehr Licht und sehen Farben scharf. Das Bild steht auf dem Kopf, das Gehirn dreht es.
-- **Sehnerv:** Bündel von Nervenfasern → leitet die Signale zum Gehirn. Wo er das Auge verlässt, sitzen keine Sinneszellen: Das ist der **blinde Fleck**. Das Gehirn füllt die Lücke aus der Umgebung, darum merkst du sie sonst nicht.
+- **Sehnerv:** Bündel von Nervenfasern → leitet die Signale zum Gehirn. Wo er das Auge verlässt, sitzen keine Sinneszellen: Das ist der **blinde Fleck**. Das Gehirn füllt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit. Darum merkst du sie sonst nicht.
 
 Bei **Kurzsichtigkeit** ist der Augapfel zu lang. Das Bild entsteht vor der Netzhaut, und Ferne ist unscharf. Eine Brille mit nach innen gewölbten Gläsern gleicht das aus. Zum Schutz: täglich draußen sein, beim Lesen mindestens 30 cm Abstand halten, Pausen machen.
 
@@ -144,9 +144,9 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 - Aufgabe: Warum bemerkst du im Alltag nicht, dass du an einer Stelle des Blickfelds nichts siehst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Gehirn ergänzt die Lücke aus der Umgebung. – Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Dort fehlen Sinneszellen.
+  - ✓ Das Gehirn ergänzt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit. – Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Dort fehlen Sinneszellen.
   - ✗ Der blinde Fleck liegt in der Mitte der Netzhaut, wo wir am schärfsten sehen. – In der Mitte sitzen sehr viele Zapfen. Der blinde Fleck liegt seitlich.
   - ✗ Der Sehnerv ersetzt die Sinneszellen an dieser Stelle. – Der Sehnerv leitet nur weiter, er nimmt kein Licht auf.
-- Lösung: Das Gehirn ergänzt die Lücke aus der Umgebung.
+- Lösung: Das Gehirn ergänzt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit.
 - Erklärung: Das Gehirn füllt die Lücke mit dem, was es um sie herum sieht.
 - Link: [../?via=tutor#blinder-fleck-deuten](../?via=tutor#blinder-fleck-deuten)

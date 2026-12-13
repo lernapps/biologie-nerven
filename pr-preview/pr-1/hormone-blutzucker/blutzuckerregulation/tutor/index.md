@@ -64,7 +64,7 @@ Interaktiv: Eine erfundene Kurve für den Blutzucker über 24 Stunden. Nachts li
 Der Körper hält den Blutzucker wie ein Thermostat die Temperatur: Er misst, vergleicht und gleicht aus. Wähle unten einen Fall und lies die Schritte. Zu jedem Teil: Bau → Aufgabe, weil …
 
 - **Inselzellen der Bauchspeicheldrüse:** Zellen in kleinen Inseln im Gewebe der Drüse → messen den Blutzucker und geben Hormone ab, weil sie direkt am Blut liegen.
-- **Insulin:** ein Hormon → senkt den Blutzucker, weil die Zellen mehr Zucker aufnehmen und Leber und Muskeln ihn als Glykogen speichern.
+- **Insulin:** ein Hormon → senkt den Blutzucker, weil die Zellen mehr Zucker aufnehmen und Leber und Muskeln ihn als Glykogen speichern, einen Speicherstoff aus vielen Zuckermolekülen.
 - **Glukagon:** ein Hormon → hebt den Blutzucker, weil die Leber Glykogen abbaut und Zucker ins Blut abgibt.
 
 Interaktiv: Drei Fälle eines Regelkreises. Zimmer zu kalt: Das Thermometer misst 15 °C statt 20 °C, der Thermostat schaltet die Heizung ein, die Temperatur steigt, bei 20 °C wird die Heizung ausgeschaltet. Blutzucker zu hoch: Die Inselzellen der Bauchspeicheldrüse messen einen hohen Wert und geben Insulin ab. Die Zellen nehmen Zucker auf, Leber und Muskeln speichern ihn als Glykogen, der Blutzucker sinkt. Blutzucker zu niedrig: Die Inselzellen geben Glukagon ab, die Leber baut Glykogen ab und gibt Zucker ins Blut ab, der Blutzucker steigt.

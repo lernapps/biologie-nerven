@@ -69,6 +69,8 @@ Drei Stufen im Überblick:
 - **Gewöhnung** | Der Körper braucht immer mehr für dieselbe Wirkung. | Ben braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.
 - **Sucht** | Starkes Dauerverlangen, Kontrollverlust, Unruhe beim Weglassen. | Ben spielt nachts weiter, obwohl er aufhören will.
 
+Das ist ein vereinfachtes Schulmodell. Ob jemand süchtig ist, entscheidet eine Fachperson.
+
 Fehlt das Mittel, reagiert der Körper mit **Entzug**: Unruhe, Gereiztheit, starkes Verlangen. Sucht ist keine Willensschwäche. Das Gehirn hat sich verändert und erinnert sich an die Belohnung. Hilfe zu holen ist kein Versagen: Du erreichst die **Nummer gegen Kummer** unter 116 111, kostenlos und anonym, montags bis samstags von 14 bis 20 Uhr. Beim Rauchen hilft **rauchfrei-info.de**, Telefon 0800 8 31 31 31.
 
 - **Sucht**: Ein starkes Dauerverlangen nach einem Stoff oder einem Verhalten. Betroffene wollen aufhören und schaffen es nicht, und der Körper reagiert, wenn es fehlt.

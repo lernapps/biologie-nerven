@@ -113,15 +113,15 @@ Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganz
 
 ### Aufgabe telefon-rundbrief
 
-- Aufgabe: Welche Aufgabe übernimmt eher das Hormonsystem als das Nervensystem?
+- Aufgabe: Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Wochen ein und hält Monate an. Welche Zuordnung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Hand zieht sich blitzschnell von einer heißen Herdplatte zurück. – Das ist eine schnelle, gezielte Reaktion über Nerven.
-  - ✗ Die Augenlider schließen sich, wenn Staub ins Auge fliegt. – Auch das ist ein schneller Reflex über Nerven.
-  - ✗ Mia fängt einen Ball, den Jona ihr zuwirft. – Beim Ballfangen laufen Signale in Bruchteilen von Sekunden über Nerven.
-  - ✓ Der Körper wächst im Jugendalter über viele Wochen und Monate. – Hormone wirken über das Blut langsam und lange.
-- Lösung: Der Körper wächst im Jugendalter über viele Wochen und Monate.
-- Erklärung: Was schnell und gezielt sein muss, läuft über Nerven. Was lange und im ganzen Körper wirkt, über Hormone.
+  - ✗ A und B laufen über Nerven, nur C über Hormone. – Eine Wirkung, die erst nach 40 Sekunden einsetzt und 20 Minuten anhält, ist für Nerven zu langsam und zu lang.
+  - ✓ A läuft über Nerven, B und C laufen über Hormone. – Schnell und kurz passt zu Nerven, langsam und lange zu Hormonen.
+  - ✗ Alle drei laufen über Nerven, nur verschieden stark. – Nerven wirken in Bruchteilen von Sekunden. Sekunden bis Stunden gehören zu Hormonen.
+  - ✗ A und B laufen über Hormone, nur C über Nerven. – Eine Wirkung nach 0,2 Sekunden ist für Hormone viel zu schnell.
+- Lösung: A läuft über Nerven, B und C laufen über Hormone.
+- Erklärung: Nerven wirken schnell und kurz, Hormone brauchen Sekunden bis Stunden und wirken länger.
 - Link: [../?via=tutor#telefon-rundbrief](../?via=tutor#telefon-rundbrief)
 
 ### Aufgabe hormonweg

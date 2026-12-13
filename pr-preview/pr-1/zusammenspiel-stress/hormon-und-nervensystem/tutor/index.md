@@ -94,7 +94,7 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 
 - Aufgabe: Ordne jede Situation dem Weg zu, der vor allem beteiligt ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Mücke landet auf Jonas Arm, und er schlägt in einem Sekundenbruchteil zu. – das Nervensystem; Nach dem Essen sinkt Leas Blutzucker über zwei Stunden langsam wieder. – das Hormonsystem; Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später. – beide nacheinander
+- Lösung: Eine Mücke landet auf Jonas Arm, und er schlägt in einem Sekundenbruchteil zu. – das Nervensystem; Nach dem Essen sinkt Selins Blutzucker über zwei Stunden langsam wieder. – das Hormonsystem; Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später. – beide nacheinander
 - Erklärung: Was in Sekundenbruchteilen und gezielt geschieht, läuft über Nerven. Was langsam und lange wirkt, über Hormone. Beim Schreck folgen beide aufeinander.
 - Link: [../?via=tutor#situationen](../?via=tutor#situationen)
 
@@ -112,13 +112,13 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 
 ### Aufgabe nervenweg
 
-- Aufgabe: Ein Nervensignal läuft mit 100 m/s von Selins Rückenmark zum Fuß, 1,2 m weit. Wie viele Millisekunden braucht es? Ein Hormon braucht für denselben Weg mit dem Blut mindestens einige Sekunden.
+- Aufgabe: Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?
 - Antwortformat: eine Zahl eintippen (ms)
-- Lösung: 12 ms (erlaubte Abweichung: 1 ms)
-- Erklärung: 1,2 m durch 100 m/s gleich 0,012 s, das sind 12 ms. Das ist weit schneller als die Sekunden bis Stunden der Hormone.
+- Lösung: 297 ms (erlaubte Abweichung: 1 ms)
+- Erklärung: Markhaltig 0,3 m durch 100 m/s gleich 3 ms, marklos 0,3 m durch 1 m/s gleich 300 ms. Das sind 297 ms Unterschied.
 - Typische Fehler und was die App sagt:
-  - 0.012: 0,012 sind Sekunden. Gefragt sind Millisekunden.
-  - 120: Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit.
+  - 300: 300 ms braucht das Signal in der marklosen Faser insgesamt. Gefragt ist der Unterschied zur markhaltigen.
+  - 3: 3 ms braucht das Signal in der markhaltigen Faser. Gefragt ist, wie viel länger die marklose braucht.
 - Link: [../?via=tutor#nervenweg](../?via=tutor#nervenweg)
 
 ### Aufgabe zusammen

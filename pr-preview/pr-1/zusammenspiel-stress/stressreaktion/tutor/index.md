@@ -87,7 +87,7 @@ Schnell: Nerven und Adrenalin. Langsamer und länger: Cortisol über Hypothalamu
 
 - Aufgabe: Ordne jede Beobachtung dem Weg zu, der dafür vor allem verantwortlich ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Als der Hund bellt, rast Selins Herz sofort. – Nerven und Adrenalin; Eine halbe Stunde nach dem Schreck ist Selins Blutzucker noch erhöht. – Cortisol
+- Lösung: Als der Hund bellt, rast Selins Herz sofort. – Nerven und Adrenalin; Hält der Stress an, stellt ein Hormon der Nebennierenrinde länger Energie bereit. – Cortisol; Nach einer Mahlzeit sinkt Selins Blutzucker wieder. – Insulin
 - Erklärung: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
 - Link: [../?via=tutor#beobachtung-weg](../?via=tutor#beobachtung-weg)
 

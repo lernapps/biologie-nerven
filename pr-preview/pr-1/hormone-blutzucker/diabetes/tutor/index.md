@@ -68,11 +68,11 @@ Zu jedem Teil: Bau → Aufgabe, weil …
 - **Inselzellen:** bilden Insulin → bei Typ 1 gehen sie zugrunde, darum muss Insulin von außen kommen, weil die Zellen es sonst nicht bekommen.
 - **Zellen mit Rezeptoren für Insulin:** nehmen mit Insulin Zucker auf → bei Typ 2 reagieren sie schlecht, darum bleibt Zucker im Blut.
 
-Typ 1 hat niemand verursacht. Typ 2 hat viele Ursachen: Übergewicht, Bewegungsmangel, eine ballaststoffarme, fett- und zuckerreiche Ernährung, Rauchen und die Familie. **Vorbeugen** kann man durch ausgewogenes Essen und viel Bewegung. Das verzögert den Beginn oft um Jahre.
+Niemand ist an Diabetes „schuld“. Typ 1 hat niemand verursacht. Typ 2 hat viele Ursachen: Übergewicht, Bewegungsmangel, eine ballaststoffarme, fett- und zuckerreiche Ernährung, Rauchen und die Familie. **Vorbeugen** kann man durch ausgewogenes Essen und viel Bewegung. Das verzögert den Beginn oft um Jahre.
 
-Zu viel Zucker im Blut macht durstig und müde. Über Jahre kann er Augen, Nerven, Nieren und Gefäße schädigen. Gute Behandlung senkt dieses Risiko.
+Zu viel Zucker macht durstig und müde und kann über Jahre Augen, Nerven, Nieren und Gefäße schädigen.
 
-**Unterzucker** ist unter etwa 70 mg/dl. Anzeichen: Zittern, Schwitzen, Heißhunger. Hilfe: schnell wirkender Zucker wie Traubenzucker oder Saft. Lea rechnet Kohlenhydrate in **KE**: 1 KE sind 10 g Kohlenhydrate.
+**Unterzucker** ist unter etwa 70 mg/dl, mit Zittern, Schwitzen, Heißhunger. Hilfe: zuerst schnell wirkender Zucker wie Traubenzucker oder Saft, nach etwa 15 Minuten neu messen, dann eine kleine Mahlzeit. Keine Schokolade, denn Fett bremst. Wer bewusstlos ist, braucht den Notruf 112. Lea rechnet in **KE**: 1 KE sind 10 g Kohlenhydrate, früher 1 BE (Broteinheit) mit 12 g.
 
 - **Diabetes**: Eine Krankheit, bei der zu viel Zucker im Blut bleibt, weil Insulin fehlt oder nicht richtig wirkt.
 
@@ -99,20 +99,21 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt. – Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
   - ✗ Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut. – Glukagon hebt den Blutzucker und senkt ihn nicht.
-  - ✓ Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
-- Lösung: Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+  - ✓ Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
+- Lösung: Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
 - Erklärung: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
 - Link: [../?via=tutor#insulin-vergessen](../?via=tutor#insulin-vergessen)
 
 ### Aufgabe ke-rechnen
 
-- Aufgabe: Lea isst Nudeln mit 70 g Kohlenhydraten. 1 KE sind 10 g Kohlenhydrate. Wie viele KE sind das?
-- Antwortformat: eine Zahl eintippen (KE)
-- Lösung: 7 KE
-- Erklärung: 70 g geteilt durch 10 g pro KE gleich 7 KE.
+- Aufgabe: Jonas alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?
+- Antwortformat: eine Zahl eintippen (g)
+- Lösung: 6 g
+- Erklärung: 3 BE sind 36 g, 3 KE sind 30 g. Der Unterschied sind 6 g.
 - Typische Fehler und was die App sagt:
-  - 70: 70 sind die Gramm. Gefragt ist die Zahl der KE zu je 10 g.
-  - 5.8: Du hast durch 12 geteilt. Das gilt für die Broteinheit, hier sind es aber KE zu 10 g.
+  - 36: 36 g sind 3 BE. Gefragt ist der Unterschied zu 3 KE.
+  - 30: 30 g sind 3 KE. Gefragt ist der Unterschied zu 3 BE.
+  - 0: BE und KE sind verschieden groß: 1 BE sind 12 g, 1 KE sind 10 g.
 - Link: [../?via=tutor#ke-rechnen](../?via=tutor#ke-rechnen)
 
 ### Aufgabe typ2-urteil
@@ -122,7 +123,7 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu den Risiken gehören auch Bewegungsmangel und Übergewicht. – Es gibt mehrere Risikofaktoren.
   - ✓ Auch Veranlagung in der Familie erhöht das Risiko. – Nicht jeder Mensch ist gleich anfällig.
-  - ✗ Typ 2 ist eine Folge von zu wenig Schlaf. – Das ist keiner der bekannten Hauptrisikofaktoren.
+  - ✗ Typ 2 entsteht, weil zu viel Insulin im Blut ist. – Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
   - ✗ Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung. – Diabetes ist nicht ansteckend.
 - Lösung: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.; Auch Veranlagung in der Familie erhöht das Risiko.
 - Erklärung: Typ 2 hat viele Ursachen. Nur Zucker zu essen erklärt es nicht.
