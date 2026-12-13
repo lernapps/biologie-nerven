@@ -11,6 +11,13 @@
       ]
     },
     {
+      "path": "sinne/auge/",
+      "title": "Das Auge",
+      "competencies": [
+        "auge-und-ohr"
+      ]
+    },
+    {
       "path": "nerven-synapse-sucht/das-brauchst-du/",
       "title": "Das brauchst du hier",
       "recap": [
@@ -63,6 +70,20 @@
       "title": "Diabetes",
       "competencies": [
         "diabetes"
+      ]
+    },
+    {
+      "path": "zusammenspiel-stress/hormon-und-nervensystem/",
+      "title": "Hormonsystem und Nervensystem im Vergleich",
+      "competencies": [
+        "hormon-und-nervensystem"
+      ]
+    },
+    {
+      "path": "zusammenspiel-stress/stressreaktion/",
+      "title": "Die Stressreaktion",
+      "competencies": [
+        "stressreaktion"
       ]
     }
   ]
