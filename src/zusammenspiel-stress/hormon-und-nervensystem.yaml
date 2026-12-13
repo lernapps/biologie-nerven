@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Hormonsystem und Nervensystem im Vergleich"
+description: "Hormonsystem und Nervensystem nach Weg und Geschwindigkeit der Signalübertragung vergleichen."
+competencies: [hormon-und-nervensystem]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin schreckt auf, weil ein Hund bellt. Sofort rast ihr Herz, und noch Minuten später zittern die Hände. Dafür sind beide Leitungen des Körpers zuständig. Nach dieser Seite kannst du Nerven und Hormone nach Weg und Geschwindigkeit vergleichen.
+  - type: section
+    id: einstieg
+    title: Zwei Leitungen im selben Körper
+    blocks:
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: Der Umriss eines Menschen von vorn. Je nach Schalter sind Gehirn, Rückenmark und Nerven sowie die Hormondrüsen eingezeichnet.
+          legend: Welche Leitung soll der Umriss zeigen?
+          layers:
+            - { id: nerven, label: "Nerven" }
+            - { id: hormone, label: "Hormondrüsen" }
+          shown: [nerven, hormone]
+          status: "Im Umriss siehst du gerade: {layers}."
+          none: nur den Umriss
+        nojs: |
+          Der Umriss eines Menschen von vorn. Die Nerven bilden ein Netz vom Gehirn und Rückenmark bis in Hände und Füße. Die Hormondrüsen sind einzelne Stellen: im Kopf die Hypophyse, am Hals die Schilddrüse, im Bauchraum Nebennieren und Bauchspeicheldrüse.
+  - type: section
+    id: erklaerung
+    title: Weg, Tempo und Wirkung
+    blocks:
+      - type: table
+        caption: "Nervensystem und Hormonsystem im Vergleich"
+        header: ["Merkmal", "Nervensystem", "Hormonsystem"]
+        rowHeaders: true
+        rows:
+          - ["Weg", "Nervenzellen, ein eigenes Netz", "Blut, es fließt durch den ganzen Körper"]
+          - ["Tempo", "Bruchteile einer Sekunde", "Sekunden bis Stunden"]
+          - ["Wirkung", "gezielt, meist kurz", "an allen Zellen mit Rezeptor, oft länger"]
+      - type: text
+        text: |
+          Der Unterschied folgt aus dem Bau: Bau → Aufgabe, weil …
+
+          - **Nervenbahn:** eine eigene Leitung, an deren Ende nur wenige Zellen liegen → schnell und gezielt, weil das Signal nur diesen Weg nimmt.
+          - **Blutbahn:** erreicht jede Zelle → langsamer, weil das Hormon erst gebildet, im Blut verteilt und an einen Rezeptor gebunden werden muss, und breit, weil jede Zelle mit passendem Rezeptor reagiert.
+
+          Beide Systeme arbeiten zusammen. Das Gehirn kann über den Hypothalamus die Hypophyse anregen, und die Hypophyse steuert andere Drüsen. So löst ein Nervensignal eine Hormonwirkung aus.
+      - type: definition
+        term: Hypothalamus
+        explanation: Ein Teil des Gehirns, der Nerven und Hormone verbindet. Er regt die Hypophyse an.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsamer, breit, länger. Das Gehirn verbindet beide.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: situationen
+        text: Ordne jede Situation dem Weg zu, der vor allem beteiligt ist.
+        pairs:
+          - left: Eine Mücke landet auf Jonas Arm, und er schlägt in einem Sekundenbruchteil zu.
+            right: das Nervensystem
+          - left: Nach dem Essen sinkt Leas Blutzucker über zwei Stunden langsam wieder.
+            right: das Hormonsystem
+          - left: Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später.
+            right: beide nacheinander
+        explanation: Was in Sekundenbruchteilen und gezielt geschieht, läuft über Nerven. Was langsam und lange wirkt, über Hormone. Beim Schreck folgen beide aufeinander.
+      - type: single-choice
+        id: nerven-langsam
+        text: Jona sagt, Hormone seien einfach langsame Nerven. Was stimmt daran nicht?
+        options:
+          - text: Hormone laufen nicht an Nervenzellen entlang, sondern mit dem Blut zu allen Zellen mit passendem Rezeptor.
+            correct: true
+            info: Es ist ein anderer Weg und ein anderes Prinzip, nicht nur ein anderes Tempo.
+          - text: Hormone sind schneller als Nerven.
+            correct: false
+            info: Nerven sind meist deutlich schneller.
+          - text: Hormone wirken nur im Gehirn.
+            correct: false
+            info: Hormondrüsen sitzen im ganzen Körper und die Hormone wirken über das Blut an vielen Organen.
+        explanation: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
+      - type: number
+        id: nervenweg
+        text: "Ein Nervensignal läuft mit 100 m/s von Selins Rückenmark zum Fuß, 1,2 m weit. Wie viele Millisekunden braucht es? Ein Hormon braucht für denselben Weg mit dem Blut mindestens einige Sekunden."
+        answer: 12
+        tolerance: 1
+        unit: ms
+        mistakes:
+          - answer: 0.012
+            message: "0,012 sind Sekunden. Gefragt sind Millisekunden."
+          - answer: 120
+            message: "Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit."
+        explanation: 1,2 m durch 100 m/s gleich 0,012 s, das sind 12 ms. Das ist weit schneller als die Sekunden bis Stunden der Hormone.
+      - type: multiple-choice
+        id: zusammen
+        text: Welche Aussagen beschreiben, wie Nerven und Hormone zusammenwirken?
+        options:
+          - text: Das Gehirn regt über den Hypothalamus die Hypophyse an.
+            correct: true
+            info: So löst ein Nervensignal eine Hormonwirkung aus.
+          - text: Die Hypophyse steuert andere Hormondrüsen.
+            correct: true
+            info: Sie ist eine Art Schaltstelle für weitere Drüsen.
+          - text: Hormone leiten Signale in Nervenzellen weiter.
+            correct: false
+            info: Nervenzellen leiten ihre Signale selbst weiter.
+          - text: Beide Systeme wirken immer getrennt.
+            correct: false
+            info: Es gibt Schaltstellen, an denen sie zusammenarbeiten.
+        explanation: "Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab."

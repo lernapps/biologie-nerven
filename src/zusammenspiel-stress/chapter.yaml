@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Nerven und Hormone im Zusammenspiel: Stress"
+summary: "Du vergleichst beide Wege des Körpers und siehst am Beispiel Stress, wie sie zusammenarbeiten."
+pages: [hormon-und-nervensystem, stressreaktion]

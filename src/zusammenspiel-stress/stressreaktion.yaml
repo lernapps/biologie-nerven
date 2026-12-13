@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Stressreaktion"
+description: "Erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen."
+competencies: [stressreaktion]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Vor der Prüfung ist Selin angespannt, und nach der Prüfung zittert sie noch. Nach dieser Seite kannst du erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen.
+  - type: section
+    id: erklaerung
+    title: Zwei Wege bei Stress
+    blocks:
+      - type: text
+        text: |
+          Bei Stress schaltet der Körper auf Alarm, so wie bei „Kampf oder Flucht“. Der schnelle Weg läuft über Nerven und die Nebenniere, der langsamere über eine Hormonkette. Tippe auf „Nächstes Glied“, und sieh beide Wege.
+      - type: vue-component
+        component: SignalKette
+        props:
+          name: "Die zwei Wege bei Stress"
+          start: 1
+          nextLabel: "Nächstes Glied"
+          lupeLabel: "Mehr zu: {link}"
+          lupeClose: "Weniger"
+          hidden: "Nächstes Glied"
+          links:
+            - label: "Gefahr erkannt"
+              text: "Ein Hund läuft bellend auf Selin zu. Das Gehirn erkennt die Gefahr."
+            - label: "Nerven aktivieren den Alarm"
+              text: "Das Gehirn schaltet den Teil der Nerven an, der den Körper auf Leistung bringt."
+            - label: "Adrenalin ins Blut"
+              text: "Die Nebenniere gibt Adrenalin ab. Herzschlag, Atmung und Blutdruck steigen, der Blutzucker steigt."
+              detail: "Weil das Signal nur wenige Nerven braucht und Adrenalin sofort ins Blut geht, ist die Wirkung nach Sekunden da."
+          second:
+            name: "Der langsamere Hormonweg bei anhaltendem Stress"
+            links:
+              - label: "Hypothalamus"
+                text: "Er gibt ein Hormon ab, das die Hypophyse anregt."
+              - label: "Hypophyse"
+                text: "Sie setzt das Hormon ACTH frei."
+              - label: "Nebennierenrinde"
+                text: "Sie gibt Cortisol ins Blut ab."
+              - label: "Cortisol"
+                text: "Es stellt Energie für länger bereit, zum Beispiel Traubenzucker."
+        nojs: |
+          Zwei Wege bei Stress. Schneller Weg: Das Gehirn erkennt eine Gefahr und schaltet die Nerven an, die den Körper auf Leistung bringen. Die Nebenniere gibt Adrenalin ab, Herzschlag, Atmung, Blutdruck und Blutzucker steigen. Langsamerer Hormonweg: Der Hypothalamus regt die Hypophyse an, sie setzt ACTH frei, die Nebennierenrinde gibt Cortisol ab, und das stellt Energie für länger bereit.
+      - type: text
+        text: |
+          Kurzer Stress ist nicht schlecht: Er kann die Konzentration schärfen und helfen, eine Aufgabe zu meistern. Problematisch wird **Dauerstress** ohne Erholung. Er kann Schlaf, Konzentration und Stimmung stören und das Immunsystem schwächen.
+
+          Was hilft: Auslöser erkennen, Pausen und Schlaf, Bewegung (gern draußen), Bauchatmung, mit einer Vertrauensperson reden. Rund um die Uhr erreichst du die Telefonseelsorge (116 123), und die **Nummer gegen Kummer** (116 111) ist für Kinder und Jugendliche montags bis samstags von 14 bis 20 Uhr da, kostenlos und anonym.
+      - type: definition
+        term: Stress
+        explanation: Die Reaktion des Körpers auf eine Anforderung oder Gefahr. Nerven und Hormone bringen ihn auf Leistung.
+      - type: definition
+        term: Adrenalin
+        explanation: Ein Hormon der Nebenniere, das bei Stress den Herzschlag und den Blutzucker steigen lässt.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Schnell: Nerven und Adrenalin. Langsamer und länger: Cortisol über Hypothalamus, Hypophyse und Nebennierenrinde. Kurzer Stress kann helfen, Dauerstress schadet.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: beobachtung-weg
+        text: Ordne jede Beobachtung dem Weg zu, der dafür vor allem verantwortlich ist.
+        pairs:
+          - left: Als der Hund bellt, rast Selins Herz sofort.
+            right: Nerven und Adrenalin
+          - left: Eine halbe Stunde nach dem Schreck ist Selins Blutzucker noch erhöht.
+            right: Cortisol
+        distractors: [Insulin]
+        explanation: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
+      - type: ordering
+        id: hormonkette
+        text: Der Stress hält an. Bring die Schritte der Hormonkette in die richtige Reihenfolge.
+        items:
+          - Der Hypothalamus regt die Hypophyse an.
+          - Die Hypophyse setzt ACTH frei.
+          - Die Nebennierenrinde gibt Cortisol ins Blut ab.
+          - Zellen stellen Energie für länger bereit.
+        explanation: Jede Stufe regt die nächste an, wie eine Kette.
+      - type: multiple-choice
+        id: urteil-stress
+        text: "Mia sagt: „Stress ist immer schlecht, den muss man immer vermeiden.“ Welche Gründe sprechen dagegen?"
+        options:
+          - text: Kurzer Stress kann die Konzentration schärfen.
+            correct: true
+            info: Der Körper stellt kurzzeitig mehr Energie bereit.
+          - text: Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
+            correct: true
+            info: Sie bereitet Kampf oder Flucht vor.
+          - text: Stress ist nur ein Gefühl und hat keine Wirkung im Körper.
+            correct: false
+            info: Herzschlag, Blutzucker und Hormone verändern sich messbar.
+          - text: Dauerstress ist gesund, weil der Körper sich daran gewöhnt.
+            correct: false
+            info: Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
+        explanation: Stress ist in kurzen Phasen nützlich. Dauerstress ohne Erholung schadet.
+      - type: multiple-choice
+        id: strategien
+        text: Selin schläft schlecht, hat Kopfschmerzen und fürchtet jede Arbeit. Welche Schritte passen?
+        options:
+          - text: Mit einer Vertrauensperson sprechen.
+            correct: true
+            info: Reden entlastet, und Hilfe zu holen ist kein Versagen.
+          - text: Täglich draußen bewegen und Pausen einplanen.
+            correct: true
+            info: Bewegung und Erholung bauen Stress ab.
+          - text: Niemandem davon erzählen und alles allein lösen.
+            correct: false
+            info: Wer Dauerstress hat, sollte sich Hilfe holen.
+          - text: Nachts länger lernen, damit weniger bleibt.
+            correct: false
+            info: Wenig Schlaf verstärkt den Stress.
+        explanation: Pausen, Bewegung, Schlaf und Gespräche helfen. Bei Sorgen hilft auch die Nummer gegen Kummer, 116 111.
