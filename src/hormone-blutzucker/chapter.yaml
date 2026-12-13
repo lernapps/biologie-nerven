@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Hormone und Blutzucker"
+summary: "Der Körper hat eine zweite Leitung: Hormone gehen mit dem Blut zu ihren Zielzellen. Du lernst, wie der Blutzucker geregelt wird und was bei Diabetes anders ist."
+pages: [das-brauchst-du, hormone, blutzuckerregulation]
