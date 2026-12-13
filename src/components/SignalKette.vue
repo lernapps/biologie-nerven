@@ -25,7 +25,7 @@ const props = defineProps<{
 }>();
 
 const count = ref(startCount(props.start, props.links.length));
-const open = ref<number | null>(null);
+const open = ref<number[]>([]);
 const visible = computed(() => shown(props.links, count.value));
 const done = computed(() => complete(count.value, props.links.length));
 
@@ -33,7 +33,7 @@ function more(): void {
   count.value = nextCount(count.value, props.links.length);
 }
 function toggle(index: number): void {
-  open.value = open.value === index ? null : index;
+  open.value = open.value.includes(index) ? open.value.filter((i) => i !== index) : [...open.value, index];
 }
 </script>
 
@@ -48,12 +48,12 @@ function toggle(index: number): void {
             v-if="link.detail"
             type="button"
             class="signal-lupe"
-            :aria-expanded="open === index"
+            :aria-expanded="open.includes(index)"
             @click="toggle(index)"
           >
-            {{ open === index ? lupeClose : lupeLabel.replace("{link}", link.label) }}
+            {{ open.includes(index) ? lupeClose : lupeLabel.replace("{link}", link.label) }}
           </button>
-          <p v-if="link.detail && open === index" class="signal-detail">{{ link.detail }}</p>
+          <p v-if="link.detail && open.includes(index)" class="signal-detail">{{ link.detail }}</p>
         </div>
         <svg v-if="index < links.length - 1" class="signal-pfeil" viewBox="0 0 24 40" aria-hidden="true">
           <line x1="12" y1="2" x2="12" y2="28" class="signal-strich" />

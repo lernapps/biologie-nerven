@@ -9,9 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Im Sportunterricht wirft Jona Mia einen Ball zu. Mia fängt ihn mit einer Hand. Dein Körper hat dafür eine
-          Kette, die immer gleich läuft. Nach dieser Seite kannst du sie Glied für Glied beschreiben und sagen, wozu
-          jedes Glied dient.
+          Im Sportunterricht wirft Jona Mia einen Ball zu, und Mia fängt ihn. Dein Körper hat dafür eine Kette, die immer gleich läuft. Nach dieser Seite kannst du sie Glied für Glied beschreiben und sagen, wozu jedes Glied dient.
   - type: section
     id: einstieg
     title: Erst messen, dann erklären
@@ -21,19 +19,17 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du brauchst ein Lineal und eine zweite Person. Sie hält das Lineal oben fest, die Null unten. Dein Daumen
-              und Zeigefinger sind offen, ohne das Lineal zu berühren. Ohne Ansage lässt die andere Person los. Fang
-              das Lineal und lies ab, wie viele Zentimeter es gefallen ist. Mach fünf Versuche und rechne mit dem
-              Rechner den Mittelwert aus.
+              Du brauchst ein Lineal und eine zweite Person. Sie hält das Lineal oben fest, die Null unten. Dein Daumen und Zeigefinger sind offen, ohne das Lineal zu berühren. Ohne Ansage lässt die andere Person los. Fang das Lineal und lies ab, wie viele Zentimeter es gefallen ist. Mach fünf Versuche und gib sie in den Rechner ein.
       - type: vue-component
         component: Reaktionstest
         props:
           label: "Das Lineal ist gefallen (in cm)"
           add: "In die Reihe aufnehmen"
           clear: "Reihe löschen"
-          result: "{cm} cm Fall entsprechen etwa {ms} Millisekunden."
+          result: "{cm} cm Fall entsprechen etwa {s} Sekunden."
           invalid: "Gib eine Zahl von 1 bis 60 ein."
-          mean: "Mittelwert aus {n} Messungen: etwa {ms} Millisekunden."
+          mean: "Mittelwert der Reihe ({n} Werte): etwa {s} Sekunden."
+          values: "Deine Werte in cm: {list}"
           empty: "Gib ein, wie weit das Lineal gefallen ist."
         nojs: |
           Ein Rechner für den Lineal-Versuch. Du tippst ein, wie viele Zentimeter das Lineal gefallen ist, und er
@@ -45,8 +41,7 @@ blocks:
       - type: text
         text: |
           Ein **Reiz** ist alles, was ein Sinnesorgan aufnehmen kann, zum Beispiel Licht, Schall oder eine Berührung.
-          Die **Reaktion** ist die Antwort des Körpers. Dazwischen liegt eine Kette. Tippe auf „Nächstes Glied“ und
-          lies bei jedem Glied: Wie ist es gebaut, was macht es und warum?
+          Die **Reaktion** ist die Antwort des Körpers. Dazwischen liegt eine Kette. Ein **Signal** ist eine kurze elektrische Botschaft in den Nerven. **Sensorisch** heißt: von den Sinnen zum Gehirn, **motorisch**: vom Gehirn zum Muskel. Tippe auf „Nächstes Glied“ und lies bei jedem Glied: Wie ist es gebaut, was macht es und warum?
       - type: vue-component
         component: SignalKette
         props:
@@ -61,19 +56,19 @@ blocks:
               text: "Jonas Ball fliegt auf Mia zu. Licht von ihm trifft Mias Auge."
             - label: "Sinnesorgan mit Sinneszellen"
               text: "Die Sinneszellen im Auge nehmen das Licht auf und machen daraus ein Signal."
-              detail: "Das Auge bündelt das Licht auf die Netzhaut, in der die Sinneszellen liegen. Wie das genau geht, lernst du auf der nächsten Seite. Jede Sinneszelle ist auf einen Reiz eingestellt, im Auge auf Licht, im Ohr auf Schall, in der Haut auf Berührung. Weil jede Sinneszelle nur eine Art von Reiz aufnimmt, braucht der Körper viele verschiedene Sinneszellen."
+              detail: "Das Auge bündelt das Licht auf die Netzhaut, die lichtempfindliche Schicht hinten im Auge. Dort liegen die Sinneszellen. Mehr dazu auf der nächsten Seite. Jede Sinneszelle ist auf einen Reiz eingestellt, im Auge auf Licht, im Ohr auf Schall, in der Haut auf Berührung. Weil jede Sinneszelle nur eine Art von Reiz aufnimmt, braucht der Körper viele verschiedene Sinneszellen."
             - label: "Sensorischer Nerv"
               text: "Der Nerv leitet das Signal vom Auge zum Gehirn."
-              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Fortsätze von Nervenzellen, ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du in Kapitel 2."
+              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Ausläufer von Nervenzellen (Zellen, die Signale weitergeben), ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du in Kapitel 2."
             - label: "Gehirn und Rückenmark"
               text: "Hier wird das Signal verarbeitet und die Antwort entsteht."
-              detail: "Gehirn und Rückenmark heißen zusammen Zentralnervensystem. Das Gehirn ist weich und empfindlich und liegt darum in der festen Schädelkapsel. Das Rückenmark verläuft geschützt im Kanal der Wirbelsäule."
+              detail: "Gehirn und Rückenmark heißen zusammen Zentralnervensystem. Im Gehirn sind sehr viele Nervenzellen miteinander verbunden. Weil dort viele Wege zusammenlaufen, kann das Gehirn ein Signal mit Erfahrungen vergleichen und eine Antwort wählen. Das Rückenmark ist ein dicker Strang aus Nervenzellen. Weil dort die Nerven von Haut und Muskeln dicht beieinander liegen, kann ein Reflex gleich hier umgeschaltet werden. Beide sind weich und empfindlich und liegen darum geschützt: das Gehirn in der festen Schädelkapsel, das Rückenmark im Kanal der Wirbelsäule."
             - label: "Motorischer Nerv"
-              text: "Er leitet den Befehl vom Zentralnervensystem zum Muskel."
-              detail: "Er ist so gebaut wie der sensorische Nerv, ein Bündel langer Fortsätze, aber er leitet in die andere Richtung. Weil jeder Muskel seinen Befehl über einen eigenen Nerv bekommt, kann man einen Muskel einzeln bewegen, zum Beispiel nur den Daumen."
+              text: "Er leitet den Befehl von Gehirn und Rückenmark zum Muskel."
+              detail: "Er ist so gebaut wie der sensorische Nerv, ein Bündel langer Fortsätze, aber er leitet in die andere Richtung. Weil jeder Muskel seinen eigenen Nerv hat, kannst du einen Muskel einzeln bewegen, zum Beispiel nur den Daumen."
             - label: "Muskel"
               text: "Er zieht sich zusammen und Mias Hand schließt sich um den Ball. Das ist die Reaktion."
-              detail: "Ein Muskel besteht aus vielen Fasern, die sich verkürzen können. Weil er sich nur verkürzen kann und nicht schieben, kann er nur ziehen. Das hast du in Klasse 5 und 6 beim Gegenspielerprinzip gelernt."
+              detail: "Ein Muskel besteht aus vielen Fasern, die sich verkürzen können. Weil er sich nur verkürzen kann und nicht schieben, kann er nur ziehen. Das kennst du aus Klasse 5 und 6."
         nojs: |
           Die Reiz-Reaktions-Kette beim Ballfangen besteht aus sechs Gliedern, die durch gestrichelte Pfeile verbunden
           sind. 1. Reiz: Der Ball fliegt auf Mia zu, Licht trifft ihr Auge. 2. Sinnesorgan mit Sinneszellen: Das Auge
@@ -93,18 +88,15 @@ blocks:
           - type: text
             text: |
               Beim Ballfangen entscheidet das Gehirn, und du hast es geübt. Ein **Reflex** ist angeboren und läuft ohne Nachdenken ab. Bei vielen Reflexen ist das Gehirn nicht nötig: Wer eine heiße Herdplatte berührt,
-              zieht die Hand zurück, bevor er den Schmerz spürt. Das Signal läuft nur bis ins Rückenmark. Dort
-              geht es gleich auf den motorischen Nerv über. Weil der Weg kürzer ist, ist die Hand weg, bevor das
-              Gehirn Bescheid weiß. Darum schützt ein Reflex vor Verletzungen.
+              zieht die Hand zurück, fast bevor er den Schmerz spürt. Das Signal läuft nur bis ins Rückenmark und geht dort gleich auf den motorischen Nerv über. Weil der Weg kürzer ist, ist die Hand weg, bevor das Gehirn Bescheid weiß. So schützt ein Reflex dich.
       - type: section
         id: reaktionszeit
         title: Wie lange dauert die Kette?
         blocks:
           - type: text
             text: |
-              Das Lineal fällt bei jedem Versuch gleich. Je später du zugreifst, desto weiter ist es gefallen. Aus der
-              Strecke lässt sich die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Bei jungen
-              Menschen liegt sie meist bei etwa 0,2 Sekunden. Deine Werte können davon abweichen.
+              Das Lineal fällt bei jedem Versuch gleich und wird dabei immer schneller. Je später du zugreifst, desto weiter ist es gefallen. Aus der Strecke lässt sich darum die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Bei jungen
+              Menschen liegt sie meist bei etwa 0,2 Sekunden.
           - type: table
             caption: "Fallstrecke des Lineals und Reaktionszeit"
             header: ["Fallstrecke", "Reaktionszeit"]
@@ -123,41 +115,42 @@ blocks:
         blocks:
           - type: text
             text: |
-              Reiz → Sinnesorgan → Nerv zum Gehirn → Gehirn und Rückenmark → Nerv zum Muskel → Reaktion. Viele Reflexe
-              nehmen den kurzen Weg über das Rückenmark.
+              Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motorischer Nerv → Muskel → Reaktion.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: single-choice
-        id: heisser-topf
-        text: Jona fasst an einen heißen Topf und zieht die Hand weg. Erst danach spürt er den Schmerz. Wie passt das zusammen?
+        id: legostein-ball
+        text: Jona tritt barfuß auf einen Legostein und zieht den Fuß sofort weg. Mia sieht einen Ball und fängt ihn. Worin unterscheiden sich die beiden Wege?
         options:
-          - text: Das Gehirn verarbeitet Hitze schneller als alle anderen Reize.
-            correct: false
-            info: Der Reflex läuft am Gehirn vorbei.
-          - text: Die Sinneszellen in der Hand ziehen den Muskel selbst zusammen.
-            correct: false
-            info: Sinneszellen nehmen nur Reize auf. Den Muskel steuert der motorische Nerv.
-          - text: Die Hand zieht sich zurück, bevor das Signal das Gehirn erreicht hat.
+          - text: Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet.
             correct: true
-            info: Das Rückenmark schaltet das Signal sofort auf den motorischen Nerv um. Weil dieser Weg kurz ist, ist die Hand schon weg.
-          - text: Schmerzsignale laufen in den Nerven schneller als andere Signale.
+            info: Der Weg über das Rückenmark ist kürzer. Darum zieht Jona den Fuß weg, fast bevor er den Schmerz spürt.
+          - text: Beim Legostein braucht der Körper keinen motorischen Nerv, weil der Fuß von selbst reagiert.
             correct: false
-            info: Nicht die Leitung ist schneller, sondern der Weg ist kürzer.
-        explanation: Bei einem Reflex wird im Rückenmark umgeschaltet. Das spart den Weg bis zum Gehirn und zurück.
+            info: Auch ein Reflex braucht den Befehl über einen motorischen Nerv zum Muskel.
+          - text: Beim Ball laufen die Signale in den Nerven langsamer, weil das Gehirn sie bremst.
+            correct: false
+            info: Die Signale laufen nicht langsamer. Der Weg ist länger, weil das Gehirn mit beteiligt ist.
+          - text: Nur beim Ball nimmt eine Sinneszelle einen Reiz auf, der Legostein wird direkt vom Muskel gespürt.
+            correct: false
+            info: In beiden Fällen nehmen Sinneszellen den Reiz auf. Muskeln spüren nichts, sie führen Befehle aus.
+        explanation: Wo umgeschaltet wird, bestimmt die Länge des Weges.
       - type: number
         id: lineal-tim
-        text: "Tim misst fünfmal: 14, 16, 15, 31 und 15 cm. Beim Wert 31 cm hat er gerade weggesehen. Welche Reaktionszeit hat er bei den vier anderen Versuchen im Mittel? Rechne den Mittelwert der Strecken, lies die Tabelle ab und antworte in Sekunden."
+        text: "Tim misst fünfmal: 14, 16, 15, 31 und 15 cm. Bei einem Versuch hat er gerade weggesehen. Welche Reaktionszeit ist für ihn typisch? Antworte in Sekunden."
         answer: 0.17
         tolerance: 0.01
         unit: s
         mistakes:
           - answer: 0.19
             message: "Dann hast du den Wert 31 cm mitgerechnet. Er stammt aus einem Versuch, bei dem Tim nicht aufgepasst hat."
+          - answer: 0.15
+            message: "0,15 ist nicht die Strecke: Das Lineal ist 15 cm gefallen. Gefragt ist die Zeit, die du in der Tabelle für diese Strecke findest."
           - answer: 15
             message: "15 sind die Zentimeter. Gefragt ist die Zeit in Sekunden."
-        explanation: Die vier Werte 14, 16, 15 und 15 haben den Mittelwert 15 cm. Dazu gehören laut Tabelle 0,17 s.
+        explanation: Der Wert 31 cm passt nicht zu den anderen. Die vier übrigen haben den Mittelwert 15 cm, und dazu gehören laut Tabelle 0,17 s.
       - type: single-choice
         id: nerv-durchtrennt
         text: Bei einem Unfall wird der sensorische Nerv vom Daumen zum Rückenmark durchtrennt. Der motorische Nerv zum Daumenmuskel und der Muskel sind heil. Der Daumen liegt auf einer heißen Herdplatte. Was geschieht?
@@ -174,18 +167,16 @@ blocks:
           - text: Der Muskel am Daumen kann sich nicht mehr zusammenziehen.
             correct: false
             info: Der Muskel und sein motorischer Nerv sind heil. Es fehlt nur das Signal, das den Befehl auslöst.
-        explanation: Jedes Glied der Kette hat eine eigene Aufgabe. Fällt der sensorische Nerv aus, kommt kein Signal an, und die Kette bleibt stehen, auch wenn Muskel und motorischer Nerv gesund sind.
+        explanation: Fällt der sensorische Nerv aus, kommt kein Signal an, auch wenn Muskel und motorischer Nerv gesund sind.
       - type: matching
         id: ausfall-glied
-        text: Vier Kinder haben verschiedene Probleme. Welches Glied der Kette fällt bei jedem aus?
+        text: Drei Kinder haben verschiedene Probleme. Wo ist die Kette jeweils unterbrochen?
         pairs:
-          - left: Eine Person sieht nichts, obwohl das Auge vorhanden ist und das Licht hineinfällt.
-            right: die Sinneszellen oder der Sehnerv
-          - left: Eine Person spürt die Hand nicht, kann sie aber bewegen.
-            right: der sensorische Nerv
-          - left: Eine Person spürt die Hand, kann sie aber nicht bewegen.
-            right: der motorische Nerv
-          - left: Eine Person nimmt alles wahr und bewegt sich, kann aber nichts verstehen oder entscheiden.
-            right: das Zentralnervensystem
-        distractors: [der Muskel eines Beines]
-        explanation: Fällt ein Glied aus, ist die Kette dort unterbrochen. Ob etwas wahrgenommen, verarbeitet oder bewegt wird, zeigt, wo das ist.
+          - left: Die Hand spürt nichts, lässt sich aber normal bewegen.
+            right: der sensorische Nerv der Hand
+          - left: Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist.
+            right: der motorische Nerv der Hand
+          - left: Licht fällt ins Auge, aber das Kind sieht nichts. Spüren und Bewegen sind normal.
+            right: die Sinneszellen im Auge
+        distractors: [der Muskel der Hand]
+        explanation: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Sieht das Auge nichts, fehlt schon die Aufnahme des Reizes.

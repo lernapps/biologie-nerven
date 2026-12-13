@@ -12,14 +12,16 @@ const props = defineProps<{
   add: string;
   /** The label of the button that clears the series. */
   clear: string;
-  /** The text for a typed value, with {cm} and {ms}. */
+  /** The text for a typed value, with {cm} and {s} (seconds). */
   result: string;
   /** The text for a value that is no number from 1 to 60. */
   invalid: string;
-  /** The text of the mean, with {n} measurements and {ms}. */
+  /** The text of the mean, with {n} values and {s} (seconds). */
   mean: string;
   /** The text for an empty series. */
   empty: string;
+  /** The text that lists the values of the series, with {list}. */
+  values: string;
 }>();
 
 const text = ref("");
@@ -32,6 +34,11 @@ const message = computed(() => {
 });
 const meanText = computed(() =>
   series.value.length === 0 ? "" : fill(props.mean, { n: series.value.length, ms: meanMs(series.value) }),
+);
+const listText = computed(() =>
+  series.value.length === 0
+    ? ""
+    : fill(props.values, { list: series.value.map((cm) => fill("{cm}", { cm })).join("; ") }),
 );
 
 function addValue(): void {
@@ -52,6 +59,7 @@ function addValue(): void {
       <button type="button" :disabled="cm === undefined" @click="addValue">{{ add }}</button>
       <button type="button" :disabled="series.length === 0" @click="series = []">{{ clear }}</button>
     </div>
+    <p v-if="listText" class="reaktionstest-mittel">{{ listText }}</p>
     <p v-if="meanText" class="reaktionstest-mittel" aria-live="polite">{{ meanText }}</p>
   </div>
 </template>
