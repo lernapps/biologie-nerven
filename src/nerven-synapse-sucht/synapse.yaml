@@ -113,16 +113,16 @@ blocks:
         id: rezeptoren-blockiert
         text: Ein Wirkstoff besetzt alle Rezeptoren einer Empfängerzelle, löst aber selbst kein Signal aus. Wie geht es an dieser Synapse weiter?
         options:
-          - text: Die Botenstoffe werden abgegeben, finden aber keine freien Rezeptoren. In der Empfängerzelle entsteht kein Signal.
-            correct: true
-            info: Ohne freie Rezeptoren kann kein neues Signal entstehen, auch wenn Botenstoffe im Spalt sind.
-          - text: Das Signal springt am Wirkstoff vorbei direkt in die Empfängerzelle.
+          - text: Das Signal springt am Wirkstoff vorbei und erreicht die Empfängerzelle trotzdem.
             correct: false
             info: Das Signal kann den Spalt nicht überspringen. Es braucht die Botenstoffe und ihre Rezeptoren.
+          - text: Botenstoffe finden keine freien Rezeptoren, und es entsteht kein Signal.
+            correct: true
+            info: Ohne freie Rezeptoren kann kein neues Signal entstehen, auch wenn Botenstoffe im Spalt sind.
           - text: Die Bläschen geben keine Botenstoffe mehr ab, weil sie den Wirkstoff erkennen.
             correct: false
             info: Das Endknöpfchen merkt nicht, was auf der Empfängerseite geschieht.
-          - text: Das Signal läuft rückwärts in die sendende Zelle zurück.
+          - text: Das Signal läuft rückwärts in die sendende Zelle zurück und bleibt dort.
             correct: false
             info: Die Synapse leitet das Signal nur in eine Richtung.
         explanation: Das neue Signal entsteht nur, wenn Botenstoffe an freie Rezeptoren andocken.
@@ -130,27 +130,27 @@ blocks:
         id: abbau-gehemmt
         text: Ein Stoff verhindert, dass Botenstoffe im Spalt abgebaut oder zurückgeholt werden. Was folgt?
         options:
-          - text: Die Botenstoffe bleiben im Spalt, und die Empfängerzelle bekommt das Signal immer wieder.
-            correct: true
-            info: Solange Botenstoffe im Spalt sind, docken sie an Rezeptoren an und lösen Signale aus.
-          - text: Die Empfängerzelle bekommt gar kein Signal mehr.
+          - text: Die Empfängerzelle bekommt gar kein Signal mehr, weil der Abbau fehlt.
             correct: false
             info: Das wäre bei blockierten Rezeptoren so. Hier sind die Rezeptoren frei.
           - text: Die Bläschen werden kleiner und geben weniger Botenstoff ab.
             correct: false
             info: Der Abbau im Spalt ändert nicht, wie viel das Endknöpfchen abgibt.
+          - text: Die Botenstoffe bleiben im Spalt, und das Signal bleibt an.
+            correct: true
+            info: Solange Botenstoffe im Spalt sind, docken sie an Rezeptoren an und lösen Signale aus.
         explanation: Der Abbau beendet das Signal. Fehlt er, bleibt das Signal an.
       - type: single-choice
         id: richtung
         text: Mia vermutet, ein Signal könne an einer Synapse auch zurück in die sendende Zelle laufen. Was spricht dagegen?
         options:
-          - text: Bläschen mit Botenstoffen gibt es nur im Endknöpfchen und Rezeptoren nur in der Empfängerzelle.
-            correct: true
-            info: Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
           - text: Der Spalt ist so schmal, dass nur eine Richtung hindurchpasst.
             correct: false
             info: Ein Spalt hat keine Richtung. Die liegt in der Anordnung von Bläschen und Rezeptoren.
-          - text: Nerven leiten Signale grundsätzlich nur nach vorn.
+          - text: Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle.
+            correct: true
+            info: Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
+          - text: Nerven leiten Signale grundsätzlich nur nach vorn, das ist ein festes Naturgesetz der Nerven.
             correct: false
             info: Das ist keine Begründung. Die Richtung ergibt sich erst aus dem Bau der Synapse.
         explanation: Der Bau der Synapse legt die Richtung fest.

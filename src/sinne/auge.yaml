@@ -99,27 +99,27 @@ blocks:
         id: kurzsichtig-deuten
         text: Selins Augapfel ist etwas zu lang gebaut. Wo entsteht das scharfe Bild von der Tafel, und was sieht sie?
         options:
-          - text: Hinter der Netzhaut, und sie sieht alles unscharf.
-            correct: false
-            info: Das wäre bei einem zu kurzen Auge so.
-          - text: Auf der Netzhaut, aber sie sieht trotzdem unscharf.
-            correct: false
-            info: Liegt das Bild genau auf der Netzhaut, sieht man scharf.
-          - text: Vor der Netzhaut, und Entferntes sieht sie unscharf.
+          - text: Vor der Netzhaut, Entferntes sieht sie unscharf.
             correct: true
             info: Das Licht wird zu früh gebündelt. Nahes liegt dichter und ist darum noch scharf.
+          - text: Hinter der Netzhaut, und alles sieht sie unscharf.
+            correct: false
+            info: Das wäre bei einem zu kurzen Auge so.
+          - text: Auf der Netzhaut, und sie sieht trotzdem unscharf.
+            correct: false
+            info: Liegt das Bild genau auf der Netzhaut, sieht man scharf.
         explanation: Bei einem zu langen Auge liegt der Brennpunkt vor der Netzhaut. Eine Brille mit nach innen gewölbten Gläsern gleicht das aus.
       - type: single-choice
         id: daemmerung
         text: In der Dämmerung erkennt Jona Formen, aber die Farben der Fahrräder sind kaum zu unterscheiden. Wie erklärst du das?
         options:
-          - text: Für Farben brauchen die Zapfen mehr Licht. Die Stäbchen sehen nur hell und dunkel.
-            correct: true
-            info: Bei wenig Licht arbeiten vor allem die Stäbchen.
-          - text: Die Linse ist im Dunkeln zu flach und lässt keine Farben durch.
+          - text: Die Linse ist im Dunkeln zu flach und lässt darum keine Farben mehr hindurch.
             correct: false
             info: Die Linse bündelt Licht, sie filtert keine Farben.
-          - text: Die Pupille ist weit, darum reicht das Licht für Farben nicht.
+          - text: Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel.
+            correct: true
+            info: Bei wenig Licht arbeiten vor allem die Stäbchen.
+          - text: Die Pupille ist weit, darum reicht das Licht für Farben leider nicht mehr aus.
             correct: false
             info: Eine weite Pupille lässt mehr Licht herein, nicht weniger.
         explanation: Für Farben und scharfes Sehen sind die Zapfen zuständig, und die brauchen mehr Licht.
@@ -127,15 +127,15 @@ blocks:
         id: pupille-fall
         text: Mia tritt aus dem dunklen Keller in die helle Sonne und blinzelt. Was ändert sich in ihrem Auge, und warum?
         options:
+          - text: Die Pupille wird weit, damit mehr Licht auf die Netzhaut gelangt.
+            correct: false
+            info: Das geschieht im Dunkeln, nicht im Hellen.
+          - text: Die Linse wird dicker, damit das helle Bild schärfer auf der Netzhaut liegt.
+            correct: false
+            info: Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
           - text: Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt.
             correct: true
             info: Die Regenbogenhaut regelt die Lichtmenge.
-          - text: Die Pupille wird weit, damit mehr Licht ins Auge kommt.
-            correct: false
-            info: Das geschieht im Dunkeln, nicht im Hellen.
-          - text: Die Linse wird dicker, damit die Sonne schärfer erscheint.
-            correct: false
-            info: Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
         explanation: Die Pupille wird im Hellen eng und im Dunkeln weit.
       - type: single-choice
         id: blinder-fleck-deuten

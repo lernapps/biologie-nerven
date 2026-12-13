@@ -127,18 +127,18 @@ blocks:
         id: telefon-rundbrief
         text: Welche Aufgabe übernimmt eher das Hormonsystem als das Nervensystem?
         options:
-          - text: Der Körper stellt sich über viele Wochen auf eine neue Aufgabe ein, zum Beispiel Wachstum im Jugendalter.
-            correct: true
-            info: Hormone wirken über das Blut langsam und lange.
-          - text: Die Hand zieht sich von einer heißen Platte zurück.
+          - text: Die Hand zieht sich blitzschnell von einer heißen Herdplatte zurück.
             correct: false
             info: Das ist eine schnelle, gezielte Reaktion über Nerven.
           - text: Die Augenlider schließen sich, wenn Staub ins Auge fliegt.
             correct: false
             info: Auch das ist ein schneller Reflex über Nerven.
-          - text: Mia fängt einen Ball.
+          - text: Mia fängt einen Ball, den Jona ihr zuwirft.
             correct: false
             info: Beim Ballfangen laufen Signale in Bruchteilen von Sekunden über Nerven.
+          - text: Der Körper wächst im Jugendalter über viele Wochen und Monate.
+            correct: true
+            info: Hormone wirken über das Blut langsam und lange.
         explanation: Was schnell und gezielt sein muss, läuft über Nerven. Was lange und im ganzen Körper wirkt, über Hormone.
       - type: ordering
         id: hormonweg

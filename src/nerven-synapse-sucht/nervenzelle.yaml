@@ -124,13 +124,13 @@ blocks:
         id: huelle-zerstoert
         text: Bei einer Krankheit werden die Myelinscheiden von Axonen beschädigt. Was ändert sich in diesen Nerven?
         options:
-          - text: Die Dendriten empfangen keine Signale mehr.
-            correct: false
-            info: Die Dendriten haben keine Myelinscheide. Sie sind nicht betroffen.
-          - text: Das Signal wird langsamer weitergeleitet oder kommt nicht an.
+          - text: Das Signal wird langsamer oder kommt gar nicht an.
             correct: true
             info: Ohne Isolierung kann das Signal nicht mehr von Schnürring zu Schnürring springen.
-          - text: Das Signal läuft rückwärts zum Zellkörper zurück.
+          - text: Die Dendriten dieser Zellen können keine Signale mehr empfangen.
+            correct: false
+            info: Die Dendriten haben keine Myelinscheide. Sie sind nicht betroffen.
+          - text: Das Signal läuft rückwärts zum Zellkörper zurück statt nach vorn.
             correct: false
             info: Die Hülle bestimmt die Geschwindigkeit, nicht die Richtung.
           - text: Das Signal wird stärker, weil die Hülle nicht mehr bremst.
@@ -141,13 +141,13 @@ blocks:
         id: zelle-vergleich
         text: Zwei Nervenzellen im Vergleich. Zelle A hat wenige, kurze Dendriten. Zelle B hat viele, stark verzweigte. Welche kann Signale von mehr anderen Zellen empfangen, und warum?
         options:
-          - text: Zelle A, weil kurze Dendriten die Signale schneller aufnehmen.
-            correct: false
-            info: Es kommt auf die Zahl der Kontakte an, nicht auf die Länge.
-          - text: Beide gleich, weil der Zellkörper alle Signale aufnimmt.
-            correct: false
-            info: Die Signale kommen über die Dendriten. Der Zellkörper sammelt sie nur.
           - text: Zelle B, weil die Verzweigungen viel Platz für Kontakte bieten.
             correct: true
             info: Je mehr Verzweigungen, desto mehr Zellen können sich an den Dendriten anheften.
+          - text: Zelle A, weil kurze Dendriten die Signale schneller aufnehmen können.
+            correct: false
+            info: Es kommt auf die Zahl der Kontakte an, nicht auf die Länge.
+          - text: Beide gleich, weil der Zellkörper alle Signale selbst aufnimmt.
+            correct: false
+            info: Die Signale kommen über die Dendriten. Der Zellkörper sammelt sie nur.
         explanation: Wo viele Zellen Kontakt aufnehmen sollen, braucht eine Zelle viel Oberfläche. Das schaffen viele verzweigte Dendriten.

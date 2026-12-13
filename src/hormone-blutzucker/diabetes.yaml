@@ -66,15 +66,15 @@ blocks:
         id: insulin-vergessen
         text: Ben hat Typ 1 und hat vergessen, Insulin zu spritzen. Er isst ein Brötchen. Was erwartest du, und warum?
         options:
-          - text: Sein Blutzucker steigt hoch und bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
-            correct: true
-            info: Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
-          - text: Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate nicht aufnimmt.
+          - text: Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt.
             correct: false
             info: Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
-          - text: Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker abbaut.
+          - text: Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut.
             correct: false
             info: Glukagon hebt den Blutzucker und senkt ihn nicht.
+          - text: Sein Blutzucker bleibt hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+            correct: true
+            info: Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
         explanation: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
       - type: number
         id: ke-rechnen

@@ -159,13 +159,13 @@ blocks:
           - text: Der Daumen zuckt zurück, weil der Reflex nur den motorischen Nerv braucht.
             correct: false
             info: Ohne sensorischen Nerv kommt kein Signal im Rückenmark an.
-          - text: Der Daumen bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
-            correct: true
-            info: Ohne Signal gibt es keinen Befehl an den Muskel.
           - text: Der Daumen zuckt langsamer zurück, weil dann das Gehirn den Weg übernimmt.
             correct: false
             info: Auch das Gehirn bekommt kein Signal vom Daumen.
-          - text: Der Muskel am Daumen kann sich nicht mehr zusammenziehen.
+          - text: Er bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
+            correct: true
+            info: Ohne Signal gibt es keinen Befehl an den Muskel.
+          - text: Der Muskel am Daumen kann sich gar nicht mehr zusammenziehen.
             correct: false
             info: Muskel und motorischer Nerv sind heil. Es fehlt das Signal.
         explanation: Fällt der sensorische Nerv aus, kommt kein Signal an, auch wenn Muskel und motorischer Nerv gesund sind.

@@ -123,27 +123,27 @@ blocks:
         id: kurve-deuten
         text: In der Kurve steigt der Blutzucker nach dem Mittagessen und sinkt in den nächsten Stunden wieder auf etwa 90 mg/dl. Wie erklärst du den Rückgang?
         options:
-          - text: Der Körper verbraucht den Zucker sofort vollständig, deshalb sinkt der Wert.
+          - text: Der Körper verbraucht den Zucker in den Zellen sofort vollständig, darum fällt der Wert.
             correct: false
             info: Zucker wird nicht sofort verbraucht. Er wird aus dem Blut aufgenommen und teils gespeichert.
-          - text: Insulin lässt die Zellen Zucker aufnehmen und Leber und Muskeln ihn speichern.
-            correct: true
-            info: So sinkt der Blutzucker wieder in Richtung des Sollwerts.
-          - text: Glukagon baut den überschüssigen Zucker im Blut ab.
+          - text: Glukagon baut den überschüssigen Zucker im Blut ab und senkt so den Wert wieder.
             correct: false
             info: Glukagon hebt den Blutzucker, es senkt ihn nicht.
+          - text: Insulin lässt Zellen Zucker aufnehmen, Leber und Muskeln speichern ihn.
+            correct: true
+            info: So sinkt der Blutzucker wieder in Richtung des Sollwerts.
         explanation: Nach dem Essen senkt Insulin den Blutzucker, bis er wieder nahe am Sollwert liegt.
       - type: single-choice
         id: sport-vorhersage
         text: Jona rennt nüchtern eine halbe Stunde. Sein Blutzucker sinkt. Was geschieht im Körper, und warum?
         options:
-          - text: Mehr Insulin wird abgegeben, damit die Muskeln mehr Zucker aufnehmen.
-            correct: false
-            info: Insulin senkt den Blutzucker noch weiter. Das wäre bei sinkendem Wert das falsche Signal.
-          - text: Es wird mehr Glukagon abgegeben, und die Leber gibt Zucker ins Blut ab.
+          - text: Mehr Glukagon wird abgegeben, die Leber gibt Zucker ins Blut ab.
             correct: true
             info: Glukagon hebt den Blutzucker und gleicht den Verbrauch der Muskeln aus.
-          - text: Nichts, der Körper hat dafür keinen Ausgleich.
+          - text: Mehr Insulin wird abgegeben, damit die Muskeln mehr Zucker aus dem Blut aufnehmen.
+            correct: false
+            info: Insulin senkt den Blutzucker noch weiter. Das wäre bei sinkendem Wert das falsche Signal.
+          - text: Nichts geschieht, denn der Körper hat dafür keinen Ausgleich und wartet aufs Essen.
             correct: false
             info: Genau dafür gibt es den Regelkreis.
         explanation: Sinkt der Blutzucker, geben die Inselzellen Glukagon ab. Die Leber baut Glykogen ab.
@@ -161,13 +161,13 @@ blocks:
         id: thermostat-grenze
         text: Wo passt der Vergleich zwischen Thermostat und Blutzucker-Regelkreis nicht?
         options:
-          - text: Der Körper hat zwei Hormone, die den Wert in entgegengesetzte Richtungen verändern, der Thermostat nur eine Heizung.
-            correct: true
-            info: Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.
-          - text: Ein Thermostat hat keinen Sollwert, der Körper schon.
+          - text: Ein Thermostat hat keinen Sollwert, der Körper dagegen hat einen festen Sollwert.
             correct: false
             info: Auch ein Thermostat hat einen Sollwert, die gewünschte Temperatur.
-          - text: Der Körper misst den Wert nicht, der Thermostat schon.
+          - text: Der Körper hat zwei Gegenspieler-Hormone, der Thermostat nur eine Heizung.
+            correct: true
+            info: Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.
+          - text: Der Körper misst seinen Wert gar nicht, der Thermostat misst die Temperatur ständig.
             correct: false
             info: Die Inselzellen messen den Blutzucker.
         explanation: "Die Gegenspieler sind der Unterschied: Der Körper kann den Blutzucker in beide Richtungen verändern."
