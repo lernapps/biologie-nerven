@@ -45,7 +45,7 @@ const TEILE = [
     node: "glaskoerper",
     name: "Glaskörper",
     dateien: [["FJ1382", 0]],
-    farbe: [0.6, 0.85, 0.9, 0.22],
+    farbe: [0.6, 0.85, 0.9, 0.3],
     schnitt: true,
     nachInnen: 0.3,
   },
@@ -353,13 +353,13 @@ for (const teil of TEILE) {
     }
     if (teil.nerv) {
       // der Sehnerv: hinten eben abgeschnitten und verschlossen; das Stück in der Augenwand wie die Wand
-      // aufgeschnitten, das Stück hinter dem Auge bleibt ganz
+      // aufgeschnitten (0,08 mm vor der Schnittfläche, damit man ihn dort sieht), das Stück hinter dem Auge bleibt ganz
       const hinten = schneide(mesh, [-1, 0, 0], -(auge.mitte[0] - NERV_LAENGE));
       stuecke.push({ mesh: hinten.deckel, fest: [-1, 0, 0] });
       const wand = auge.min[0] + NERV_WAND;
       const aussen = schneide(hinten.flaeche, [1, 0, 0], wand);
       stuecke.push({ mesh: aussen.flaeche }, { mesh: aussen.deckel, fest: [1, 0, 0] });
-      const innen = schneide(schneide(mesh, [-1, 0, 0], -wand).flaeche, [0, 0, 1], schnittZ);
+      const innen = schneide(schneide(mesh, [-1, 0, 0], -wand).flaeche, [0, 0, 1], schnittZ + 0.08);
       stuecke.push({ mesh: innen.flaeche }, { mesh: innen.deckel, fest: [0, 0, 1] });
     } else if (teil.schnitt) {
       const { flaeche, deckel } = schneide(mesh, [0, 0, 1], schnittZ);

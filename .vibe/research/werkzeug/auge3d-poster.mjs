@@ -25,16 +25,16 @@ const browserPath = arg(
 );
 const BREITE = 1200;
 const HOEHE = 900;
-/** Die Teile mit Marker: Node-Name und deutscher Name. */
+/** Die Teile mit Marker: Node-Name, deutscher Name, und wo im Poster (Prozent) der Marker etwa sitzen soll. */
 const MARKER = [
-  ["hornhaut", "Hornhaut"],
-  ["iris", "Regenbogenhaut (Iris)"],
-  ["linse", "Linse"],
-  ["glaskoerper", "Glaskörper"],
-  ["netzhaut", "Netzhaut"],
-  ["aderhaut", "Aderhaut"],
-  ["lederhaut", "Lederhaut"],
-  ["sehnerv", "Sehnerv"],
+  ["hornhaut", "Hornhaut", 88, 62],
+  ["iris", "Regenbogenhaut (Iris)", 81.5, 39],
+  ["linse", "Linse", 76, 51],
+  ["glaskoerper", "Glaskörper", 56, 56],
+  ["netzhaut", "Netzhaut", 37, 62],
+  ["aderhaut", "Aderhaut", 58, 16.5],
+  ["lederhaut", "Lederhaut", 58, 88],
+  ["sehnerv", "Sehnerv", 21, 36],
 ];
 
 const three = path.resolve(path.dirname(require.resolve("three")), "..");
@@ -77,11 +77,11 @@ window.draw = (yaw, pitch = 0.2, background = null) => {
   renderer.render(scene, camera);
 };
 window.webp = (quality) => renderer.domElement.toDataURL("image/webp", quality);
-// je Teil: der sichtbare Punkt seiner Oberfläche, der der Mitte seiner sichtbaren Punkte am nächsten liegt
-window.markers = (names) => {
+// je Teil: der sichtbare Punkt seiner Oberfläche, der dem Wunschort (sonst der Mitte der sichtbaren Punkte) am nächsten liegt
+window.markers = (list) => {
   const ray = new THREE.Raycaster();
   const solid = meshes.filter((mesh) => !seeThrough(mesh));
-  return names.map((name) => {
+  return list.map(([name, , wishX, wishY]) => {
     const node = gltf.scene.getObjectByName(name);
     const own = [];
     node.traverse((child) => { if (child.isMesh) own.push(child); });
@@ -101,8 +101,8 @@ window.markers = (names) => {
       }
     }
     if (seen.length === 0) return { name, visible: 0 };
-    const mx = seen.reduce((sum, p) => sum + p.x, 0) / seen.length;
-    const my = seen.reduce((sum, p) => sum + p.y, 0) / seen.length;
+    const mx = wishX ?? seen.reduce((sum, p) => sum + p.x, 0) / seen.length;
+    const my = wishY ?? seen.reduce((sum, p) => sum + p.y, 0) / seen.length;
     const best = seen.reduce((a, b) => (Math.hypot(a.x - mx, a.y - my) <= Math.hypot(b.x - mx, b.y - my) ? a : b));
     return { name, visible: seen.length, x: best.x, y: best.y, world: best.world };
   });
@@ -148,11 +148,8 @@ try {
   await tab.evaluate(() => window.draw(0));
   const bytes = await save(poster, 0.9);
   console.log(`${poster}: ${BREITE}×${HOEHE}, ${(bytes / 1000).toFixed(0)} kB`);
-  const markers = await tab.evaluate(
-    (names) => window.markers(names),
-    MARKER.map(([node]) => node),
-  );
-  console.log("\nMarker (Prozent des Posters), je Teil der sichtbare Punkt nahe der Mitte seiner sichtbaren Fläche:");
+  const markers = await tab.evaluate((list) => window.markers(list), MARKER);
+  console.log("\nMarker (Prozent des Posters), je Teil ein sichtbarer Punkt seiner Oberfläche:");
   for (const marker of markers) {
     const text = MARKER.find(([node]) => node === marker.name)[1];
     console.log(
@@ -166,8 +163,8 @@ try {
     for (const grad of [0, 90, 180, 270]) {
       await tab.evaluate((yaw) => window.draw(yaw, 0.2, "#f4f4f1"), (grad * Math.PI) / 180);
       const seen = await tab.evaluate(
-        (names) => window.markers(names),
-        MARKER.map(([node]) => node),
+        (list) => window.markers(list),
+        MARKER.map(([node, name]) => [node, name]),
       );
       const file = path.join(pruef, `auge-${String(grad).padStart(3, "0")}.png`);
       await tab.locator("canvas").screenshot({ path: file });
