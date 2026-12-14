@@ -60,7 +60,7 @@ Je Seite geöffnete Quellen in `.vibe/research/fakten-kap1-2.md` und `fakten-kap
 1. Karte lesen, Baustein und Voraussetzungen klären; Recap, wenn die App eine Voraussetzung nicht übt.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml`, je Seite eine Datei mit `competencies`.
 3. Teil | Bau | Funktion | Grund | Stelle | Übung in `struktur-funktion.md` ergänzen.
-4. Übungen nach den Mustern, dann Glossar, Medienübersicht, `npx --no -- lernapps check`, Commit.
+4. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (nur Übungen, die ohne die Seite verständlich sind). Übungen nach den Mustern, dann Glossar, Medienübersicht, `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 

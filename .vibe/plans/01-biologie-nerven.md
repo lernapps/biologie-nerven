@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 1
 failedChecks: { app-content-guide: 1, checks-pass: 10 }
 ---
@@ -51,6 +51,8 @@ Lernende der Klasse 7-8 (und der Baustein `reiz-reaktion` für 5-6) verstehen, w
 - stressreaktion: schnelle und langsame Phase an einem Fall trennen. Fehlvorstellung: Stress ist immer schlecht.
 
 **Umfang:** Drin: 10 Bausteine, Stufe 7-8, Deutsch. Raus: Zyklus (#413), Rauchen-Schäden (#411), Verhalten (#416). Datenbereich: Reaktionszeit 0,15-0,25 s; Blutzucker Spanne; Diabetes-Zahlen nur grob mit Jahr. Sprache: nur Deutsch.
+
+**Prüfung der ganzen App (2026-12-13/14), Funde und Änderungen:** Lernende und Fachprüfer lasen alle 13 Seiten, spielten alle Übungen und prüften Anspruch und Struktur-Funktion. Behoben: richtige Optionen waren fast immer die längsten und an Platz 1, jetzt verteilt (Prüfskript `pruefen-uebungen.py`); Mehrfachauswahl nicht mehr immer an Platz 1 und 2; „über 100 m/s“ nur für schnelle Fasern; Widerspruch in der Ohr-Übung; Unterzucker-Schritte vor der Übung; Dreiteilung Genuss/Gewöhnung/Sucht als vereinfachtes Schulmodell gekennzeichnet; Ben/Jona/Lea-Figurenfehler (Sucht ohne Namen der Klasse, Emil bei Typ 1, Lea 13 Jahre); Rückverweis auf der Seite Nervenzelle; Regelkreis „Fühler und Regler“; Glykogen und Immunsystem erklärt; neue Übungen für Typenvergleich und Vorbeugung; mehrere triviale Übungen ersetzt. Offen und ungeprüft: Dunkelmodus der Komponenten nur über Farbwerte gerechnet, nicht angesehen; Echtgerät (Tablet) nicht geprüft; Verstärkung der Gehörknöchelchen nur qualitativ; Dundee-Vorbehalt der Z-Anatomy für die Schnecke.
 
 ## Explore
 
@@ -215,12 +217,12 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 - [x] Glossar, Medienübersicht (Nachweise, author, licence), app.yaml, Lizenzdateien (Oliver Jägle, MIT und CC BY-SA 4.0), README
 - [x] Beide Prüfer (Lernende und Fachprüfer) über die ganze App mit Nachträgen 4 und 7; Skripte prüfen alle Antworten jeder Übung
 <!-- tasks: pages (13 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
