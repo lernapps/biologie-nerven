@@ -54,7 +54,12 @@ Für dieses Kapitel brauchst du zwei Dinge aus anderen Apps. Prüfe dich selbst.
 - **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma, Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden. Hier brauchst du vor allem: Eine Tierzelle hat eine Zellmembran, Zellplasma und einen Zellkern, der die Zelle steuert.
 - **Rauchen:** Ich kann beschreiben, wie Rauchen Lunge und Kreislauf schädigt und warum Nikotin abhängig macht. Hier brauchst du vor allem: Nikotin gelangt mit dem Blut ins Gehirn.
 
-Kurztest: Welchen Teil hat jede Tierzelle, aber keine Pflanzenzelle als feste Begrenzung außen?
-- Eine Zellwand.: Eine Zellwand haben Pflanzenzellen, nicht Tierzellen.
-- Nur die Zellmembran. ✓: Tierzellen werden außen nur von der Zellmembran begrenzt.
-- Einen Chloroplasten.: Chloroplasten gibt es nur in grünen Pflanzenzellen.
+Kurztest: Was haben Tierzellen und Pflanzenzellen gemeinsam?
+- Zellmembran und Zellkern. ✓: Beide Zellarten haben eine Zellmembran und einen Zellkern.
+- Zellwand und Chloroplasten.: Zellwand und Chloroplasten haben nur Pflanzenzellen.
+- Nur das Zellplasma.: Auch Membran und Kern kommen in beiden vor.
+
+Kurztest: Was gelangt beim Rauchen mit dem Blut ins Gehirn und macht abhängig?
+- Nikotin. ✓: Nikotin erreicht das Gehirn in wenigen Sekunden und macht abhängig.
+- Sauerstoff.: Sauerstoff braucht jeder Mensch und er macht nicht abhängig.
+- Traubenzucker.: Traubenzucker ist der Treibstoff der Zellen, keine Droge.

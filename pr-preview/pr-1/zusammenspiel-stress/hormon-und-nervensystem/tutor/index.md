@@ -127,9 +127,9 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Gehirn regt über den Hypothalamus die Hypophyse an. – So löst ein Nervensignal eine Hormonwirkung aus.
-  - ✓ Die Hypophyse steuert andere Hormondrüsen. – Sie ist eine Art Schaltstelle für weitere Drüsen.
   - ✗ Hormone leiten Signale in Nervenzellen weiter. – Nervenzellen leiten ihre Signale selbst weiter.
   - ✗ Beide Systeme wirken immer getrennt. – Es gibt Schaltstellen, an denen sie zusammenarbeiten.
+  - ✓ Die Hypophyse steuert andere Hormondrüsen. – Sie ist eine Art Schaltstelle für weitere Drüsen.
 - Lösung: Das Gehirn regt über den Hypothalamus die Hypophyse an.; Die Hypophyse steuert andere Hormondrüsen.
 - Erklärung: Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab.
 - Link: [../?via=tutor#zusammen](../?via=tutor#zusammen)

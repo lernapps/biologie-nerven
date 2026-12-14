@@ -55,7 +55,7 @@ Selin kneift in der Schule die Augen zusammen, wenn sie die Tafel lesen will. Na
 
 ### Erst den blinden Fleck suchen
 
-Halte den Bildschirm eine Armlänge entfernt. Schließe das linke Auge und sieh mit dem rechten auf das Kreuz. Verschiebe den Punkt langsam nach rechts: Irgendwo verschwindet er.
+Schließe das linke Auge und sieh mit dem rechten auf das Kreuz. Verschiebe den Punkt mit dem Regler oder bewege den Kopf langsam vor und zurück, etwa 20 bis 60 cm vom Bildschirm: Irgendwo verschwindet der Punkt.
 
 Interaktiv: Zeichne auf ein Blatt links ein Kreuz und im Abstand von etwa zehn Zentimetern rechts einen Punkt. Schließe das linke Auge und sieh mit dem rechten auf das Kreuz. Bewege das Blatt langsam auf dich zu und von dir weg: Bei einem bestimmten Abstand verschwindet der Punkt.
 
@@ -99,7 +99,7 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 
 - Aufgabe: Ordne jedem Teil des Auges im Bild seinen Namen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Hornhaut; 3 – Linse; 4 – Glaskörper; 5 – Netzhaut; 6 – Sehnerv
+- Lösung: 1 – Hornhaut; 2 – Linse; 3 – Glaskörper; 4 – Netzhaut; 5 – Sehnerv
 - Erklärung: Hornhaut und Linse bündeln das Licht, die Netzhaut nimmt es auf und der Sehnerv leitet es weiter.
 - Link: [../?via=tutor#auge-teile](../?via=tutor#auge-teile)
 

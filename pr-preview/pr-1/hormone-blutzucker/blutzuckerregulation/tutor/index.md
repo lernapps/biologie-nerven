@@ -51,7 +51,7 @@ Die Regelung des Blutzuckers durch Insulin und Glukagon als Regelkreis erklären
 
 ### Was du hier lernst
 
-Am Sporttag isst Jona ein großes Frühstück und rennt später zwei Runden. Sein Blutzucker bleibt trotzdem fast gleich. Nach dieser Seite kannst du erklären, wie der Körper das mit zwei Hormonen und einem Regelkreis schafft.
+Am Sporttag isst Jona ein großes Frühstück und rennt später zwei Runden. Sein Blutzucker schwankt trotzdem nur wenig. Nach dieser Seite kannst du erklären, wie der Körper das mit zwei Hormonen und einem Regelkreis schafft.
 
 ### Der Blutzucker über einen Tag
 
@@ -71,7 +71,7 @@ Interaktiv: Drei Fälle eines Regelkreises. Zimmer zu kalt: Das Thermometer miss
 
 Der Vergleich mit dem Thermostat passt nur zum Teil: Ein Thermostat kann nur heizen. Der Körper hat zwei **Gegenspieler**, Insulin senkt und Glukagon hebt. Insulin ist ein Hormon und kein Zucker.
 
-- **Regelkreis**: Ein Kreislauf aus Messen, Vergleichen und Ausgleichen, der einen Wert nahe an seinem Sollwert hält.
+- **Regelkreis**: Ein Kreislauf aus Messen, Vergleichen und Ausgleichen. Der Sollwert ist der gewünschte Wert, der Fühler misst, der Regler vergleicht und löst die Wirkung aus.
 
 - **Blutzucker**: Der Traubenzucker (Glukose) im Blut. Er ist der Treibstoff der Zellen.
 

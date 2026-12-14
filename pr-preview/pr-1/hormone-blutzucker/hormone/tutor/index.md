@@ -55,7 +55,7 @@ Jona ist in einem Jahr 8 cm gewachsen. Dabei hat kein Nerv „Wachse!“ gerufen
 
 ### Telefon oder Rundbrief?
 
-Nerven sind wie ein **Telefon**: schnell und an einen bestimmten Empfänger. Hormone sind wie ein **Rundbrief** mit der Post: Er geht an alle, dauert länger, und nur wer einen Briefkasten hat, kann ihn lesen. Die Kette unten zeigt beide Wege nebeneinander.
+Nerven sind wie ein **Telefon**: schnell und an einen bestimmten Empfänger. Hormone sind wie ein **Rundbrief** mit der Post: Er geht an alle, dauert länger, und nur wer einen Briefkasten hat, kann ihn lesen. Nerven wirken in Bruchteilen einer Sekunde, Hormone brauchen Sekunden bis Stunden und wirken oft länger. Die Kette unten zeigt beide Wege.
 
 Interaktiv: Zwei Wege im Vergleich. Nerven: Das Signal läuft an einer Nervenzelle entlang, wird an der Synapse mit Botenstoffen weitergegeben, und eine Zielzelle reagiert, schnell und gezielt. Hormone: Eine Hormondrüse gibt das Hormon ins Blut ab, das Blut verteilt es im ganzen Körper, und nur Zellen mit passendem Rezeptor reagieren.
 

@@ -96,7 +96,7 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 
 - Aufgabe: Ordne jedem Teil des Ohres im Bild seinen Namen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 2 – Gehörgang; 3 – Trommelfell; 4 – Gehörknöchelchen; 5 – Schnecke; 6 – Hörnerv
+- Lösung: 1 – Gehörgang; 2 – Trommelfell; 3 – Gehörknöchelchen; 4 – Schnecke; 5 – Hörnerv
 - Erklärung: Der Schall läuft durch den Gehörgang zum Trommelfell, über die Gehörknöchelchen zur Schnecke und dann im Hörnerv zum Gehirn.
 - Link: [../?via=tutor#ohr-teile](../?via=tutor#ohr-teile)
 
@@ -137,9 +137,9 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Aufgabe: Mia geht mit Freunden auf ein Konzert. Welche Maßnahmen schützen ihr Gehör?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ganz vorn an der Lautsprecherbox stehen, weil man dort am besten hört. – Direkt an den Boxen ist es am lautesten.
   - ✓ Gehörschutz tragen. – Gehörschutz senkt die Lautstärke am Ohr.
   - ✓ Zwischendurch Pausen in einem ruhigeren Bereich machen. – Pausen entlasten die Haarsinneszellen.
-  - ✗ Ganz vorn an der Lautsprecherbox stehen, weil man dort am besten hört. – Direkt an den Boxen ist es am lautesten.
   - ✗ Die Ohren durch die Musik abhärten, damit sie Lärm besser aushalten. – Das Gehör härtet nicht ab, Haarzellen wachsen nicht nach.
 - Lösung: Gehörschutz tragen.; Zwischendurch Pausen in einem ruhigeren Bereich machen.
 - Erklärung: Gehörschutz und Pausen schützen die Haarsinneszellen. Nähe zur Box schadet.

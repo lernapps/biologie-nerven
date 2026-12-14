@@ -51,7 +51,7 @@ Den Bau einer Nervenzelle beschreiben und erklären, wie sie ein Signal weiterle
 
 ### Was du hier lernst
 
-Auf der letzten Seite lief das Signal durch einen Nerv. Frau Berg zeigt jetzt, was in diesem Nerv steckt:
+Auf der Seite „Reiz und Reaktion“ lief das Signal durch einen Nerv. Frau Berg, die Biologielehrerin der 7b, zeigt jetzt, was in diesem Nerv steckt:
 Nervenzellen. Nach dieser Seite kannst du ihren Bau beschreiben und erklären, wie sie ein Signal weiterleiten.
 
 ### Erst als Staffel spielen
@@ -72,7 +72,7 @@ Eine Nervenzelle ist eine Tierzelle mit sehr langen Fortsätzen. Zu jedem Teil: 
 - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
 - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
 - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
-- **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle sind es bei schnellen Fasern über 100 m/s, ohne Hülle nur 0,5 bis 2 m/s.
+- **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle (markhaltig) sind es bei schnellen Fasern über 100 m/s, ohne Hülle (marklos) nur 0,5 bis 2 m/s.
 - **Endknöpfchen:** verzweigte Enden des Axons → geben das Signal an die nächste Zelle weiter (nächste Seite).
 
 Ein **Nerv** ist ein Bündel vieler solcher Axone. Der Staffellauf passt: Jedes Kind gibt das Signal weiter. Er passt nicht, weil kein Stab mitläuft. Nur das Signal wandert weiter, in der Zelle wird nichts weitertransportiert. Auch ein Kabel ist kein gutes Vorbild: Das Signal läuft viel langsamer als Strom im Kabel.
@@ -107,14 +107,14 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 
 ### Aufgabe signal-fuss
 
-- Aufgabe: Ein Signal soll von Mias Rückenmark bis zum Fuß laufen. Das Axon ist 1,2 m lang, und das Signal läuft mit Myelinscheide mit 100 m/s. Wie lange braucht es? Antworte in Millisekunden.
+- Aufgabe: Ein Signal soll von Mias Rückenmark bis zum Fuß laufen. Das Axon ist 1 m lang, und das Signal läuft mit Myelinscheide mit 100 m/s. Wie lange braucht es? Antworte in Millisekunden.
 - Antwortformat: eine Zahl eintippen (ms)
-- Lösung: 12 ms (erlaubte Abweichung: 1 ms)
-- Erklärung: Zeit gleich Länge durch Geschwindigkeit, also 1,2 m durch 100 m/s gleich 0,012 s, das sind 12 ms.
+- Lösung: 10 ms (erlaubte Abweichung: 1 ms)
+- Erklärung: Zeit gleich Länge durch Geschwindigkeit, also 1 m durch 100 m/s gleich 0,01 s, das sind 10 ms.
 - Typische Fehler und was die App sagt:
-  - 1200: 1200 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s.
-  - 0.012: 0,012 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden.
-  - 120: Du hast die Länge mit 100 m/s malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit.
+  - 1000: 1000 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s.
+  - 0.01: 0,012 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden.
+  - 100: Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit.
 - Link: [../?via=tutor#signal-fuss](../?via=tutor#signal-fuss)
 
 ### Aufgabe huelle-zerstoert

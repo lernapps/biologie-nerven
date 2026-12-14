@@ -65,9 +65,9 @@ Suchtmittel nutzen dieses System aus, jedes an einer anderen Stelle der Synapse:
 
 Drei Stufen im Überblick:
 - Stufe | Woran du sie erkennst | Beispiel
-- **Genuss** | Man mag etwas und kann es auch lassen. | Jona spielt am Wochenende gern ein Spiel.
-- **Gewöhnung** | Der Körper braucht immer mehr für dieselbe Wirkung. | Ben braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.
-- **Sucht** | Starkes Dauerverlangen, Kontrollverlust, Unruhe beim Weglassen. | Ben spielt nachts weiter, obwohl er aufhören will.
+- **Genuss** | Man mag etwas und kann es auch lassen. | Ein Kind spielt am Wochenende gern ein Spiel und hört auf, wenn es etwas anderes vorhat.
+- **Gewöhnung** | Der Körper braucht immer mehr für dieselbe Wirkung. | Ein Jugendlicher braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.
+- **Sucht** | Starkes Dauerverlangen, Kontrollverlust, Unruhe beim Weglassen. | Ein Jugendlicher spielt nachts weiter, obwohl er aufhören will.
 
 Das ist ein vereinfachtes Schulmodell. Ob jemand süchtig ist, entscheidet eine Fachperson.
 
@@ -97,7 +97,7 @@ Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für 
 
 - Aufgabe: Ordne jeden Fall der richtigen Stufe zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Selin spielt gern am Sonntag und hört auf, wenn sie etwas anderes vorhat. – Genuss; Leo braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule. – Gewöhnung; Nico spielt nachts weiter, obwohl er Streit hat und aufhören will, und wird ohne Spiel gereizt. – Sucht
+- Lösung: Ein Mädchen spielt gern am Sonntag und hört auf, wenn es etwas anderes vorhat. – Genuss; Ein Junge braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule. – Gewöhnung; Ein anderer Junge spielt nachts weiter, obwohl es Streit gibt und er aufhören will, und wird ohne Spiel gereizt. – Sucht
 - Erklärung: Für die Stufen zählt, ob man kontrollieren kann, was man tut, und wie der Körper reagiert, wenn es fehlt.
 - Link: [../?via=tutor#stufen-zuordnen](../?via=tutor#stufen-zuordnen)
 
@@ -127,8 +127,8 @@ Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für 
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht. – Das ist ein Fakt über das Gehirn.
-  - ✓ Hilfe wie Beratung am Telefon macht das Aufhören leichter. – Beratung wie rauchfrei-info.de gibt es kostenlos.
   - ✗ Wer raucht, kann jederzeit aufhören, wenn er nur will. – Genau das gilt bei Sucht nicht.
+  - ✓ Hilfe wie Beratung am Telefon macht das Aufhören leichter. – Beratung wie rauchfrei-info.de gibt es kostenlos.
   - ✗ Tom hat die Sucht mit Absicht gewählt. – Eine Sucht entsteht schrittweise, niemand entscheidet sich für sie.
 - Lösung: Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht.; Hilfe wie Beratung am Telefon macht das Aufhören leichter.
 - Erklärung: Fakten sind Gründe. Dass jemand „selbst schuld“ ist, ist eine Wertung, die die Fakten nicht stützen.

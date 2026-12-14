@@ -51,7 +51,7 @@ Ursachen und Folgen von Diabetes Typ 1 und Typ 2 vergleichen und erklären, wie 
 
 ### Was du hier lernst
 
-Selins Cousine Lea hat Diabetes Typ 1. Sie misst vor dem Essen ihren Blutzucker und plant, was sie isst. Das ist für sie Alltag. Nach dieser Seite kannst du Typ 1 und Typ 2 vergleichen und erklären, wie man Typ 2 vorbeugen kann.
+Selins Cousine Lea, 13 Jahre alt, hat Diabetes Typ 1. Sie misst vor dem Essen ihren Blutzucker und plant, was sie isst. Das ist für sie Alltag. Nach dieser Seite kannst du Typ 1 und Typ 2 vergleichen und erklären, wie man Typ 2 vorbeugen kann.
 
 ### Was bei Diabetes anders ist
 
@@ -59,7 +59,7 @@ Bei **Diabetes** bleibt zu viel Zucker im Blut, weil Insulin fehlt oder nicht wi
 
 Typ 1 und Typ 2 im Vergleich:
 - Merkmal | Typ 1 | Typ 2
-- Was ist gestört? | Die Insulin bildenden Zellen werden vom eigenen Immunsystem zerstört. Es fehlt Insulin. | Insulin ist da, aber die Zellen reagieren schlecht darauf.
+- Was ist gestört? | Die Insulin bildenden Zellen werden vom eigenen Immunsystem, der Abwehr des Körpers, zerstört. Es fehlt Insulin. | Insulin ist da, aber die Zellen reagieren schlecht darauf.
 - Häufigkeit | selten, meist in Kindheit oder Jugend | die weitaus häufigste Form, meist später im Leben
 - Behandlung | Insulin spritzen, Blutzucker messen | zuerst Ernährung und Bewegung, später oft Tabletten oder Insulin
 
@@ -88,13 +88,17 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 
 - Aufgabe `ke-rechnen` (unten)
 
+- Aufgabe `typen-vergleich` (unten)
+
+- Aufgabe `vorbeugen` (unten)
+
 - Aufgabe `typ2-urteil` (unten)
 
 - Aufgabe `unterzucker` (unten)
 
 ### Aufgabe insulin-vergessen
 
-- Aufgabe: Ben hat Typ 1 und hat vergessen, Insulin zu spritzen. Er isst ein Brötchen. Was erwartest du, und warum?
+- Aufgabe: Emil hat Typ 1. Sein Insulin für das Frühstück fehlt, weil die Spritze nicht griffbereit war. Er isst ein Brötchen. Was erwartest du, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt. – Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
@@ -106,7 +110,7 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 
 ### Aufgabe ke-rechnen
 
-- Aufgabe: Jonas alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?
+- Aufgabe: Ein alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?
 - Antwortformat: eine Zahl eintippen (g)
 - Lösung: 6 g
 - Erklärung: 3 BE sind 36 g, 3 KE sind 30 g. Der Unterschied sind 6 g.
@@ -116,15 +120,35 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
   - 0: BE und KE sind verschieden groß: 1 BE sind 12 g, 1 KE sind 10 g.
 - Link: [../?via=tutor#ke-rechnen](../?via=tutor#ke-rechnen)
 
+### Aufgabe typen-vergleich
+
+- Aufgabe: Ordne jede Aussage dem richtigen Typ zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Das Immunsystem zerstört die Insulin bildenden Zellen. – Typ 1; Das Insulin ist da, aber die Zellen reagieren schlecht darauf. – Typ 2
+- Erklärung: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach.
+- Link: [../?via=tutor#typen-vergleich](../?via=tutor#typen-vergleich)
+
+### Aufgabe vorbeugen
+
+- Aufgabe: In Noahs Familie gibt es Typ 2. Er sitzt viel, isst oft fett- und zuckerreich und hat Übergewicht. Was kann sein Risiko senken?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Vorsorglich Insulin spritzen, damit die Bauchspeicheldrüse nichts tun muss. – Insulin ist keine Vorsorge. Es wird nur bei Bedarf gespritzt.
+  - ✗ Nichts, denn Typ 2 liegt allein in der Familie. – Die Familie erhöht das Risiko, aber Bewegung und Ernährung zählen auch.
+  - ✓ Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre. – Das ist die wichtigste Vorbeugung gegen Typ 2.
+- Lösung: Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre.
+- Erklärung: Man kann sich nicht sicher schützen, aber Bewegung und gutes Essen senken das Risiko.
+- Link: [../?via=tutor#vorbeugen](../?via=tutor#vorbeugen)
+
 ### Aufgabe typ2-urteil
 
 - Aufgabe: Jona sagt: „Typ 2 bekommt man nur vom Zuckeressen.“ Welche Fakten sprechen dagegen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu den Risiken gehören auch Bewegungsmangel und Übergewicht. – Es gibt mehrere Risikofaktoren.
-  - ✓ Auch Veranlagung in der Familie erhöht das Risiko. – Nicht jeder Mensch ist gleich anfällig.
   - ✗ Typ 2 entsteht, weil zu viel Insulin im Blut ist. – Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
+  - ✓ Zu den Risiken gehören auch Bewegungsmangel und Übergewicht. – Es gibt mehrere Risikofaktoren.
   - ✗ Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung. – Diabetes ist nicht ansteckend.
+  - ✓ Auch Veranlagung in der Familie erhöht das Risiko. – Nicht jeder Mensch ist gleich anfällig.
 - Lösung: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.; Auch Veranlagung in der Familie erhöht das Risiko.
 - Erklärung: Typ 2 hat viele Ursachen. Nur Zucker zu essen erklärt es nicht.
 - Link: [../?via=tutor#typ2-urteil](../?via=tutor#typ2-urteil)

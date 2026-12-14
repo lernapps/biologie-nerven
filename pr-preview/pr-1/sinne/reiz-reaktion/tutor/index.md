@@ -126,7 +126,7 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 - Erklärung: Der Wert 31 cm passt nicht zu den anderen. Die vier übrigen haben den Mittelwert 15 cm, und dazu gehören laut Tabelle 0,17 s.
 - Typische Fehler und was die App sagt:
   - 0.19: Du hast 31 cm mitgerechnet. Tim hat dort nicht aufgepasst.
-  - 0.15: 0,15 sind nicht die Zentimeter: Das Lineal ist etwa 15 cm gefallen. Gefragt ist die Zeit, die du in der Tabelle zu dieser Strecke findest.
+  - 0.15: 0,15 ist hier keine Zeit. Du hast die Strecke 15 cm als Zahl genommen. Lies in der Tabelle die Zeit zu dieser Strecke ab.
   - 0.2: Gefragt ist der Wert zu Tims Messungen. Lies ihn in der Tabelle ab.
   - 15: 15 sind die Zentimeter. Gefragt ist die Zeit in Sekunden.
 - Link: [../?via=tutor#lineal-tim](../?via=tutor#lineal-tim)
@@ -148,6 +148,6 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 
 - Aufgabe: Drei Kinder haben verschiedene Probleme. Wo ist die Kette jeweils unterbrochen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Hand spürt nichts, lässt sich aber normal bewegen. – der sensorische Nerv der Hand; Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist. – der motorische Nerv der Hand; Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Sehnerv und Gehirn sind in Ordnung. – die Sinneszellen im Auge
+- Lösung: Die Hand spürt nichts, lässt sich aber normal bewegen. – der sensorische Nerv der Hand; Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist. – der motorische Nerv der Hand; Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Spüren und Bewegen sind normal. – die Sinneszellen im Auge
 - Erklärung: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Nimmt das Auge kein Licht auf, fehlt schon die Aufnahme des Reizes.
 - Link: [../?via=tutor#ausfall-glied](../?via=tutor#ausfall-glied)

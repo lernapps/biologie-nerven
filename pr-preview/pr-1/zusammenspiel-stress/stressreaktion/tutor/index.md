@@ -51,7 +51,7 @@ Erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gu
 
 ### Was du hier lernst
 
-Vor der Prüfung ist Selin angespannt, und nach der Prüfung zittert sie noch. Nach dieser Seite kannst du erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen.
+Vor einer Prüfung ist Selin angespannt, und als ein Hund bellt, rast ihr Herz. Nach dieser Seite kannst du erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen.
 
 ### Zwei Wege bei Stress
 
@@ -104,10 +104,10 @@ Schnell: Nerven und Adrenalin. Langsamer und länger: Cortisol über Hypothalamu
 - Aufgabe: Mia sagt: „Stress ist immer schlecht, den muss man immer vermeiden.“ Welche Gründe sprechen dagegen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Kurzer Stress kann die Konzentration schärfen. – Der Körper stellt kurzzeitig mehr Energie bereit.
-  - ✓ Für Gefahr wie den Hund ist die Alarmreaktion nützlich. – Sie bereitet Kampf oder Flucht vor.
   - ✗ Stress ist nur ein Gefühl und hat keine Wirkung im Körper. – Herzschlag, Blutzucker und Hormone verändern sich messbar.
   - ✗ Dauerstress ist gesund, weil der Körper sich daran gewöhnt. – Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
+  - ✓ Kurzer Stress kann die Konzentration schärfen. – Der Körper stellt kurzzeitig mehr Energie bereit.
+  - ✓ Für Gefahr wie den Hund ist die Alarmreaktion nützlich. – Sie bereitet Kampf oder Flucht vor.
 - Lösung: Kurzer Stress kann die Konzentration schärfen.; Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
 - Erklärung: Stress ist in kurzen Phasen nützlich. Dauerstress ohne Erholung schadet.
 - Link: [../?via=tutor#urteil-stress](../?via=tutor#urteil-stress)
@@ -117,10 +117,10 @@ Schnell: Nerven und Adrenalin. Langsamer und länger: Cortisol über Hypothalamu
 - Aufgabe: Selin schläft schlecht, hat Kopfschmerzen und fürchtet jede Arbeit. Welche Schritte passen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mit einer Vertrauensperson sprechen. – Reden entlastet, und Hilfe zu holen ist kein Versagen.
-  - ✓ Täglich draußen bewegen und Pausen einplanen. – Bewegung und Erholung bauen Stress ab.
   - ✗ Niemandem davon erzählen und alles allein lösen. – Wer Dauerstress hat, sollte sich Hilfe holen.
+  - ✓ Täglich draußen bewegen und Pausen einplanen. – Bewegung und Erholung bauen Stress ab.
   - ✗ Nachts länger lernen, damit weniger bleibt. – Wenig Schlaf verstärkt den Stress.
-- Lösung: Mit einer Vertrauensperson sprechen.; Täglich draußen bewegen und Pausen einplanen.
+  - ✓ Mit einer Vertrauensperson sprechen. – Reden entlastet, und Hilfe zu holen ist kein Versagen.
+- Lösung: Täglich draußen bewegen und Pausen einplanen.; Mit einer Vertrauensperson sprechen.
 - Erklärung: Pausen, Bewegung, Schlaf und Gespräche helfen. Bei Sorgen hilft auch die Nummer gegen Kummer, 116 111.
 - Link: [../?via=tutor#strategien](../?via=tutor#strategien)
