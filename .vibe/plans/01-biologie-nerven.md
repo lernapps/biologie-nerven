@@ -238,8 +238,9 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -252,23 +253,44 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Sinne, Nerven und Hormone
+subject: biologie
+strand: biologie/mensch
+grades: [7, 8]
+summary: >-
+  Du folgst einem Signal vom Auge und Ohr über Nerven und Gehirn bis zum Muskel und lernst die zweite Leitung des
+  Körpers kennen: die Hormone. Du misst deine Reaktionszeit, erklärst Blutzucker und Stress und übst an neuen Fällen
+  mit sofortiger Rückmeldung.
+url: https://lernapps.net/biologie-nerven/
+keywords: [Nerven, Synapse, Hormone, Blutzucker, Diabetes, Sucht, Stress, Auge, Ohr, Reflex]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-nerven
+commit: PLATZHALTER
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
 
-<!-- At the end of Commit, before the listing pull request. Facts, short, no names. Read by review and evals. -->
-
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; alle Checkpoints bestanden: Recherche, Plan, Musterseite, Veröffentlichen (Antwort des Menschen über den Orchestrator am 2026-12-14). Fachprüfer-Messung der Übungen zuletzt: 41 von 47 Übungen anwenden oder deuten (87 %). Veröffentlichen auf `main` und der Katalog-Pull-Request folgen durch Orchestrator und Mensch.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Etwa 6 Rückmeldungen nach der Planbestätigung (aus dem Verlauf geschätzt, nicht einzeln protokolliert): Musterseite (Rückmeldung), Anmerkung zum Ohr-Modell, Auftrag zur Übungsprüfung und Hilfsnummern, Wunsch, die Vorschau-Links der Welle 1 zu sehen, „Weiter“, das Ja zum Veröffentlichen. Ziel höchstens 3 ist nicht erreicht.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Ohr-Modell (Z-Anatomy, Vorbehalt der Universität Dundee für die Schnecke): beibehalten, Vorbehalt in `src/models/ohr.yaml` genannt.
+- Begriffe Sollwert, Fühler, Regler und Schlüssel-Schloss ohne Schulquelle belegt: als Schulmodell benutzt, ungeprüft.
+- Sucht als vereinfachtes Schulmodell (Genuss, Gewöhnung, Sucht): im Text gekennzeichnet.
+- Dunkelmodus der Komponenten nur nach Farbwerten geprüft, 3D nicht auf echten Schul-Tablets.
+- Zahlen in den Übungen (Messwerte, Zeiten) sind erfunden und als Beispiele gedacht.
+- Übungsmenge je Seite: mehr als 4 nur wo nötig; Anteil anwenden/deuten vom Fachprüfer, nach den letzten Korrekturen nicht neu gemessen.
