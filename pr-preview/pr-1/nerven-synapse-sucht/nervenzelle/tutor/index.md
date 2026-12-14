@@ -68,7 +68,7 @@ Bild: Eine Nervenzelle von oben nach unten. 1 Dendriten, die verzweigten gelben 
 
 Eine Nervenzelle ist eine Tierzelle mit sehr langen Fortsätzen. Zu jedem Teil: Bau → Aufgabe, weil …
 
-- **Zellkörper mit Zellkern:** Hier sitzt der Kern, der die Zelle steuert. Er sammelt die Signale, die ankommen.
+- **Zellkörper mit Zellkern:** Hier sitzt der Kern, der die Zelle steuert. Der Zellkörper sammelt die Signale, die ankommen.
 - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
 - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
 - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
@@ -125,7 +125,7 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 - Erklärung: Geschwindigkeit gleich Länge durch Zeit, also 0,6 m durch 0,06 s gleich 10 m/s. Vorher waren es 100 m/s. Ohne Hülle ist die Leitung zehnmal langsamer.
 - Typische Fehler und was die App sagt:
   - 100: 100 m/s war die Geschwindigkeit vorher: 0,6 m in 6 ms. Gefragt ist die Geschwindigkeit nach der Schädigung.
-  - 0.1: Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit.
+  - 0.01: Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit.
 - Link: [../?via=tutor#huelle-zerstoert](../?via=tutor#huelle-zerstoert)
 
 ### Aufgabe zelle-vergleich
@@ -135,8 +135,8 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das stimmt, denn ein Stoff wird vom Zellkörper bis zu den Endknöpfchen getragen. – Nur das Signal wandert, es wird nichts weitertransportiert.
   - ✗ Das stimmt, aber bloß bei Axonen, die von einer Myelinscheide umgeben sind. – Auch dort wandert nur das Signal.
-  - ✓ Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz. – Darum passt die Staffel beim Weitergeben, aber nicht beim Stab.
+  - ✓ Es wandert das Signal weiter, kein Stoff dient dabei als Träger des Signals. – Darum passt die Staffel beim Weitergeben, aber nicht beim Stab.
   - ✗ Das stimmt nicht, denn im Axon wandert gar nichts, nicht einmal ein Signal. – Das Signal wandert vom Zellkörper bis zu den Endknöpfchen.
-- Lösung: Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz.
+- Lösung: Es wandert das Signal weiter, kein Stoff dient dabei als Träger des Signals.
 - Erklärung: Die Staffel zeigt das Weitergeben. Es wird aber kein Stab mitgetragen.
 - Link: [../?via=tutor#zelle-vergleich](../?via=tutor#zelle-vergleich)

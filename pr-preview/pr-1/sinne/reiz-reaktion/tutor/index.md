@@ -127,7 +127,7 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 - Typische Fehler und was die App sagt:
   - 0.19: Du hast 31 cm mitgerechnet. Tim hat dort nicht aufgepasst.
   - 0.15: 0,15 ist hier keine Zeit. Du hast die Strecke 15 cm als Zahl genommen. Lies in der Tabelle die Zeit zu dieser Strecke ab.
-  - 0.2: Gefragt ist der Wert zu Tims Messungen. Lies ihn in der Tabelle ab.
+  - 0.2: 0,2 s passt zu 20 cm in der Tabelle. Tims typischer Wert liegt bei 15 cm.
   - 15: 15 sind die Zentimeter. Gefragt ist die Zeit in Sekunden.
 - Link: [../?via=tutor#lineal-tim](../?via=tutor#lineal-tim)
 

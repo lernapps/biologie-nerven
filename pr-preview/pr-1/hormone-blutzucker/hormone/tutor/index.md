@@ -113,7 +113,7 @@ Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganz
 
 ### Aufgabe telefon-rundbrief
 
-- Aufgabe: Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Wochen ein und hält Monate an. Welche Zuordnung passt?
+- Aufgabe: Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Stunden ein und hält Tage an. Welche Zuordnung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ A und B laufen über Nerven, nur C über Hormone. – Eine Wirkung, die erst nach 40 Sekunden einsetzt und 20 Minuten anhält, ist für Nerven zu langsam und zu lang.

@@ -128,9 +128,9 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Seine Ohren haben sich an den Lärm gewöhnt und nehmen ihn darum nicht mehr wahr. – Gewöhnung schützt die Haarzellen nicht. Sie gehen trotzdem kaputt.
   - ✗ Die Haarsinneszellen wachsen nach, aber mit den Jahren zunehmend langsamer. – Zerstörte Haarsinneszellen wachsen nicht nach.
-  - ✓ Bei jedem Mal sind Haarsinneszellen zerstört worden, die nicht nachwachsen. – Das Piepen war ein Warnsignal, und weg heißt nicht heil.
+  - ✓ Immer wieder wurden Haarsinneszellen geschädigt, und zerstörte wachsen nicht nach. – Das Piepen war ein Warnsignal, und weg heißt nicht heil.
   - ✗ Das Piepen war jedes Mal die Heilung, allein das Alter macht das Hören schlechter. – Das Piepen ist keine Heilung, sondern ein Warnsignal.
-- Lösung: Bei jedem Mal sind Haarsinneszellen zerstört worden, die nicht nachwachsen.
+- Lösung: Immer wieder wurden Haarsinneszellen geschädigt, und zerstörte wachsen nicht nach.
 - Erklärung: Lärmschäden an den Haarsinneszellen bleiben und summieren sich, auch wenn das Piepen vergeht.
 - Link: [../?via=tutor#piepen-konzert](../?via=tutor#piepen-konzert)
 
@@ -139,7 +139,7 @@ Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mi
 - Aufgabe: Jona sagt: „Mit Gehörschutz höre ich auch alles, also bringt er nichts.“ Welche Aussagen sprechen dagegen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt. – Gehörschutz senkt die Lautstärke am Ohr.
+  - ✗ Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt. – Das Gegenteil trifft zu: Er macht es am Ohr leiser.
   - ✓ Gehörschutz senkt die Lautstärke am Ohr. Die Musik ist noch zu hören, aber leiser. – So werden die Haarsinneszellen weniger belastet.
   - ✓ Zerstörte Haarsinneszellen wachsen nicht nach, darum zählt Vorbeugen. – Deshalb ist Schutz vorher wichtig.
   - ✗ Wer nach dem Konzert alles hört, hat keinen Schaden bekommen. – Schäden an Haarzellen merkt man nicht sofort.

@@ -129,7 +129,7 @@ Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nach einer Woche ohne Zigarette ist Tom unruhig und gereizt. – Das ist ein Entzug, und er lässt sich beobachten.
   - ✗ Tom ist selbst schuld an seiner Sucht. – Das ist eine Wertung. Eine Sucht entsteht schrittweise.
-  - ✗ Mit mehr Willen könnte Tom sofort aufhören. – Das Belohnungssystem hat sich verändert, Willenskraft allein reicht oft nicht.
+  - ✗ Tom ist einfach zu schwach zum Aufhören. – Das ist eine Wertung. Das Belohnungssystem hat sich verändert.
   - ✓ Beratung am Telefon kann Tom beim Aufhören unterstützen. – Hilfe wie rauchfrei-info.de gibt es kostenlos.
 - Lösung: Nach einer Woche ohne Zigarette ist Tom unruhig und gereizt.; Beratung am Telefon kann Tom beim Aufhören unterstützen.
 - Erklärung: Fakten kann man beobachten und prüfen. „Selbst schuld“ ist eine Wertung.
