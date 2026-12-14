@@ -134,7 +134,7 @@ blocks:
           - left: Jona rennt nüchtern eine halbe Stunde, und sein Blutzucker sinkt.
             right: Glukagon
         distractors:
-          - Adrenalin
+          - Thyroxin
         explanation: Steigt der Blutzucker, gibt die Bauchspeicheldrüse Insulin ab. Sinkt er, gibt sie Glukagon ab.
       - type: single-choice
         id: sport-vorhersage

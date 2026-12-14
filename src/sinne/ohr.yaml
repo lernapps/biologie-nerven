@@ -149,7 +149,7 @@ blocks:
           - text: Die Haarsinneszellen wachsen nach, aber mit den Jahren zunehmend langsamer.
             correct: false
             info: Zerstörte Haarsinneszellen wachsen nicht nach.
-          - text: Bei jedem Mal sind Haarsinneszellen zerstört worden, die nicht nachwachsen.
+          - text: Immer wieder wurden Haarsinneszellen geschädigt, und zerstörte wachsen nicht nach.
             correct: true
             info: Das Piepen war ein Warnsignal, und weg heißt nicht heil.
           - text: Das Piepen war jedes Mal die Heilung, allein das Alter macht das Hören schlechter.
@@ -162,7 +162,7 @@ blocks:
         options:
           - text: Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt.
             correct: false
-            info: Gehörschutz senkt die Lautstärke am Ohr.
+            info: "Das Gegenteil trifft zu: Er macht es am Ohr leiser."
           - text: Gehörschutz senkt die Lautstärke am Ohr. Die Musik ist noch zu hören, aber leiser.
             correct: true
             info: So werden die Haarsinneszellen weniger belastet.

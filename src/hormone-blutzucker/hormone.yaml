@@ -119,7 +119,7 @@ blocks:
         explanation: Das Hormon erreicht alle Zellen, aber reagieren können nur Zellen mit dem passenden Rezeptor.
       - type: single-choice
         id: telefon-rundbrief
-        text: "Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Wochen ein und hält Monate an. Welche Zuordnung passt?"
+        text: "Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Stunden ein und hält Tage an. Welche Zuordnung passt?"
         options:
           - text: A und B laufen über Nerven, nur C über Hormone.
             correct: false

@@ -120,9 +120,9 @@ blocks:
           - text: Tom ist selbst schuld an seiner Sucht.
             correct: false
             info: Das ist eine Wertung. Eine Sucht entsteht schrittweise.
-          - text: Mit mehr Willen könnte Tom sofort aufhören.
+          - text: Tom ist einfach zu schwach zum Aufhören.
             correct: false
-            info: Das Belohnungssystem hat sich verändert, Willenskraft allein reicht oft nicht.
+            info: Das ist eine Wertung. Das Belohnungssystem hat sich verändert.
           - text: Beratung am Telefon kann Tom beim Aufhören unterstützen.
             correct: true
             info: Hilfe wie rauchfrei-info.de gibt es kostenlos.

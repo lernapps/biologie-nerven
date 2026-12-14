@@ -58,7 +58,7 @@ blocks:
         text: |
           Eine Nervenzelle ist eine Tierzelle mit sehr langen Fortsätzen. Zu jedem Teil: Bau → Aufgabe, weil …
 
-          - **Zellkörper mit Zellkern:** Hier sitzt der Kern, der die Zelle steuert. Er sammelt die Signale, die ankommen.
+          - **Zellkörper mit Zellkern:** Hier sitzt der Kern, der die Zelle steuert. Der Zellkörper sammelt die Signale, die ankommen.
           - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
           - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
           - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
@@ -122,7 +122,7 @@ blocks:
         mistakes:
           - answer: 100
             message: "100 m/s war die Geschwindigkeit vorher: 0,6 m in 6 ms. Gefragt ist die Geschwindigkeit nach der Schädigung."
-          - answer: 0.1
+          - answer: 0.01
             message: "Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit."
         explanation: Geschwindigkeit gleich Länge durch Zeit, also 0,6 m durch 0,06 s gleich 10 m/s. Vorher waren es 100 m/s. Ohne Hülle ist die Leitung zehnmal langsamer.
       - type: single-choice
@@ -135,7 +135,7 @@ blocks:
           - text: Das stimmt, aber bloß bei Axonen, die von einer Myelinscheide umgeben sind.
             correct: false
             info: Auch dort wandert nur das Signal.
-          - text: Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz.
+          - text: Es wandert das Signal weiter, kein Stoff dient dabei als Träger des Signals.
             correct: true
             info: Darum passt die Staffel beim Weitergeben, aber nicht beim Stab.
           - text: Das stimmt nicht, denn im Axon wandert gar nichts, nicht einmal ein Signal.

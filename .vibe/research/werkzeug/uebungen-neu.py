@@ -37,6 +37,9 @@ P = {}
 
 # ---------- sinne/reiz-reaktion
 h, k = load_uebung("src/sinne/reiz-reaktion.yaml")
+lt = k["lineal-tim"]
+for m in lt["mistakes"]:
+    if m["answer"] == 0.2: m["message"] = "0,2 s passt zu 20 cm in der Tabelle. Tims typischer Wert liegt bei 15 cm."
 P["src/sinne/reiz-reaktion.yaml"] = (h, [
  sc("zeiten-vergleich",
     "Jona misst zwei Zeiten. A: Seine Hand zuckt von einer heißen Platte zurück, nach etwa 0,05 Sekunden. B: Er drückt einen Knopf, sobald eine Lampe leuchtet, nach etwa 0,25 Sekunden. Welche Erklärung passt?",
@@ -45,7 +48,7 @@ P["src/sinne/reiz-reaktion.yaml"] = (h, [
      ("Bei A braucht der Körper keinen Nerv, weil der Reflex ganz allein von selbst abläuft.", False, "Auch ein Reflex läuft über Nerven bis zum Muskel."),
      ("Bei B bremst das Auge das Signal erst einmal, weil Licht langsamer ist als Schmerz.", False, "Das Auge nimmt das Licht auf, die Zeit hängt vom Weg im Körper ab.")],
     "Je kürzer der Weg, desto schneller die Reaktion. Beim Reflex wird im Rückenmark umgeschaltet."),
- k["lineal-tim"], k["nerv-durchtrennt"], k["ausfall-glied"]])
+ lt, k["nerv-durchtrennt"], k["ausfall-glied"]])
 
 # ---------- auge
 h, k = load_uebung("src/sinne/auge.yaml")
@@ -96,12 +99,12 @@ P["src/sinne/ohr.yaml"] = (h, [
     "Jona geht jede Woche auf laute Partys. Nach jedem Mal piept es, am nächsten Tag ist es weg. Nach zehn Jahren hört er schlechter als Gleichaltrige. Wie erklärst du das?",
     [("Seine Ohren haben sich an den Lärm gewöhnt und nehmen ihn darum nicht mehr wahr.", False, "Gewöhnung schützt die Haarzellen nicht. Sie gehen trotzdem kaputt."),
      ("Die Haarsinneszellen wachsen nach, aber mit den Jahren zunehmend langsamer.", False, "Zerstörte Haarsinneszellen wachsen nicht nach."),
-     ("Bei jedem Mal sind Haarsinneszellen zerstört worden, die nicht nachwachsen.", True, "Das Piepen war ein Warnsignal, und weg heißt nicht heil."),
+     ("Immer wieder wurden Haarsinneszellen geschädigt, und zerstörte wachsen nicht nach.", True, "Das Piepen war ein Warnsignal, und weg heißt nicht heil."),
      ("Das Piepen war jedes Mal die Heilung, allein das Alter macht das Hören schlechter.", False, "Das Piepen ist keine Heilung, sondern ein Warnsignal.")],
     "Lärmschäden an den Haarsinneszellen bleiben und summieren sich, auch wenn das Piepen vergeht."),
  mc("schutz",
     "Jona sagt: „Mit Gehörschutz höre ich auch alles, also bringt er nichts.“ Welche Aussagen sprechen dagegen?",
-    [("Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt.", False, "Gehörschutz senkt die Lautstärke am Ohr."),
+    [("Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt.", False, "Das Gegenteil trifft zu: Er macht es am Ohr leiser."),
      ("Gehörschutz senkt die Lautstärke am Ohr. Die Musik ist noch zu hören, aber leiser.", True, "So werden die Haarsinneszellen weniger belastet."),
      ("Zerstörte Haarsinneszellen wachsen nicht nach, darum zählt Vorbeugen.", True, "Deshalb ist Schutz vorher wichtig."),
      ("Wer nach dem Konzert alles hört, hat keinen Schaden bekommen.", False, "Schäden an Haarzellen merkt man nicht sofort.")],
@@ -125,13 +128,13 @@ P["src/nerven-synapse-sucht/nervenzelle.yaml"] = (h, [
      "Bei einer Krankheit ist die Myelinscheide eines 0,6 m langen Axons beschädigt. Das Signal braucht jetzt 60 ms statt 6 ms. Wie schnell läuft es jetzt? Antworte in m/s.",
      10, 0.5, "m/s",
      [(100, "100 m/s war die Geschwindigkeit vorher: 0,6 m in 6 ms. Gefragt ist die Geschwindigkeit nach der Schädigung."),
-      (0.1, "Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit.")],
+      (0.01, "Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit.")],
      "Geschwindigkeit gleich Länge durch Zeit, also 0,6 m durch 0,06 s gleich 10 m/s. Vorher waren es 100 m/s. Ohne Hülle ist die Leitung zehnmal langsamer."),
  sc("zelle-vergleich",
     "Mia sagt: „Im Axon wandert wie beim Stab in der Staffel ein Stoff von der Zelle bis zum Fuß.“ Was stimmt?",
     [("Das stimmt, denn ein Stoff wird vom Zellkörper bis zu den Endknöpfchen getragen.", False, "Nur das Signal wandert, es wird nichts weitertransportiert."),
      ("Das stimmt, aber bloß bei Axonen, die von einer Myelinscheide umgeben sind.", False, "Auch dort wandert nur das Signal."),
-     ("Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz.", True, "Darum passt die Staffel beim Weitergeben, aber nicht beim Stab."),
+     ("Es wandert das Signal weiter, kein Stoff dient dabei als Träger des Signals.", True, "Darum passt die Staffel beim Weitergeben, aber nicht beim Stab."),
      ("Das stimmt nicht, denn im Axon wandert gar nichts, nicht einmal ein Signal.", False, "Das Signal wandert vom Zellkörper bis zu den Endknöpfchen.")],
     "Die Staffel zeigt das Weitergeben. Es wird aber kein Stab mitgetragen."),
 ])
@@ -181,13 +184,15 @@ P["src/nerven-synapse-sucht/sucht.yaml"] = (h, [
     "Mias Onkel Tom raucht seit zwanzig Jahren. Welche Aussagen über ihn sind Fakten und keine Wertungen?",
     [("Nach einer Woche ohne Zigarette ist Tom unruhig und gereizt.", True, "Das ist ein Entzug, und er lässt sich beobachten."),
      ("Tom ist selbst schuld an seiner Sucht.", False, "Das ist eine Wertung. Eine Sucht entsteht schrittweise."),
-     ("Mit mehr Willen könnte Tom sofort aufhören.", False, "Das Belohnungssystem hat sich verändert, Willenskraft allein reicht oft nicht."),
+     ("Tom ist einfach zu schwach zum Aufhören.", False, "Das ist eine Wertung. Das Belohnungssystem hat sich verändert."),
      ("Beratung am Telefon kann Tom beim Aufhören unterstützen.", True, "Hilfe wie rauchfrei-info.de gibt es kostenlos.")],
     "Fakten kann man beobachten und prüfen. „Selbst schuld“ ist eine Wertung."),
 ])
 
 # ---------- hormone
 h, k = load_uebung("src/hormone-blutzucker/hormone.yaml")
+tr2 = k["telefon-rundbrief"]
+tr2["text"] = tr2["text"].replace("C setzt nach drei Wochen ein und hält Monate an","C setzt nach drei Stunden ein und hält Tage an")
 P["src/hormone-blutzucker/hormone.yaml"] = (h, [
  match("druese-zuordnen", "Ordne jedes Hormon der Drüse zu, die es bildet.",
        [("Insulin senkt den Blutzucker.", "Bauchspeicheldrüse"),
@@ -195,7 +200,7 @@ P["src/hormone-blutzucker/hormone.yaml"] = (h, [
         ("Thyroxin steuert den Stoff- und Energiewechsel.", "Schilddrüse")],
        "Die Bauchspeicheldrüse bildet Insulin, die Nebenniere Adrenalin und die Schilddrüse Thyroxin.",
        ["Hypophyse"]),
- k["zielzelle-deuten"], k["telefon-rundbrief"],
+ k["zielzelle-deuten"], tr2,
  sc("herz-rezeptoren",
     "Ein Medikament besetzt die Rezeptoren der Herzzellen für Adrenalin. Bei einem Schreck gibt die Nebenniere Adrenalin ab. Was geschieht?",
     [("Adrenalin ist im Blut, kann aber nicht andocken, darum bleibt das Herz ruhig.", True, "Ohne freien Rezeptor kann die Zelle das Hormon nicht „lesen“."),
@@ -212,7 +217,7 @@ P["src/hormone-blutzucker/blutzuckerregulation.yaml"] = (h, [
        [("Mia trinkt ein großes Glas Saft, und ihr Blutzucker steigt über den Sollwert.", "Insulin"),
         ("Jona rennt nüchtern eine halbe Stunde, und sein Blutzucker sinkt.", "Glukagon")],
        "Steigt der Blutzucker, gibt die Bauchspeicheldrüse Insulin ab. Sinkt er, gibt sie Glukagon ab.",
-       ["Adrenalin"]),
+       ["Thyroxin"]),
  sc("sport-vorhersage",
     "Jona rennt nüchtern eine halbe Stunde. Ein Medikament verhindert, dass seine Inselzellen Glukagon abgeben. Was erwartest du?",
     [("Sein Blutzucker steigt, weil kein Glukagon den Zucker im Blut mehr abbauen kann.", False, "Glukagon hebt den Blutzucker und baut ihn nicht ab."),
@@ -267,6 +272,9 @@ P["src/hormone-blutzucker/diabetes.yaml"] = (h, [
 # ---------- hormon-und-nervensystem
 h, k = load_uebung("src/zusammenspiel-stress/hormon-und-nervensystem.yaml")
 sit = k["situationen"]; sit["distractors"] = ["die Muskeln allein"]
+nw = k["nervenweg"]
+nw["text"] = "Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?"
+tr = k["situationen"]
 P["src/zusammenspiel-stress/hormon-und-nervensystem.yaml"] = (h, [
  sit,
  sc("nerven-langsam",
@@ -276,7 +284,7 @@ P["src/zusammenspiel-stress/hormon-und-nervensystem.yaml"] = (h, [
      ("Hormone wirken schneller als Nerven, weil sie schon nach einer Minute wirken.", False, "Nerven wirken in Sekundenbruchteilen. Eine Minute ist langsam."),
      ("Das Blut verteilt das Hormon, es wirkt dort, wo Zellen den Rezeptor haben.", True, "Der Weg über das Blut macht Hormone langsamer als Nerven, aber breit wirksam.")],
     "Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo."),
- k["nervenweg"],
+ nw,
  sc("zusammen",
     "Bei einem Versuch wird die Verbindung zwischen Hypothalamus und Hypophyse unterbrochen. Was fällt aus?",
     [("Das Blut kann dann keine Hormone mehr zu den Organen des Körpers transportieren.", False, "Das Blut transportiert weiter. Es fehlt das Signal an die Hypophyse."),
