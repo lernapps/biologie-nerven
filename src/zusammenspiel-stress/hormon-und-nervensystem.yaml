@@ -108,13 +108,13 @@ blocks:
           - text: Das Gehirn regt über den Hypothalamus die Hypophyse an.
             correct: true
             info: So löst ein Nervensignal eine Hormonwirkung aus.
-          - text: Die Hypophyse steuert andere Hormondrüsen.
-            correct: true
-            info: Sie ist eine Art Schaltstelle für weitere Drüsen.
           - text: Hormone leiten Signale in Nervenzellen weiter.
             correct: false
             info: Nervenzellen leiten ihre Signale selbst weiter.
           - text: Beide Systeme wirken immer getrennt.
             correct: false
             info: Es gibt Schaltstellen, an denen sie zusammenarbeiten.
+          - text: Die Hypophyse steuert andere Hormondrüsen.
+            correct: true
+            info: Sie ist eine Art Schaltstelle für weitere Drüsen.
         explanation: "Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab."

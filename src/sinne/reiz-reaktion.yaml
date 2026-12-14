@@ -28,7 +28,7 @@ blocks:
           clear: "Reihe löschen"
           result: "{cm} cm Fall entsprechen etwa {s} Sekunden."
           invalid: "Gib eine Zahl von 1 bis 60 ein."
-          mean: "Mittelwert der Reihe ({n} Werte): etwa {s} Sekunden."
+          mean: "Mittelwert (n = {n}): etwa {s} Sekunden."
           values: "Deine Werte in cm: {list}"
           empty: "Gib ein, wie weit das Lineal gefallen ist."
         nojs: |
@@ -59,7 +59,7 @@ blocks:
               detail: "Das Auge bündelt das Licht auf die Netzhaut, die lichtempfindliche Schicht hinten im Auge. Dort liegen die Sinneszellen. Mehr dazu auf der nächsten Seite. Jede Sinneszelle ist auf einen Reiz eingestellt, im Auge auf Licht, im Ohr auf Schall, in der Haut auf Berührung. Weil jede Sinneszelle nur eine Art von Reiz aufnimmt, braucht der Körper viele verschiedene Sinneszellen."
             - label: "Sensorischer Nerv"
               text: "Der Nerv leitet das Signal vom Auge zum Gehirn."
-              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Ausläufer von Nervenzellen (Zellen, die Signale weitergeben), ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du in Kapitel 2."
+              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Ausläufer von Nervenzellen (Zellen, die Signale weitergeben), ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du bei der Nervenzelle."
             - label: "Gehirn und Rückenmark"
               text: "Hier wird das Signal verarbeitet und die Antwort entsteht."
               detail: "Gehirn und Rückenmark heißen zusammen Zentralnervensystem. Im Gehirn sind sehr viele Nervenzellen miteinander verbunden. Weil dort viele Wege zusammenlaufen, kann das Gehirn ein Signal mit Erfahrungen vergleichen und eine Antwort wählen. Das Rückenmark ist ein dicker Strang aus Nervenzellen. Weil dort die Nerven von Haut und Muskeln dicht beieinander liegen, kann ein Reflex gleich hier umgeschaltet werden. Beide sind weich und empfindlich und liegen darum geschützt: das Gehirn in der festen Schädelkapsel, das Rückenmark im Kanal der Wirbelsäule."
@@ -146,7 +146,7 @@ blocks:
           - answer: 0.19
             message: "Du hast 31 cm mitgerechnet. Tim hat dort nicht aufgepasst."
           - answer: 0.15
-            message: "0,15 sind nicht die Zentimeter: Das Lineal ist etwa 15 cm gefallen. Gefragt ist die Zeit, die du in der Tabelle zu dieser Strecke findest."
+            message: "0,15 ist hier keine Zeit. Du hast die Strecke 15 cm als Zahl genommen. Lies in der Tabelle die Zeit zu dieser Strecke ab."
           - answer: 0.2
             message: "Gefragt ist der Wert zu Tims Messungen. Lies ihn in der Tabelle ab."
           - answer: 15
@@ -177,7 +177,7 @@ blocks:
             right: der sensorische Nerv der Hand
           - left: Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist.
             right: der motorische Nerv der Hand
-          - left: Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Sehnerv und Gehirn sind in Ordnung.
+          - left: Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Spüren und Bewegen sind normal.
             right: die Sinneszellen im Auge
         distractors: [der Muskel der Hand]
         explanation: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Nimmt das Auge kein Licht auf, fehlt schon die Aufnahme des Reizes.

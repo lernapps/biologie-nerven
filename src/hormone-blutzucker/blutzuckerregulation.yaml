@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Am Sporttag isst Jona ein großes Frühstück und rennt später zwei Runden. Sein Blutzucker bleibt trotzdem fast gleich. Nach dieser Seite kannst du erklären, wie der Körper das mit zwei Hormonen und einem Regelkreis schafft.
+          Am Sporttag isst Jona ein großes Frühstück und rennt später zwei Runden. Sein Blutzucker schwankt trotzdem nur wenig. Nach dieser Seite kannst du erklären, wie der Körper das mit zwei Hormonen und einem Regelkreis schafft.
   - type: section
     id: einstieg
     title: Der Blutzucker über einen Tag
@@ -24,11 +24,11 @@ blocks:
           hoursLabel: "Uhrzeit"
           valueLabel: "Blutzucker in mg/dl"
           start: "Tippe auf einen Abschnitt, zum Beispiel das Frühstück."
-          sentence: "{label}: Es arbeitet vor allem {hormone}. Am Ende des Abschnitts liegt der Blutzucker bei etwa {value} mg/dl."
+          sentence: "{label}: {hormone}. Am Ende des Abschnitts liegt der Blutzucker bei etwa {value} mg/dl."
           hormoneTexts:
-            insulin: "Insulin, es senkt den Blutzucker"
-            glukagon: "Glukagon, es hebt den Blutzucker"
-            keins: "beide Hormone, sie halten den Wert im Gleichgewicht"
+            insulin: "Vor allem Insulin arbeitet, es senkt den Blutzucker"
+            glukagon: "Glukagon gleicht aus, was die Muskeln verbrauchen, darum sinkt der Wert nur leicht"
+            keins: "Beide Hormone halten den Wert im Gleichgewicht"
           points:
             - { hour: 0, value: 88 }
             - { hour: 6, value: 82 }
@@ -80,8 +80,11 @@ blocks:
             - id: hoch
               label: "Blutzucker zu hoch"
               steps:
-                - { part: "Fühler", text: "Die Inselzellen messen nach dem Essen einen hohen Blutzucker." }
-                - { part: "Regler", text: "Sie geben mehr Insulin ins Blut ab." }
+                - {
+                    part: "Fühler und Regler",
+                    text: "Die Inselzellen messen nach dem Essen einen hohen Blutzucker und vergleichen ihn mit dem Sollwert.",
+                  }
+                - { part: "Hormon", text: "Sie geben mehr Insulin ins Blut ab." }
                 - {
                     part: "Wirkung",
                     text: "Die Zellen nehmen Zucker auf, Leber und Muskeln speichern ihn als Glykogen.",
@@ -90,8 +93,11 @@ blocks:
             - id: niedrig
               label: "Blutzucker zu niedrig"
               steps:
-                - { part: "Fühler", text: "Die Inselzellen messen bei Sport oder Hunger einen niedrigen Blutzucker." }
-                - { part: "Regler", text: "Sie geben Glukagon ins Blut ab." }
+                - {
+                    part: "Fühler und Regler",
+                    text: "Die Inselzellen messen bei Sport oder Hunger einen niedrigen Blutzucker und vergleichen ihn mit dem Sollwert.",
+                  }
+                - { part: "Hormon", text: "Sie geben Glukagon ins Blut ab." }
                 - { part: "Wirkung", text: "Die Leber baut Glykogen ab und gibt Zucker ins Blut ab." }
                 - { part: "Ergebnis", text: "Der Blutzucker steigt, die Glukagonabgabe geht zurück." }
         nojs: |
@@ -101,7 +107,7 @@ blocks:
           Der Vergleich mit dem Thermostat passt nur zum Teil: Ein Thermostat kann nur heizen. Der Körper hat zwei **Gegenspieler**, Insulin senkt und Glukagon hebt. Insulin ist ein Hormon und kein Zucker.
       - type: definition
         term: Regelkreis
-        explanation: Ein Kreislauf aus Messen, Vergleichen und Ausgleichen, der einen Wert nahe an seinem Sollwert hält.
+        explanation: "Ein Kreislauf aus Messen, Vergleichen und Ausgleichen. Der Sollwert ist der gewünschte Wert, der Fühler misst, der Regler vergleicht und löst die Wirkung aus."
       - type: definition
         term: Blutzucker
         explanation: Der Traubenzucker (Glukose) im Blut. Er ist der Treibstoff der Zellen.

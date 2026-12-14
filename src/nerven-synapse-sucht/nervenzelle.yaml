@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf der letzten Seite lief das Signal durch einen Nerv. Frau Berg zeigt jetzt, was in diesem Nerv steckt:
+          Auf der Seite „Reiz und Reaktion“ lief das Signal durch einen Nerv. Frau Berg, die Biologielehrerin der 7b, zeigt jetzt, was in diesem Nerv steckt:
           Nervenzellen. Nach dieser Seite kannst du ihren Bau beschreiben und erklären, wie sie ein Signal weiterleiten.
   - type: section
     id: einstieg
@@ -62,7 +62,7 @@ blocks:
           - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
           - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
           - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
-          - **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle sind es bei schnellen Fasern über 100 m/s, ohne Hülle nur 0,5 bis 2 m/s.
+          - **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle (markhaltig) sind es bei schnellen Fasern über 100 m/s, ohne Hülle (marklos) nur 0,5 bis 2 m/s.
           - **Endknöpfchen:** verzweigte Enden des Axons → geben das Signal an die nächste Zelle weiter (nächste Seite).
 
           Ein **Nerv** ist ein Bündel vieler solcher Axone. Der Staffellauf passt: Jedes Kind gibt das Signal weiter. Er passt nicht, weil kein Stab mitläuft. Nur das Signal wandert weiter, in der Zelle wird nichts weitertransportiert. Auch ein Kabel ist kein gutes Vorbild: Das Signal läuft viel langsamer als Strom im Kabel.
@@ -108,18 +108,18 @@ blocks:
         explanation: Die Dendriten empfangen, das Axon leitet und die Endknöpfchen geben das Signal weiter.
       - type: number
         id: signal-fuss
-        text: "Ein Signal soll von Mias Rückenmark bis zum Fuß laufen. Das Axon ist 1,2 m lang, und das Signal läuft mit Myelinscheide mit 100 m/s. Wie lange braucht es? Antworte in Millisekunden."
-        answer: 12
+        text: "Ein Signal soll von Mias Rückenmark bis zum Fuß laufen. Das Axon ist 1 m lang, und das Signal läuft mit Myelinscheide mit 100 m/s. Wie lange braucht es? Antworte in Millisekunden."
+        answer: 10
         tolerance: 1
         unit: ms
         mistakes:
-          - answer: 1200
-            message: "1200 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s."
-          - answer: 0.012
+          - answer: 1000
+            message: "1000 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s."
+          - answer: 0.01
             message: "0,012 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden."
-          - answer: 120
-            message: "Du hast die Länge mit 100 m/s malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit."
-        explanation: Zeit gleich Länge durch Geschwindigkeit, also 1,2 m durch 100 m/s gleich 0,012 s, das sind 12 ms.
+          - answer: 100
+            message: "Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit."
+        explanation: Zeit gleich Länge durch Geschwindigkeit, also 1 m durch 100 m/s gleich 0,01 s, das sind 10 ms.
       - type: single-choice
         id: huelle-zerstoert
         text: Bei einer Krankheit werden die Myelinscheiden von Axonen beschädigt. Was ändert sich in diesen Nerven?

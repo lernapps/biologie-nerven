@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Vor der Prüfung ist Selin angespannt, und nach der Prüfung zittert sie noch. Nach dieser Seite kannst du erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen.
+          Vor einer Prüfung ist Selin angespannt, und als ein Hund bellt, rast ihr Herz. Nach dieser Seite kannst du erklären, wie Nerven und Hormone bei Stress zusammenwirken, und Wege nennen, gut mit Stress umzugehen.
   - type: section
     id: erklaerung
     title: Zwei Wege bei Stress
@@ -96,33 +96,33 @@ blocks:
         id: urteil-stress
         text: "Mia sagt: „Stress ist immer schlecht, den muss man immer vermeiden.“ Welche Gründe sprechen dagegen?"
         options:
-          - text: Kurzer Stress kann die Konzentration schärfen.
-            correct: true
-            info: Der Körper stellt kurzzeitig mehr Energie bereit.
-          - text: Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
-            correct: true
-            info: Sie bereitet Kampf oder Flucht vor.
           - text: Stress ist nur ein Gefühl und hat keine Wirkung im Körper.
             correct: false
             info: Herzschlag, Blutzucker und Hormone verändern sich messbar.
           - text: Dauerstress ist gesund, weil der Körper sich daran gewöhnt.
             correct: false
             info: Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
+          - text: Kurzer Stress kann die Konzentration schärfen.
+            correct: true
+            info: Der Körper stellt kurzzeitig mehr Energie bereit.
+          - text: Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
+            correct: true
+            info: Sie bereitet Kampf oder Flucht vor.
         explanation: Stress ist in kurzen Phasen nützlich. Dauerstress ohne Erholung schadet.
       - type: multiple-choice
         id: strategien
         text: Selin schläft schlecht, hat Kopfschmerzen und fürchtet jede Arbeit. Welche Schritte passen?
         options:
-          - text: Mit einer Vertrauensperson sprechen.
-            correct: true
-            info: Reden entlastet, und Hilfe zu holen ist kein Versagen.
-          - text: Täglich draußen bewegen und Pausen einplanen.
-            correct: true
-            info: Bewegung und Erholung bauen Stress ab.
           - text: Niemandem davon erzählen und alles allein lösen.
             correct: false
             info: Wer Dauerstress hat, sollte sich Hilfe holen.
+          - text: Täglich draußen bewegen und Pausen einplanen.
+            correct: true
+            info: Bewegung und Erholung bauen Stress ab.
           - text: Nachts länger lernen, damit weniger bleibt.
             correct: false
             info: Wenig Schlaf verstärkt den Stress.
+          - text: Mit einer Vertrauensperson sprechen.
+            correct: true
+            info: Reden entlastet, und Hilfe zu holen ist kein Versagen.
         explanation: Pausen, Bewegung, Schlaf und Gespräche helfen. Bei Sorgen hilft auch die Nummer gegen Kummer, 116 111.

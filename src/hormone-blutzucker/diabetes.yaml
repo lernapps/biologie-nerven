@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Selins Cousine Lea hat Diabetes Typ 1. Sie misst vor dem Essen ihren Blutzucker und plant, was sie isst. Das ist für sie Alltag. Nach dieser Seite kannst du Typ 1 und Typ 2 vergleichen und erklären, wie man Typ 2 vorbeugen kann.
+          Selins Cousine Lea, 13 Jahre alt, hat Diabetes Typ 1. Sie misst vor dem Essen ihren Blutzucker und plant, was sie isst. Das ist für sie Alltag. Nach dieser Seite kannst du Typ 1 und Typ 2 vergleichen und erklären, wie man Typ 2 vorbeugen kann.
   - type: section
     id: erklaerung
     title: Was bei Diabetes anders ist
@@ -24,7 +24,7 @@ blocks:
         rows:
           - [
               "Was ist gestört?",
-              "Die Insulin bildenden Zellen werden vom eigenen Immunsystem zerstört. Es fehlt Insulin.",
+              "Die Insulin bildenden Zellen werden vom eigenen Immunsystem, der Abwehr des Körpers, zerstört. Es fehlt Insulin.",
               "Insulin ist da, aber die Zellen reagieren schlecht darauf.",
             ]
           - ["Häufigkeit", "selten, meist in Kindheit oder Jugend", "die weitaus häufigste Form, meist später im Leben"]
@@ -64,7 +64,7 @@ blocks:
     blocks:
       - type: single-choice
         id: insulin-vergessen
-        text: Ben hat Typ 1 und hat vergessen, Insulin zu spritzen. Er isst ein Brötchen. Was erwartest du, und warum?
+        text: Emil hat Typ 1. Sein Insulin für das Frühstück fehlt, weil die Spritze nicht griffbereit war. Er isst ein Brötchen. Was erwartest du, und warum?
         options:
           - text: Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt.
             correct: false
@@ -78,7 +78,7 @@ blocks:
         explanation: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
       - type: number
         id: ke-rechnen
-        text: "Jonas alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?"
+        text: "Ein alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?"
         answer: 6
         tolerance: 0
         unit: g
@@ -90,22 +90,45 @@ blocks:
           - answer: 0
             message: "BE und KE sind verschieden groß: 1 BE sind 12 g, 1 KE sind 10 g."
         explanation: 3 BE sind 36 g, 3 KE sind 30 g. Der Unterschied sind 6 g.
+      - type: matching
+        id: typen-vergleich
+        text: Ordne jede Aussage dem richtigen Typ zu.
+        pairs:
+          - left: Das Immunsystem zerstört die Insulin bildenden Zellen.
+            right: Typ 1
+          - left: Das Insulin ist da, aber die Zellen reagieren schlecht darauf.
+            right: Typ 2
+        explanation: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach.
+      - type: single-choice
+        id: vorbeugen
+        text: In Noahs Familie gibt es Typ 2. Er sitzt viel, isst oft fett- und zuckerreich und hat Übergewicht. Was kann sein Risiko senken?
+        options:
+          - text: Vorsorglich Insulin spritzen, damit die Bauchspeicheldrüse nichts tun muss.
+            correct: false
+            info: Insulin ist keine Vorsorge. Es wird nur bei Bedarf gespritzt.
+          - text: Nichts, denn Typ 2 liegt allein in der Familie.
+            correct: false
+            info: Die Familie erhöht das Risiko, aber Bewegung und Ernährung zählen auch.
+          - text: Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre.
+            correct: true
+            info: Das ist die wichtigste Vorbeugung gegen Typ 2.
+        explanation: Man kann sich nicht sicher schützen, aber Bewegung und gutes Essen senken das Risiko.
       - type: multiple-choice
         id: typ2-urteil
         text: "Jona sagt: „Typ 2 bekommt man nur vom Zuckeressen.“ Welche Fakten sprechen dagegen?"
         options:
-          - text: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.
-            correct: true
-            info: Es gibt mehrere Risikofaktoren.
-          - text: Auch Veranlagung in der Familie erhöht das Risiko.
-            correct: true
-            info: Nicht jeder Mensch ist gleich anfällig.
           - text: Typ 2 entsteht, weil zu viel Insulin im Blut ist.
             correct: false
             info: Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
+          - text: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.
+            correct: true
+            info: Es gibt mehrere Risikofaktoren.
           - text: Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung.
             correct: false
             info: Diabetes ist nicht ansteckend.
+          - text: Auch Veranlagung in der Familie erhöht das Risiko.
+            correct: true
+            info: Nicht jeder Mensch ist gleich anfällig.
         explanation: Typ 2 hat viele Ursachen. Nur Zucker zu essen erklärt es nicht.
       - type: ordering
         id: unterzucker

@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Halte den Bildschirm eine Armlänge entfernt. Schließe das linke Auge und sieh mit dem rechten auf das Kreuz. Verschiebe den Punkt langsam nach rechts: Irgendwo verschwindet er.
+          Schließe das linke Auge und sieh mit dem rechten auf das Kreuz. Verschiebe den Punkt mit dem Regler oder bewege den Kopf langsam vor und zurück, etwa 20 bis 60 cm vom Bildschirm: Irgendwo verschwindet der Punkt.
       - type: vue-component
         component: BlinderFleck
         props:
@@ -81,15 +81,15 @@ blocks:
         material:
           - type: labelled-figure
             image: images/auge-3d-poster.webp
-            alt: "Das rechte Auge, aufgeschnitten. 1 Hornhaut, die gewölbte Haut vorn rechts. 3 Linse, die hellgelbe Scheibe. 4 Glaskörper, die durchsichtige Füllung. 5 Netzhaut, die rot-orange Schicht an der Rückwand. 6 Sehnerv, der gelbe Strang hinten links."
+            alt: "Das rechte Auge, aufgeschnitten. 1 Hornhaut, die gewölbte Haut vorn rechts. 2 Linse, die hellgelbe Scheibe. 3 Glaskörper, die durchsichtige Füllung. 4 Netzhaut, die rot-orange Schicht an der Rückwand. 5 Sehnerv, der gelbe Strang hinten links."
             caption: Das Auge mit fünf nummerierten Teilen.
             legend: false
             labels:
               - { marker: "1", x: 87.9, y: 62, text: Hornhaut }
-              - { marker: "3", x: 76.3, y: 51.1, text: Linse }
-              - { marker: "4", x: 56.1, y: 56.6, text: Glaskörper }
-              - { marker: "5", x: 36.8, y: 62.2, text: Netzhaut }
-              - { marker: "6", x: 20, y: 34.8, text: Sehnerv }
+              - { marker: "2", x: 76.3, y: 51.1, text: Linse }
+              - { marker: "3", x: 56.1, y: 56.6, text: Glaskörper }
+              - { marker: "4", x: 36.8, y: 62.2, text: Netzhaut }
+              - { marker: "5", x: 20, y: 34.8, text: Sehnerv }
             source: "Bearbeitung von BodyParts3D (DBCLS), Version 4.0, abgerufen am 2026-12-13, CC BY 4.0; Rendering des Modells"
             author: "The Database Center for Life Science (DBCLS), bearbeitet von Oliver Jägle"
             licence: CC-BY-SA-4.0

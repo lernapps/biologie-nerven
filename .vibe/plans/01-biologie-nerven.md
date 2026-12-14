@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { app-content-guide: 1, checks-pass: 8 }
+failedChecks: { app-content-guide: 1, checks-pass: 10 }
 ---
 
 # Plan: biologie-nerven, first version

@@ -27,16 +27,20 @@ blocks:
         caption: "Drei Stufen im Überblick"
         header: ["Stufe", "Woran du sie erkennst", "Beispiel"]
         rows:
-          - ["**Genuss**", "Man mag etwas und kann es auch lassen.", "Jona spielt am Wochenende gern ein Spiel."]
+          - [
+              "**Genuss**",
+              "Man mag etwas und kann es auch lassen.",
+              "Ein Kind spielt am Wochenende gern ein Spiel und hört auf, wenn es etwas anderes vorhat.",
+            ]
           - [
               "**Gewöhnung**",
               "Der Körper braucht immer mehr für dieselbe Wirkung.",
-              "Ben braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.",
+              "Ein Jugendlicher braucht immer längere Spielzeiten, ist aber pünktlich in der Schule.",
             ]
           - [
               "**Sucht**",
               "Starkes Dauerverlangen, Kontrollverlust, Unruhe beim Weglassen.",
-              "Ben spielt nachts weiter, obwohl er aufhören will.",
+              "Ein Jugendlicher spielt nachts weiter, obwohl er aufhören will.",
             ]
       - type: text
         text: |
@@ -67,11 +71,11 @@ blocks:
         id: stufen-zuordnen
         text: Ordne jeden Fall der richtigen Stufe zu.
         pairs:
-          - left: Selin spielt gern am Sonntag und hört auf, wenn sie etwas anderes vorhat.
+          - left: Ein Mädchen spielt gern am Sonntag und hört auf, wenn es etwas anderes vorhat.
             right: Genuss
-          - left: Leo braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule.
+          - left: Ein Junge braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule.
             right: Gewöhnung
-          - left: Nico spielt nachts weiter, obwohl er Streit hat und aufhören will, und wird ohne Spiel gereizt.
+          - left: Ein anderer Junge spielt nachts weiter, obwohl es Streit gibt und er aufhören will, und wird ohne Spiel gereizt.
             right: Sucht
         explanation: Für die Stufen zählt, ob man kontrollieren kann, was man tut, und wie der Körper reagiert, wenn es fehlt.
       - type: single-choice
@@ -106,12 +110,12 @@ blocks:
           - text: Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht.
             correct: true
             info: Das ist ein Fakt über das Gehirn.
-          - text: Hilfe wie Beratung am Telefon macht das Aufhören leichter.
-            correct: true
-            info: Beratung wie rauchfrei-info.de gibt es kostenlos.
           - text: Wer raucht, kann jederzeit aufhören, wenn er nur will.
             correct: false
             info: Genau das gilt bei Sucht nicht.
+          - text: Hilfe wie Beratung am Telefon macht das Aufhören leichter.
+            correct: true
+            info: Beratung wie rauchfrei-info.de gibt es kostenlos.
           - text: Tom hat die Sucht mit Absicht gewählt.
             correct: false
             info: Eine Sucht entsteht schrittweise, niemand entscheidet sich für sie.
