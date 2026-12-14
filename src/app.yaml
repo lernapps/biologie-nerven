@@ -1,0 +1,50 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/mensch
+title: "Sinne, Nerven und Hormone"
+intro: |
+  Mia fängt einen Ball, Jona hat einen heißen Topf berührt, Selin lernt für eine Prüfung. Wie weiß dein Körper, was um
+  ihn herum los ist, und wie sorgt er dafür, dass du richtig reagierst? Die Klasse 7b mit Jona, Selin, Mia und ihrer
+  Lehrerin Frau Berg begleitet dich. Du folgst dem Weg eines Signals vom Auge und Ohr über die Nerven bis zum Muskel und
+  lernst dann die zweite Leitung des Körpers kennen: die Hormone. Am Ende vergleichst du beide Wege am Beispiel Stress.
+  Für die Klassen 7 und 8; die erste Seite passt schon für die Klassen 5 und 6.
+languages: [de]
+tasks:
+  start: first
+chapters: [sinne, nerven-synapse-sucht, hormone-blutzucker, zusammenspiel-stress]
+tutor:
+  rules: |
+    Frag Kinder nie nach ihrem eigenen Konsum von Alkohol, Nikotin oder anderen Mitteln, nach ihrer eigenen Gesundheit oder
+    einer eigenen Krankheit. Bewerte nie Menschen mit einer Sucht oder einer Krankheit; es geht um den Körper und die
+    Fälle der Seiten. Fragt ein Kind nach der eigenen Situation, sage freundlich, dass Eltern, die Schulärztin oder
+    der Schularzt, eine Lehrkraft oder die Nummer gegen Kummer (116 111, kostenlos und anonym) gute Ansprechpersonen
+    sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Tieren.
+sources:
+  - title: "Studyflix, Reiz-Reaktions-Schema"
+    url: https://studyflix.de/biologie/reiz-reaktions-schema-4913
+  - title: "Lernhelfer, Auge"
+    url: https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/auge
+  - title: "Klexikon, Sucht"
+    url: https://klexikon.zum.de/wiki/Sucht
+  - title: "Klexikon, Gehirn"
+    url: https://klexikon.zum.de/wiki/Gehirn
+  - title: "drugcom (BIÖG), Nikotin"
+    url: https://www.drugcom.de/drogenlexikon/buchstabe-n/nikotin/
+  - title: "drugcom (BIÖG), Kokain"
+    url: https://www.drugcom.de/drogenlexikon/buchstabe-k/kokain/
+  - title: "gesund.bund.de, Diabetes Typ 1"
+    url: https://gesund.bund.de/diabetes-typ-1
+  - title: "gesund.bund.de, Diabetes Typ 2"
+    url: https://gesund.bund.de/diabetes-typ-2
+  - title: "Techniker Krankenkasse, Unterzuckerungen erkennen und vermeiden"
+    url: https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/diabetes/leben-mit-diabete/unterzuckerungen-erkennen-und-vermeiden-2015370
+  - title: "DocCheck Flexikon, Kohlenhydrateinheit"
+    url: https://flexikon.doccheck.com/de/Kohlenhydrateinheit
+  - title: "Studyflix, Blutzuckerregulation"
+    url: https://studyflix.de/biologie-schueler/blutzuckerregulation-5621
+  - title: "Lernhelfer, Gehirn"
+    url: https://www.lernhelfer.de/schuelerlexikon/biologie/artikel/gehirn
+  - title: "Klexikon, Wirbelsäule"
+    url: https://klexikon.zum.de/wiki/Wirbels%C3%A4ule
+  - title: "Klexikon, Hormon"
+    url: https://klexikon.zum.de/wiki/Hormon

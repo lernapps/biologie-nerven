@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Hormonsystem und Nervensystem im Vergleich"
+description: "Hormonsystem und Nervensystem nach Weg und Geschwindigkeit der Signalübertragung vergleichen."
+competencies: [hormon-und-nervensystem]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin schreckt auf, weil ein Hund bellt. Sofort rast ihr Herz, und noch Minuten später zittern die Hände. Dafür sind beide Leitungen des Körpers zuständig. Nach dieser Seite kannst du Nerven und Hormone nach Weg und Geschwindigkeit vergleichen.
+  - type: section
+    id: einstieg
+    title: Zwei Leitungen im selben Körper
+    blocks:
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: Der Umriss eines Menschen von vorn. Je nach Schalter sind Gehirn, Rückenmark und Nerven sowie die Hormondrüsen eingezeichnet.
+          legend: Welche Leitung soll der Umriss zeigen?
+          layers:
+            - { id: nerven, label: "Nerven" }
+            - { id: hormone, label: "Hormondrüsen" }
+          shown: [nerven, hormone]
+          status: "Im Umriss siehst du gerade: {layers}."
+          none: nur den Umriss
+        nojs: |
+          Der Umriss eines Menschen von vorn. Die Nerven bilden ein Netz vom Gehirn und Rückenmark bis in Hände und Füße. Die Hormondrüsen sind einzelne Stellen: im Kopf die Hypophyse, am Hals die Schilddrüse, im Bauchraum Nebennieren und Bauchspeicheldrüse.
+  - type: section
+    id: erklaerung
+    title: Weg, Tempo und Wirkung
+    blocks:
+      - type: table
+        caption: "Nervensystem und Hormonsystem im Vergleich"
+        header: ["Merkmal", "Nervensystem", "Hormonsystem"]
+        rowHeaders: true
+        rows:
+          - ["Weg", "Nervenzellen, ein eigenes Netz", "Blut, es fließt durch den ganzen Körper"]
+          - ["Tempo", "Bruchteile einer Sekunde", "Sekunden bis Stunden"]
+          - ["Wirkung", "gezielt, meist kurz", "an allen Zellen mit Rezeptor, oft länger"]
+      - type: text
+        text: |
+          Der Unterschied folgt aus dem Bau: Bau → Aufgabe, weil …
+
+          - **Nervenbahn:** eine eigene Leitung, an deren Ende nur wenige Zellen liegen → schnell und gezielt, weil das Signal nur diesen Weg nimmt.
+          - **Blutbahn:** erreicht jede Zelle → langsamer, weil das Hormon erst gebildet, im Blut verteilt und an einen Rezeptor gebunden werden muss, und breit, weil jede Zelle mit passendem Rezeptor reagiert.
+
+          Beide Systeme arbeiten zusammen. Das Gehirn kann über den Hypothalamus die Hypophyse anregen, und die Hypophyse steuert andere Drüsen. So löst ein Nervensignal eine Hormonwirkung aus.
+      - type: definition
+        term: Hypothalamus
+        explanation: Ein Teil des Gehirns, der Nerven und Hormone verbindet. Er regt die Hypophyse an.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsamer, breit, länger. Das Gehirn verbindet beide.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: situationen
+        text: Ordne jede Situation dem Weg zu, der vor allem beteiligt ist.
+        pairs:
+          - left: Eine Mücke landet auf Jonas Arm, und er schlägt in einem Sekundenbruchteil zu.
+            right: das Nervensystem
+          - left: Nach dem Essen sinkt Selins Blutzucker über zwei Stunden langsam wieder.
+            right: das Hormonsystem
+          - left: Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später.
+            right: beide nacheinander
+        explanation: Was in Sekundenbruchteilen und gezielt geschieht, läuft über Nerven. Was langsam und lange wirkt, über Hormone. Beim Schreck folgen beide aufeinander.
+        distractors:
+          - die Muskeln allein
+      - type: single-choice
+        id: nerven-langsam
+        text: Ein Forscher spritzt ein Hormon in eine Armvene. Nach etwa einer Minute reagieren Zellen im ganzen Körper, die den passenden Rezeptor haben. Was schließt er daraus?
+        options:
+          - text: Das Hormon läuft in den Nerven vom Arm aus zu allen anderen Organen im Körper.
+            correct: false
+            info: Hormone laufen mit dem Blut, nicht in Nerven.
+          - text: Das Hormon wirkt bloß am Arm, weil es genau dort in die Vene gespritzt wurde.
+            correct: false
+            info: Das Blut verteilt es im ganzen Körper.
+          - text: Hormone wirken schneller als Nerven, weil sie schon nach einer Minute wirken.
+            correct: false
+            info: Nerven wirken in Sekundenbruchteilen. Eine Minute ist langsam.
+          - text: Das Blut verteilt das Hormon, es wirkt dort, wo Zellen den Rezeptor haben.
+            correct: true
+            info: Der Weg über das Blut macht Hormone langsamer als Nerven, aber breit wirksam.
+        explanation: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
+      - type: number
+        id: nervenweg
+        text: Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?
+        answer: 297
+        tolerance: 1
+        unit: ms
+        mistakes:
+          - answer: 300
+            message: 300 ms braucht das Signal in der marklosen Faser insgesamt. Gefragt ist der Unterschied zur markhaltigen.
+          - answer: 3
+            message: 3 ms braucht das Signal in der markhaltigen Faser. Gefragt ist, wie viel länger die marklose braucht.
+        explanation: Markhaltig 0,3 m durch 100 m/s gleich 3 ms, marklos 0,3 m durch 1 m/s gleich 300 ms. Das sind 297 ms Unterschied.
+      - type: single-choice
+        id: zusammen
+        text: Bei einem Versuch wird die Verbindung zwischen Hypothalamus und Hypophyse unterbrochen. Was fällt aus?
+        options:
+          - text: Das Blut kann dann keine Hormone mehr zu den Organen des Körpers transportieren.
+            correct: false
+            info: Das Blut transportiert weiter. Es fehlt das Signal an die Hypophyse.
+          - text: Das Gehirn kann die Hypophyse nicht mehr anregen, darum fehlen deren Signale.
+            correct: true
+            info: So löst ein Signal aus dem Gehirn sonst eine Hormonwirkung aus.
+          - text: Nichts, denn sämtliche Hormone werden unabhängig vom Gehirn gebildet und ins Blut abgegeben.
+            correct: false
+            info: Das Gehirn steuert über Hypothalamus und Hypophyse weitere Drüsen.
+          - text: Die Nerven zu den Armen und Beinen fallen aus, und es ist keine Bewegung mehr möglich.
+            correct: false
+            info: Das sind andere Nerven. Gestört ist die Verbindung zur Hypophyse.
+        explanation: "Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab."

@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier"
+recap: [biologie/tierzelle-pflanzenzelle, biologie/rauchen]
+blocks:
+  - type: section
+    id: wiederholung
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Für dieses Kapitel brauchst du zwei Dinge aus anderen Apps. Prüfe dich selbst.
+
+          - **Tierzelle und Pflanzenzelle:** Ich kann Tier- und Pflanzenzellen an Zellmembran, Zellplasma, Zellkern, Zellwand, Vakuole und Chloroplasten unterscheiden. Hier brauchst du vor allem: Eine Tierzelle hat eine Zellmembran, Zellplasma und einen Zellkern, der die Zelle steuert.
+          - **Rauchen:** Ich kann beschreiben, wie Rauchen Lunge und Kreislauf schädigt und warum Nikotin abhängig macht. Hier brauchst du vor allem: Nikotin gelangt mit dem Blut ins Gehirn.
+      - type: self-test
+        question: "Was haben Tierzellen und Pflanzenzellen gemeinsam?"
+        options:
+          - text: "Zellmembran und Zellkern."
+            correct: true
+            info: "Beide Zellarten haben eine Zellmembran und einen Zellkern."
+          - text: "Zellwand und Chloroplasten."
+            correct: false
+            info: "Zellwand und Chloroplasten haben nur Pflanzenzellen."
+          - text: "Nur das Zellplasma."
+            correct: false
+            info: "Auch Membran und Kern kommen in beiden vor."
+        right: "Stimmt. Auch die Nervenzelle ist eine Tierzelle, sie hat nur ungewöhnlich lange Fortsätze."
+        wrong: "Schau noch einmal bei „Tierzelle und Pflanzenzelle“ nach."
+      - type: self-test
+        question: "Was gelangt beim Rauchen mit dem Blut ins Gehirn und macht abhängig?"
+        options:
+          - text: "Nikotin."
+            correct: true
+            info: "Nikotin erreicht das Gehirn in wenigen Sekunden und macht abhängig."
+          - text: "Sauerstoff."
+            correct: false
+            info: "Sauerstoff braucht jeder Mensch und er macht nicht abhängig."
+          - text: "Traubenzucker."
+            correct: false
+            info: "Traubenzucker ist der Treibstoff der Zellen, keine Droge."
+        right: "Stimmt. Wie Nikotin im Gehirn wirkt, siehst du auf der Seite „Sucht“."
+        wrong: "Schau noch einmal bei „Rauchen“ nach."

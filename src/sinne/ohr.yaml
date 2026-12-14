@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das Ohr"
+description: "Erklären, wie das Ohr Schall aufnimmt, wie Hörschäden entstehen und wie man sein Gehör schützt."
+competencies: [auge-und-ohr]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona war auf einem Konzert. Danach piept es in seinen Ohren. Nach dieser Seite kannst du erklären, wie das Ohr Schall aufnimmt, warum laute Musik Schäden macht und wie du dein Gehör schützt.
+  - type: section
+    id: erklaerung
+    title: Wie das Ohr gebaut ist
+    blocks:
+      - type: text
+        text: |
+          **Schall** sind Schwingungen der Luft. Das Ohr macht daraus Signale für das Gehirn. Gehört wird erst im Gehirn.
+      - type: labelled-figure
+        image: images/ohr-schnitt.webp
+        alt: "Schnitt durch das Ohr. 1 Ohrmuschel, die große Falte links außen. 2 Gehörgang, der Gang nach innen. 3 Trommelfell, die dünne Haut am Ende des Gehörgangs. 4 Gehörknöchelchen, drei kleine braune Knochen hinter dem Trommelfell. 5 Schnecke, die aufgerollte lila Röhre. 6 Hörnerv, der gelbe Strang rechts oben."
+        caption: "Das Ohr im Schnitt: außen die Ohrmuschel, in der Mitte das Trommelfell mit den Gehörknöchelchen, innen die Schnecke."
+        legend: true
+        labels:
+          - { marker: "1", x: 7, y: 38, text: Ohrmuschel }
+          - { marker: "2", x: 41, y: 53, text: Gehörgang }
+          - { marker: "3", x: 59.5, y: 51.6, text: Trommelfell }
+          - { marker: "4", x: 62.7, y: 42, text: Gehörknöchelchen }
+          - { marker: "5", x: 78.6, y: 52, text: Schnecke }
+          - { marker: "6", x: 85.5, y: 41.8, text: Hörnerv }
+        source: "Servier Medical Art, Ear (Oreille.png), https://smart.servier.com; verkleinert, als WebP gespeichert"
+        author: Servier Medical Art
+        licence: CC-BY-4.0
+      - type: labelled-figure
+        image: images/ohr-3d-poster.webp
+        model: models/ohr.glb
+        alt: "Das rechte Mittel- und Innenohr als Modell. 1 Trommelfell, die rosa Scheibe links. 2 Hammer, der orange Knochen daran. 3 Amboss, der grüne Knochen. 4 Steigbügel, der blaue Knochen. 5 Schnecke, die violette aufgerollte Röhre rechts unten."
+        caption: "Die Kette aus Trommelfell, drei Gehörknöchelchen und Schnecke als Modell. Du kannst es drehen."
+        legend: true
+        labels:
+          - { marker: "1", x: 35.2, y: 69.6, text: Trommelfell, node: trommelfell }
+          - { marker: "2", x: 30.9, y: 37.7, text: Hammer, node: hammer }
+          - { marker: "3", x: 39.5, y: 49.8, text: Amboss, node: amboss }
+          - { marker: "4", x: 47, y: 55, text: Steigbügel, node: steigbuegel }
+          - { marker: "5", x: 66.1, y: 72.2, text: Schnecke, node: schnecke }
+        source: "Bearbeitung von Z-Anatomy, Fassung unter CC BY-SA 4.0, abgerufen am 2026-12-13 (github.com/Z-Anatomy/Models-of-human-anatomy); Poster ist ein Rendering des Modells"
+        author: "Z-Anatomy, bearbeitet von Oliver Jägle"
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Der Weg des Schalls, Teil für Teil: Bau → Aufgabe, weil …
+
+          - **Ohrmuschel und Gehörgang:** ein Trichter und ein Gang → fangen den Schall auf und leiten ihn zum Trommelfell, weil der Schall so gebündelt ankommt.
+          - **Trommelfell:** dünne, gespannte Haut → schwingt im Takt des Schalls, weil sie so dünn ist, dass schon Luft sie bewegt.
+          - **Gehörknöchelchen:** Hammer, Amboss und Steigbügel, die kleinsten Knochen des Körpers, eine Kette vom Trommelfell zur Schnecke → geben die Schwingung weiter und verstärken sie, weil Luftschall allein zu schwach für die Flüssigkeit im Innenohr wäre.
+          - **Schnecke:** aufgerollt und mit Flüssigkeit gefüllt → feine **Haarsinneszellen** wandeln die Schwingung in Signale um, weil sich ihre Härchen im Takt der Flüssigkeit bewegen. Der **Hörnerv** leitet sie zum Gehirn.
+
+          Laute Töne und Dauerlärm schädigen die Haarsinneszellen, auch wenn es nicht wehtut. Abgestorbene Haarzellen wachsen nicht nach. Ein Piepen nach einem Konzert ist ein Warnsignal. Schutz: Gehörschutz bei lauter Musik, Kopfhörer nicht zu laut, Pausen.
+      - type: definition
+        term: Haarsinneszelle
+        explanation: Eine Sinneszelle in der Schnecke mit feinen Härchen. Sie wandelt die Bewegung der Flüssigkeit in ein Signal für den Hörnerv um.
+      - type: definition
+        term: Schall
+        explanation: Schwingungen der Luft, die das Ohr aufnimmt.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ohrmuschel und Gehörgang → Trommelfell → Gehörknöchelchen → Schnecke mit Haarsinneszellen → Hörnerv. Zerstörte Haarzellen wachsen nicht nach.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ohr-teile
+        text: Ordne jedem Teil des Ohres im Bild seinen Namen zu.
+        material:
+          - type: labelled-figure
+            image: images/ohr-schnitt.webp
+            alt: Schnitt durch das Ohr. 1 Gehörgang, der Gang nach innen. 2 Trommelfell, die dünne Haut am Ende. 3 Gehörknöchelchen, drei kleine braune Knochen. 4 Schnecke, die aufgerollte lila Röhre. 5 Hörnerv, der gelbe Strang.
+            caption: Das Ohr im Schnitt mit fünf nummerierten Teilen.
+            legend: false
+            labels:
+              - marker: "1"
+                x: 41
+                y: 53
+                text: Gehörgang
+              - marker: "2"
+                x: 59.5
+                y: 51.6
+                text: Trommelfell
+              - marker: "3"
+                x: 62.7
+                y: 42
+                text: Gehörknöchelchen
+              - marker: "4"
+                x: 78.6
+                y: 52
+                text: Schnecke
+              - marker: "5"
+                x: 85.5
+                y: 41.8
+                text: Hörnerv
+            source: Servier Medical Art, Ear (Oreille.png), https://smart.servier.com; verkleinert
+            author: Servier Medical Art
+            licence: CC-BY-4.0
+        pairsFrom: material
+        explanation: Der Schall läuft durch den Gehörgang zum Trommelfell, über die Gehörknöchelchen zur Schnecke und dann im Hörnerv zum Gehirn.
+      - type: ordering
+        id: schallweg
+        text: Die Schulglocke klingelt. Bring den Weg des Schalls bis zum Gehirn in die richtige Reihenfolge.
+        items:
+          - Der Schall gelangt durch den Gehörgang zum Trommelfell.
+          - Das Trommelfell schwingt im Takt des Schalls.
+          - Die Gehörknöchelchen geben die Schwingung weiter.
+          - Haarsinneszellen in der Schnecke erzeugen Signale.
+          - Der Hörnerv leitet die Signale zum Gehirn.
+        explanation: Der Schall wird erst weitergegeben, dann in Signale umgewandelt, und erst im Gehirn entsteht der Höreindruck.
+      - type: single-choice
+        id: kette-unterbrochen
+        text: Bei einem Unfall sind die drei Gehörknöchelchen von Jonas Ohr beschädigt. Trommelfell, Schnecke und Hörnerv sind heil. Was erwartest du?
+        options:
+          - text: Er hört normal, weil das Trommelfell ja noch schwingt.
+            correct: false
+            info: Ohne die Gehörknöchelchen kommt viel weniger Schwingung in der Schnecke an.
+          - text: Er hört deutlich leiser, weil weniger Schwingung die Schnecke erreicht.
+            correct: true
+            info: Die Gehörknöchelchen verbinden das Trommelfell mit der Schnecke und verstärken die Schwingung.
+          - text: Er hört lauter, weil das Trommelfell dann frei schwingen kann.
+            correct: false
+            info: Die Gehörknöchelchen verstärken den Schall, sie dämpfen ihn nicht.
+          - text: Er hört die Töne erst später, weil das Signal länger zum Hörnerv braucht.
+            correct: false
+            info: Es geht nicht um Zeit, sondern darum, wie viel Schwingung ankommt.
+        explanation: Ohne die Kette der Gehörknöchelchen kommt viel weniger Schwingung in der Schnecke an.
+      - type: single-choice
+        id: piepen-konzert
+        text: Jona geht jede Woche auf laute Partys. Nach jedem Mal piept es, am nächsten Tag ist es weg. Nach zehn Jahren hört er schlechter als Gleichaltrige. Wie erklärst du das?
+        options:
+          - text: Seine Ohren haben sich an den Lärm gewöhnt und nehmen ihn darum nicht mehr wahr.
+            correct: false
+            info: Gewöhnung schützt die Haarzellen nicht. Sie gehen trotzdem kaputt.
+          - text: Die Haarsinneszellen wachsen nach, aber mit den Jahren zunehmend langsamer.
+            correct: false
+            info: Zerstörte Haarsinneszellen wachsen nicht nach.
+          - text: Immer wieder wurden Haarsinneszellen geschädigt, und zerstörte wachsen nicht nach.
+            correct: true
+            info: Das Piepen war ein Warnsignal, und weg heißt nicht heil.
+          - text: Das Piepen war jedes Mal die Heilung, allein das Alter macht das Hören schlechter.
+            correct: false
+            info: Das Piepen ist keine Heilung, sondern ein Warnsignal.
+        explanation: Lärmschäden an den Haarsinneszellen bleiben und summieren sich, auch wenn das Piepen vergeht.
+      - type: multiple-choice
+        id: schutz
+        text: "Jona sagt: „Mit Gehörschutz höre ich auch alles, also bringt er nichts.“ Welche Aussagen sprechen dagegen?"
+        options:
+          - text: Gehörschutz macht die Musik so laut, dass man den Schutz nicht mehr bemerkt.
+            correct: false
+            info: "Das Gegenteil trifft zu: Er macht es am Ohr leiser."
+          - text: Gehörschutz senkt die Lautstärke am Ohr. Die Musik ist noch zu hören, aber leiser.
+            correct: true
+            info: So werden die Haarsinneszellen weniger belastet.
+          - text: Zerstörte Haarsinneszellen wachsen nicht nach, darum zählt Vorbeugen.
+            correct: true
+            info: Deshalb ist Schutz vorher wichtig.
+          - text: Wer nach dem Konzert alles hört, hat keinen Schaden bekommen.
+            correct: false
+            info: Schäden an Haarzellen merkt man nicht sofort.
+        explanation: Gehörschutz senkt die Lautstärke. Weil Haarsinneszellen nicht nachwachsen, schützt man sie vorher.

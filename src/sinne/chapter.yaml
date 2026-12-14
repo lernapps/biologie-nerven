@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Sinne: vom Reiz zur Reaktion"
+summary: "Du folgst einem Signal vom Sinnesorgan über Nerven und Gehirn bis zum Muskel."
+pages: [reiz-reaktion, auge, ohr]
+selfAssessment:
+  pages:
+    - exercises:
+        - /sinne/reiz-reaktion/#zeiten-vergleich
+        - /sinne/reiz-reaktion/#nerv-durchtrennt
+        - /sinne/reiz-reaktion/#ausfall-glied
+    - exercises:
+        - /sinne/auge/#kurzsichtig-deuten
+        - /sinne/auge/#daemmerung
+        - /sinne/auge/#pupille-fall
+    - exercises:
+        - /sinne/ohr/#kette-unterbrochen
+        - /sinne/ohr/#piepen-konzert
+        - /sinne/ohr/#schutz

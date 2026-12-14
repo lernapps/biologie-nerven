@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Das brauchst du hier"
+recap: [biologie/herz-und-blutkreislauf]
+blocks:
+  - type: section
+    id: wiederholung
+    title: Kannst du das schon?
+    blocks:
+      - type: text
+        text: |
+          Für dieses Kapitel brauchst du etwas aus einer anderen App. Prüfe dich selbst.
+
+          - **Herz und Blutkreislauf:** Ich kann den Bau des Herzens beschreiben und den Weg des Blutes durch Körper- und Lungenkreislauf mit Arterien, Venen und Kapillaren verfolgen. Hier brauchst du vor allem: Das Blut fließt durch den ganzen Körper und erreicht jedes Organ.
+      - type: self-test
+        question: "Warum kann ein Stoff im Blut fast jede Zelle des Körpers erreichen?"
+        options:
+          - text: "Weil das Blut in einem Kreislauf durch alle Organe fließt."
+            correct: true
+            info: "Der Kreislauf bringt das Blut mit allem, was darin gelöst ist, zu jedem Organ."
+          - text: "Weil Nerven den Stoff überall hinleiten."
+            correct: false
+            info: "Nerven leiten Signale, aber keine Stoffe durch den Körper."
+          - text: "Weil der Stoff selbst zu den Zellen wandert."
+            correct: false
+            info: "Ein Stoff im Blut wird vom Blutstrom getragen."
+        right: "Stimmt. Dieser Weg über das Blut ist die zweite Leitung des Körpers."
+        wrong: "Schau noch einmal bei „Herz und Blutkreislauf“ nach."

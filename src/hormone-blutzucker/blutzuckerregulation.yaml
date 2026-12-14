@@ -1,0 +1,189 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Regulation des Blutzuckers"
+description: "Die Regelung des Blutzuckers durch Insulin und Glukagon als Regelkreis erklären."
+competencies: [blutzuckerregulation]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Am Sporttag isst Jona ein großes Frühstück und rennt später zwei Runden. Sein Blutzucker schwankt trotzdem nur wenig. Nach dieser Seite kannst du erklären, wie der Körper das mit zwei Hormonen und einem Regelkreis schafft.
+  - type: section
+    id: einstieg
+    title: Der Blutzucker über einen Tag
+    blocks:
+      - type: text
+        text: |
+          Der **Blutzucker** ist der Traubenzucker im Blut. Er ist der Treibstoff der Zellen. Nüchtern liegt er bei etwa 70 bis unter 100 mg/dl, je nach Quelle ein wenig anders. Tippe auf einen Abschnitt des Tages in dieser Beispielkurve, sie ist erfunden und zeigt nur die Größenordnung.
+      - type: vue-component
+        component: Blutzuckerkurve
+        props:
+          name: "Beispiel für den Blutzucker über einen Tag mit drei Mahlzeiten und Sport"
+          hoursLabel: "Uhrzeit"
+          valueLabel: "Blutzucker in mg/dl"
+          start: "Tippe auf einen Abschnitt, zum Beispiel das Frühstück."
+          sentence: "{label}: {hormone}. Am Ende des Abschnitts liegt der Blutzucker bei etwa {value} mg/dl."
+          hormoneTexts:
+            insulin: "Vor allem Insulin arbeitet, es senkt den Blutzucker"
+            glukagon: "Glukagon gleicht aus, was die Muskeln verbrauchen, darum sinkt der Wert nur leicht"
+            keins: "Beide Hormone halten den Wert im Gleichgewicht"
+          points:
+            - { hour: 0, value: 88 }
+            - { hour: 6, value: 82 }
+            - { hour: 7.5, value: 84 }
+            - { hour: 8.5, value: 125 }
+            - { hour: 10.5, value: 95 }
+            - { hour: 12, value: 88 }
+            - { hour: 12.5, value: 90 }
+            - { hour: 13.5, value: 128 }
+            - { hour: 15.5, value: 92 }
+            - { hour: 16, value: 90 }
+            - { hour: 17, value: 78 }
+            - { hour: 18, value: 86 }
+            - { hour: 19, value: 88 }
+            - { hour: 20, value: 124 }
+            - { hour: 22, value: 92 }
+            - { hour: 24, value: 88 }
+          phases:
+            - { id: nacht, label: "Nacht", from: 0, to: 6, hormone: keins }
+            - { id: fruehstueck, label: "Frühstück", from: 7.5, to: 10.5, hormone: insulin }
+            - { id: mittag, label: "Mittagessen", from: 12.5, to: 15.5, hormone: insulin }
+            - { id: sport, label: "Sport", from: 16, to: 17, hormone: glukagon }
+            - { id: abend, label: "Abendessen", from: 19, to: 22, hormone: insulin }
+        nojs: |
+          Eine erfundene Kurve für den Blutzucker über 24 Stunden. Nachts liegt er bei etwa 85 mg/dl. Nach dem Frühstück, dem Mittagessen und dem Abendessen steigt er auf etwa 125 bis 130 mg/dl und sinkt in zwei bis drei Stunden wieder. Bei Sport sinkt er leicht. Nach dem Essen arbeitet vor allem Insulin, es senkt den Blutzucker. Bei Sport arbeitet Glukagon, es hebt ihn.
+  - type: section
+    id: erklaerung
+    title: Zwei Hormone und ein Regelkreis
+    blocks:
+      - type: text
+        text: |
+          Der Körper hält den Blutzucker wie ein Thermostat die Temperatur: Er misst, vergleicht und gleicht aus. Wähle unten einen Fall und lies die Schritte. Zu jedem Teil: Bau → Aufgabe, weil …
+
+          - **Inselzellen der Bauchspeicheldrüse:** Zellen in kleinen Inseln im Gewebe der Drüse → messen den Blutzucker und geben Hormone ab, weil sie direkt am Blut liegen.
+          - **Insulin:** ein Hormon → senkt den Blutzucker, weil die Zellen mehr Zucker aufnehmen und Leber und Muskeln ihn als Glykogen speichern, einen Speicherstoff aus vielen Zuckermolekülen.
+          - **Glukagon:** ein Hormon → hebt den Blutzucker, weil die Leber Glykogen abbaut und Zucker ins Blut abgibt.
+      - type: vue-component
+        component: Regelkreis
+        props:
+          name: "Der Regelkreis im Zimmer und im Körper"
+          scenarios:
+            - id: kalt
+              label: "Zimmer zu kalt"
+              steps:
+                - { part: "Fühler", text: "Das Thermometer misst 15 °C. Gewünscht sind 20 °C." }
+                - { part: "Regler", text: "Der Thermostat vergleicht und schaltet die Heizung ein." }
+                - { part: "Heizung", text: "Sie wärmt den Raum, die Temperatur steigt." }
+                - { part: "Ergebnis", text: "Bei 20 °C schaltet der Thermostat die Heizung wieder aus." }
+            - id: hoch
+              label: "Blutzucker zu hoch"
+              steps:
+                - {
+                    part: "Fühler und Regler",
+                    text: "Die Inselzellen messen nach dem Essen einen hohen Blutzucker und vergleichen ihn mit dem Sollwert.",
+                  }
+                - { part: "Hormon", text: "Sie geben mehr Insulin ins Blut ab." }
+                - {
+                    part: "Wirkung",
+                    text: "Die Zellen nehmen Zucker auf, Leber und Muskeln speichern ihn als Glykogen.",
+                  }
+                - { part: "Ergebnis", text: "Der Blutzucker sinkt, die Insulinabgabe geht zurück." }
+            - id: niedrig
+              label: "Blutzucker zu niedrig"
+              steps:
+                - {
+                    part: "Fühler und Regler",
+                    text: "Die Inselzellen messen bei Sport oder Hunger einen niedrigen Blutzucker und vergleichen ihn mit dem Sollwert.",
+                  }
+                - { part: "Hormon", text: "Sie geben Glukagon ins Blut ab." }
+                - { part: "Wirkung", text: "Die Leber baut Glykogen ab und gibt Zucker ins Blut ab." }
+                - { part: "Ergebnis", text: "Der Blutzucker steigt, die Glukagonabgabe geht zurück." }
+        nojs: |
+          Drei Fälle eines Regelkreises. Zimmer zu kalt: Das Thermometer misst 15 °C statt 20 °C, der Thermostat schaltet die Heizung ein, die Temperatur steigt, bei 20 °C wird die Heizung ausgeschaltet. Blutzucker zu hoch: Die Inselzellen der Bauchspeicheldrüse messen einen hohen Wert und geben Insulin ab. Die Zellen nehmen Zucker auf, Leber und Muskeln speichern ihn als Glykogen, der Blutzucker sinkt. Blutzucker zu niedrig: Die Inselzellen geben Glukagon ab, die Leber baut Glykogen ab und gibt Zucker ins Blut ab, der Blutzucker steigt.
+      - type: text
+        text: |
+          Der Vergleich mit dem Thermostat passt nur zum Teil: Ein Thermostat kann nur heizen. Der Körper hat zwei **Gegenspieler**, Insulin senkt und Glukagon hebt. Insulin ist ein Hormon und kein Zucker.
+      - type: definition
+        term: Regelkreis
+        explanation: "Ein Kreislauf aus Messen, Vergleichen und Ausgleichen. Der Sollwert ist der gewünschte Wert, der Fühler misst, der Regler vergleicht und löst die Wirkung aus."
+      - type: definition
+        term: Blutzucker
+        explanation: Der Traubenzucker (Glukose) im Blut. Er ist der Treibstoff der Zellen.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Zu viel Zucker im Blut: Insulin senkt. Zu wenig: Glukagon hebt. Beide arbeiten als Gegenspieler in einem Regelkreis und halten den Blutzucker nahe am Sollwert.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: situation-hormon
+        text: Welches Hormon wird in dieser Lage vor allem abgegeben? Ordne zu.
+        pairs:
+          - left: Mia trinkt ein großes Glas Saft, und ihr Blutzucker steigt über den Sollwert.
+            right: Insulin
+          - left: Jona rennt nüchtern eine halbe Stunde, und sein Blutzucker sinkt.
+            right: Glukagon
+        distractors:
+          - Thyroxin
+        explanation: Steigt der Blutzucker, gibt die Bauchspeicheldrüse Insulin ab. Sinkt er, gibt sie Glukagon ab.
+      - type: single-choice
+        id: sport-vorhersage
+        text: Jona rennt nüchtern eine halbe Stunde. Ein Medikament verhindert, dass seine Inselzellen Glukagon abgeben. Was erwartest du?
+        options:
+          - text: Sein Blutzucker steigt, weil kein Glukagon den Zucker im Blut mehr abbauen kann.
+            correct: false
+            info: Glukagon hebt den Blutzucker und baut ihn nicht ab.
+          - text: Nichts Besonderes, weil das Insulin den Blutzucker ganz allein konstant hält.
+            correct: false
+            info: Insulin kann den Blutzucker nur senken, nicht heben.
+          - text: Sein Blutzucker bleibt gleich, weil die Muskeln beim Sport keinen Zucker aus dem Blut brauchen.
+            correct: false
+            info: Beim Sport verbrauchen die Muskeln Zucker.
+          - text: Sein Blutzucker sinkt stärker, weil die Leber weniger Zucker abgibt.
+            correct: true
+            info: Glukagon lässt die Leber Glykogen abbauen und Zucker abgeben.
+        explanation: Ohne Glukagon fehlt der Ausgleich, wenn der Blutzucker sinkt.
+      - type: single-choice
+        id: glukagon-fehler
+        text: "Lukas sagt: „Nach dem Essen gibt die Bauchspeicheldrüse Glukagon ab, damit der Zucker aus dem Blut verschwindet.“ Was ist falsch?"
+        options:
+          - text: Nach dem Essen gibt sie Insulin ab. Glukagon hebt den Blutzucker.
+            correct: true
+            info: Insulin lässt Zellen Zucker aufnehmen und senkt den Wert.
+          - text: Nichts, denn nach dem Essen sind beide Hormone gleich wichtig für den Wert.
+            correct: false
+            info: Nach dem Essen steigt der Blutzucker, und dagegen wirkt Insulin.
+          - text: Es ist nicht die Bauchspeicheldrüse, sondern die Leber, die das Glukagon bildet.
+            correct: false
+            info: Glukagon wird von den Inselzellen gebildet.
+          - text: Der Zucker verschwindet nicht, er bleibt im Blut, bis man am Abend schläft.
+            correct: false
+            info: Der Wert sinkt wieder, weil Zellen und Speicher den Zucker aufnehmen.
+        explanation: Nach dem Essen steigt der Blutzucker, und Insulin senkt ihn wieder.
+      - type: single-choice
+        id: thermostat-grenze
+        text: "Lukas meint: „Der Körper braucht nur Insulin, ein Thermostat hat ja auch nur eine Heizung.“ Was spricht dagegen?"
+        options:
+          - text: Der Körper hat keinen festen Sollwert, ein Thermostat dagegen schon.
+            correct: false
+            info: Auch der Körper hat einen Sollwert, etwa 90 mg/dl.
+          - text: Beide Hormone müssten gleichzeitig wirken, sonst läuft der Regelkreis nicht.
+            correct: false
+            info: Sie wirken als Gegenspieler und meist nacheinander.
+          - text: Ohne Glukagon könnte der Blutzucker nach Hunger nicht wieder steigen.
+            correct: true
+            info: Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.
+          - text: Ein Thermostat misst die Temperatur, der Körper misst seinen Blutzucker nicht.
+            correct: false
+            info: Die Inselzellen messen den Blutzucker.
+        explanation: "Die Gegenspieler sind der Unterschied: Der Körper kann den Blutzucker in beide Richtungen verändern."

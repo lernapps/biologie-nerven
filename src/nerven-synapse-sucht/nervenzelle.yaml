@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Nervenzelle"
+description: "Den Bau einer Nervenzelle beschreiben und erklären, wie sie ein Signal weiterleitet."
+competencies: [nervenzelle]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Auf der Seite „Reiz und Reaktion“ lief das Signal durch einen Nerv. Frau Berg, die Biologielehrerin der 7b, zeigt jetzt, was in diesem Nerv steckt:
+          Nervenzellen. Nach dieser Seite kannst du ihren Bau beschreiben und erklären, wie sie ein Signal weiterleiten.
+  - type: section
+    id: einstieg
+    title: Erst als Staffel spielen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse
+        blocks:
+          - type: text
+            text: |
+              Zehn Kinder stehen in einer Reihe. Das erste drückt dem zweiten die Hand. Wer die Hand gedrückt bekommt, drückt sofort die nächste. Stoppt, wie lange das Signal bis zum Ende braucht.
+      - type: vue-component
+        component: Koerperumriss
+        props:
+          alt: Der Umriss eines Menschen von vorn. Je nach Schalter sind das Skelett sowie Gehirn, Rückenmark und Nerven eingezeichnet.
+          legend: Wo liegt das Nervensystem?
+          layers:
+            - { id: skelett, label: Skelett }
+            - { id: nerven, label: "Gehirn, Rückenmark und Nerven" }
+          shown: [nerven]
+          status: "Im Umriss siehst du gerade: {layers}."
+          none: nur den Umriss
+        nojs: |
+          Der Umriss eines Menschen von vorn. Im Kopf liegt das Gehirn, davon läuft das Rückenmark im Rücken nach unten. Von dort gehen Nerven wie Äste zu den Armen, zum Rumpf und zu den Beinen bis in Hände und Füße.
+  - type: section
+    id: erklaerung
+    title: Wie eine Nervenzelle gebaut ist
+    blocks:
+      - type: labelled-figure
+        image: images/nervenzelle-schema.webp
+        alt: "Eine Nervenzelle von oben nach unten. 1 Dendriten, die verzweigten gelben Fortsätze oben. 2 Zellkörper, die Mitte mit Organellen. 3 Zellkern, die große runde Kugel im Zellkörper. 4 Axon, der lange gelbe Fortsatz nach unten. 5 Myelinscheide, die violetten Walzen um das Axon. 6 Schnürring, die gelbe Lücke zwischen zwei Walzen. 7 Endknöpfchen, die gelben Enden ganz unten."
+        caption: "Eine Nervenzelle: oben die Dendriten, in der Mitte der Zellkörper, dann das lange Axon mit seiner Hülle, unten die Endknöpfchen."
+        legend: true
+        labels:
+          - { marker: "1", x: 24, y: 26, text: Dendriten }
+          - { marker: "2", x: 46, y: 37, text: Zellkörper }
+          - { marker: "3", x: 56, y: 30, text: Zellkern }
+          - { marker: "4", x: 54, y: 45, text: Axon }
+          - { marker: "5", x: 54, y: 53, text: Myelinscheide }
+          - { marker: "6", x: 54, y: 66, text: Schnürring }
+          - { marker: "7", x: 22.5, y: 93.8, text: Endknöpfchen }
+        source: "Servier Medical Art, Neuron (neurone01.png), https://smart.servier.com; Ausschnitt verkleinert, als WebP gespeichert"
+        author: Servier Medical Art
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Eine Nervenzelle ist eine Tierzelle mit sehr langen Fortsätzen. Zu jedem Teil: Bau → Aufgabe, weil …
+
+          - **Zellkörper mit Zellkern:** Hier sitzt der Kern, der die Zelle steuert. Der Zellkörper sammelt die Signale, die ankommen.
+          - **Dendriten:** viele verzweigte Fortsätze → empfangen Signale von anderen Zellen, weil die Verzweigung viel Platz für Kontakte bietet.
+          - **Axon:** ein langer, dünner Fortsatz, bis etwa 1 m lang → leitet das Signal vom Zellkörper weg, weil es so von der Wirbelsäule bis in den Fuß reichen kann.
+          - **Myelinscheide:** Hülle aus Walzen um das Axon, wie Plastik um ein Kabel → macht die Leitung schnell, weil sie das Axon isoliert.
+          - **Schnürringe:** kleine Lücken zwischen den Walzen → das Signal springt von Lücke zu Lücke, weil es nur dort durch die Hülle kommt. Mit Hülle (markhaltig) sind es bei schnellen Fasern über 100 m/s, ohne Hülle (marklos) nur 0,5 bis 2 m/s.
+          - **Endknöpfchen:** verzweigte Enden des Axons → geben das Signal an die nächste Zelle weiter (nächste Seite).
+
+          Ein **Nerv** ist ein Bündel vieler solcher Axone. Der Staffellauf passt: Jedes Kind gibt das Signal weiter. Er passt nicht, weil kein Stab mitläuft. Nur das Signal wandert weiter, in der Zelle wird nichts weitertransportiert. Auch ein Kabel ist kein gutes Vorbild: Das Signal läuft viel langsamer als Strom im Kabel.
+      - type: definition
+        term: Axon
+        explanation: Der lange Fortsatz einer Nervenzelle, der das Signal vom Zellkörper weg zu den Endknöpfchen leitet.
+      - type: definition
+        term: Myelinscheide
+        explanation: Die Hülle um ein Axon. Sie isoliert und macht die Leitung schnell.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelinscheide macht die Leitung schnell, weil das Signal von Schnürring zu Schnürring springt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: stoerung-teil
+        text: Ein Teil der Nervenzelle ist gestört. Ordne jede Beobachtung dem gestörten Teil zu.
+        pairs:
+          - left: Die Zelle bekommt keine Signale mehr von ihren Nachbarzellen.
+            right: Dendriten
+          - left: Das Signal läuft durch das Axon, aber viel langsamer als sonst.
+            right: Myelinscheide
+          - left: Das Signal kommt am Ende des Axons an, aber die nächste Zelle erfährt nichts davon.
+            right: Endknöpfchen
+        distractors:
+          - Zellkern
+        explanation: Die Dendriten empfangen, die Myelinscheide macht die Leitung schnell und die Endknöpfchen geben das Signal weiter.
+      - type: number
+        id: signal-fuss
+        text: Ein Signal soll von Mias Rückenmark bis zum Fuß laufen. Das Axon ist 1 m lang, und das Signal läuft mit Myelinscheide mit 100 m/s. Wie lange braucht es? Antworte in Millisekunden.
+        answer: 10
+        tolerance: 1
+        unit: ms
+        mistakes:
+          - answer: 1000
+            message: 1000 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s.
+          - answer: 0.01
+            message: 0,01 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden.
+          - answer: 100
+            message: Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit.
+        explanation: Zeit gleich Länge durch Geschwindigkeit, also 1 m durch 100 m/s gleich 0,01 s, das sind 10 ms.
+      - type: number
+        id: huelle-zerstoert
+        text: Bei einer Krankheit ist die Myelinscheide eines 0,6 m langen Axons beschädigt. Das Signal braucht jetzt 60 ms statt 6 ms. Wie schnell läuft es jetzt? Antworte in m/s.
+        answer: 10
+        tolerance: 0.5
+        unit: m/s
+        mistakes:
+          - answer: 100
+            message: "100 m/s war die Geschwindigkeit vorher: 0,6 m in 6 ms. Gefragt ist die Geschwindigkeit nach der Schädigung."
+          - answer: 0.01
+            message: "Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit."
+        explanation: Geschwindigkeit gleich Länge durch Zeit, also 0,6 m durch 0,06 s gleich 10 m/s. Vorher waren es 100 m/s. Ohne Hülle ist die Leitung zehnmal langsamer.
+      - type: single-choice
+        id: zelle-vergleich
+        text: "Mia sagt: „Im Axon wandert wie beim Stab in der Staffel ein Stoff von der Zelle bis zum Fuß.“ Was stimmt?"
+        options:
+          - text: Das stimmt, denn ein Stoff wird vom Zellkörper bis zu den Endknöpfchen getragen.
+            correct: false
+            info: Nur das Signal wandert, es wird nichts weitertransportiert.
+          - text: Das stimmt, aber bloß bei Axonen, die von einer Myelinscheide umgeben sind.
+            correct: false
+            info: Auch dort wandert nur das Signal.
+          - text: Es wandert das Signal weiter, kein Stoff dient dabei als Träger des Signals.
+            correct: true
+            info: Darum passt die Staffel beim Weitergeben, aber nicht beim Stab.
+          - text: Das stimmt nicht, denn im Axon wandert gar nichts, nicht einmal ein Signal.
+            correct: false
+            info: Das Signal wandert vom Zellkörper bis zu den Endknöpfchen.
+        explanation: Die Staffel zeigt das Weitergeben. Es wird aber kein Stab mitgetragen.

@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Hormone"
+description: "Erklären, wie Hormone als Botenstoffe mit dem Blut zu ihren Zielzellen gelangen und dort nach dem Schlüssel-Schloss-Prinzip wirken."
+competencies: [hormone]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona ist in einem Jahr 8 cm gewachsen. Dabei hat kein Nerv „Wachse!“ gerufen. Der Körper hat noch eine zweite Leitung. Nach dieser Seite kannst du erklären, wie Hormone mit dem Blut zu ihren Zielzellen gelangen und dort wirken.
+  - type: section
+    id: einstieg
+    title: Telefon oder Rundbrief?
+    blocks:
+      - type: text
+        text: |
+          Nerven sind wie ein **Telefon**: schnell und an einen bestimmten Empfänger. Hormone sind wie ein **Rundbrief** mit der Post: Er geht an alle, dauert länger, und nur wer einen Briefkasten hat, kann ihn lesen. Nerven wirken in Bruchteilen einer Sekunde, Hormone brauchen Sekunden bis Stunden und wirken oft länger. Die Kette unten zeigt beide Wege.
+      - type: vue-component
+        component: SignalKette
+        props:
+          name: "Zwei Wege: Nerven und Hormone"
+          start: 3
+          nextLabel: "Nächstes Glied"
+          lupeLabel: "Mehr zu: {link}"
+          lupeClose: "Weniger"
+          hidden: "Nächstes Glied"
+          links:
+            - label: "Nerv"
+              text: "Das Signal läuft an einer Nervenzelle entlang, schnell und gezielt."
+            - label: "Synapse"
+              text: "Dort wird es mit Botenstoffen an die nächste Zelle weitergegeben."
+            - label: "Zielzelle des Nervs"
+              text: "Genau eine Zelle oder wenige Zellen reagieren, zum Beispiel ein Muskel."
+          second:
+            name: "Der Weg der Hormone"
+            links:
+              - label: "Hormondrüse"
+                text: "Sie gibt das Hormon direkt ins Blut ab."
+              - label: "Blut"
+                text: "Es verteilt das Hormon im ganzen Körper."
+              - label: "Zielzellen"
+                text: "Nur Zellen mit dem passenden Rezeptor reagieren."
+        nojs: |
+          Zwei Wege im Vergleich. Nerven: Das Signal läuft an einer Nervenzelle entlang, wird an der Synapse mit Botenstoffen weitergegeben, und eine Zielzelle reagiert, schnell und gezielt. Hormone: Eine Hormondrüse gibt das Hormon ins Blut ab, das Blut verteilt es im ganzen Körper, und nur Zellen mit passendem Rezeptor reagieren.
+  - type: section
+    id: erklaerung
+    title: Wie Hormone wirken
+    blocks:
+      - type: labelled-figure
+        image: images/koerper-hormone-mit-umriss.svg
+        alt: "Der Umriss eines Menschen von vorn mit vier Hormondrüsen. 1 Hypophyse, ein kleiner Kreis mit Punkt im Kopf. 2 Schilddrüse, die schmetterlingsförmige Drüse am Hals. 3 Nebenniere, die kleine Kappe auf der Niere links im Bild. 4 Bauchspeicheldrüse, die längliche Drüse rechts im Bild unter den Nebennieren."
+        caption: "Vier Hormondrüsen im Körper. Hormone werden nicht an einer Stelle gebildet, sondern in vielen Drüsen."
+        legend: true
+        labels:
+          - { marker: "1", x: 50, y: 10.4, text: Hypophyse }
+          - { marker: "2", x: 50, y: 20.2, text: Schilddrüse }
+          - { marker: "3", x: 43.8, y: 35.8, text: Nebenniere }
+          - { marker: "4", x: 55, y: 39.7, text: Bauchspeicheldrüse }
+        source: eigene Zeichnung
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: text
+        text: |
+          Ein **Hormon** ist ein Botenstoff, den eine Drüse ins Blut abgibt. Zu jedem Teil: Bau → Aufgabe, weil …
+
+          - **Hormondrüse:** Gewebe, das Hormone bildet und direkt ans Blut abgibt → so gelangen kleinste Mengen in den ganzen Körper.
+          - **Blut:** fließt durch alle Organe → verteilt das Hormon überall hin, darum wirkt es langsamer und länger als ein Nervensignal.
+          - **Rezeptor:** ein Molekül auf oder in einer Zielzelle, das nur zu einem Hormon passt, wie ein Schloss nur zu einem Schlüssel → nur Zielzellen reagieren, obwohl das Hormon überall im Blut ist. Der Vergleich passt nur zum Teil: Das Hormon wird nicht verbraucht und kann wieder abgehen.
+
+          Beispiele: **Insulin** aus der Bauchspeicheldrüse steuert den Blutzucker. **Adrenalin** aus der Nebenniere lässt bei Angst oder Anstrengung das Herz schneller schlagen. **Thyroxin** aus der Schilddrüse steuert den Stoff- und Energiewechsel. Das **Wachstumshormon** steuert das Wachstum von Kindern.
+      - type: definition
+        term: Hormon
+        explanation: Ein Botenstoff, den eine Drüse ins Blut abgibt. Er wirkt nur an Zielzellen mit dem passenden Rezeptor.
+      - type: definition
+        term: Zielzelle
+        explanation: Eine Zelle, die den passenden Rezeptor für ein Hormon hat und deshalb auf dieses Hormon reagiert.
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganzen Körper, aber nur Zellen mit dem passenden Rezeptor reagieren.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: druese-zuordnen
+        text: Ordne jedes Hormon der Drüse zu, die es bildet.
+        pairs:
+          - left: Insulin senkt den Blutzucker.
+            right: Bauchspeicheldrüse
+          - left: Adrenalin lässt bei Angst das Herz schneller schlagen.
+            right: Nebenniere
+          - left: Thyroxin steuert den Stoff- und Energiewechsel.
+            right: Schilddrüse
+        distractors:
+          - Hypophyse
+        explanation: Die Bauchspeicheldrüse bildet Insulin, die Nebenniere Adrenalin und die Schilddrüse Thyroxin.
+      - type: single-choice
+        id: zielzelle-deuten
+        text: Ein Hormon wird ins Blut abgegeben und fließt an Herz, Leber, Haut und Muskeln vorbei. Es lässt aber nur die Leberzellen reagieren. Wie erklärst du das?
+        options:
+          - text: Das Blut bringt das Hormon nur zur Leber.
+            correct: false
+            info: Das Blut fließt durch alle Organe und bringt das Hormon überall hin.
+          - text: Nur die Leberzellen haben einen Rezeptor, der zu diesem Hormon passt.
+            correct: true
+            info: Ohne passenden Rezeptor kann die Zelle das Hormon nicht „lesen“.
+          - text: Die Leber ist die einzige Zielzelle, weil sie am nächsten bei der Drüse liegt.
+            correct: false
+            info: Wie weit eine Zelle von der Drüse entfernt ist, spielt für den Rezeptor keine Rolle.
+        explanation: Das Hormon erreicht alle Zellen, aber reagieren können nur Zellen mit dem passenden Rezeptor.
+      - type: single-choice
+        id: telefon-rundbrief
+        text: "Drei Wirkungen im Körper: A setzt nach 0,2 Sekunden ein und ist nach einer Sekunde vorbei. B setzt nach 40 Sekunden ein und hält 20 Minuten an. C setzt nach drei Stunden ein und hält Tage an. Welche Zuordnung passt?"
+        options:
+          - text: A und B laufen über Nerven, nur C über Hormone.
+            correct: false
+            info: Eine Wirkung, die erst nach 40 Sekunden einsetzt und 20 Minuten anhält, ist für Nerven zu langsam und zu lang.
+          - text: A läuft über Nerven, B und C laufen über Hormone.
+            correct: true
+            info: Schnell und kurz passt zu Nerven, langsam und lange zu Hormonen.
+          - text: Alle drei laufen über Nerven, nur verschieden stark.
+            correct: false
+            info: Nerven wirken in Bruchteilen von Sekunden. Sekunden bis Stunden gehören zu Hormonen.
+          - text: A und B laufen über Hormone, nur C über Nerven.
+            correct: false
+            info: Eine Wirkung nach 0,2 Sekunden ist für Hormone viel zu schnell.
+        explanation: Nerven wirken schnell und kurz, Hormone brauchen Sekunden bis Stunden und wirken länger.
+      - type: single-choice
+        id: herz-rezeptoren
+        text: Ein Medikament besetzt die Rezeptoren der Herzzellen für Adrenalin. Bei einem Schreck gibt die Nebenniere Adrenalin ab. Was geschieht?
+        options:
+          - text: Adrenalin ist im Blut, kann aber nicht andocken, darum bleibt das Herz ruhig.
+            correct: true
+            info: Ohne freien Rezeptor kann die Zelle das Hormon nicht „lesen“.
+          - text: Die Nebenniere gibt kein Adrenalin mehr ab, weil das Medikament sie dort hemmt.
+            correct: false
+            info: Das Medikament wirkt an den Rezeptoren, nicht an der Drüse.
+          - text: Das Herz schlägt noch schneller, weil sich das Adrenalin im Blut zunehmend anstaut.
+            correct: false
+            info: Eine Wirkung entsteht nur durch Andocken am Rezeptor.
+          - text: Das Adrenalin läuft in einem Nerv zum Herzen und erreicht es dadurch trotzdem.
+            correct: false
+            info: Hormone laufen mit dem Blut, nicht in Nerven.
+        explanation: Ein Hormon wirkt nur, wenn es an einen freien passenden Rezeptor andockt.

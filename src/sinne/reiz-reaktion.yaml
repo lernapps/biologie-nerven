@@ -1,0 +1,184 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Reiz und Reaktion"
+description: "Den Weg vom Reiz zur Reaktion Glied für Glied beschreiben und mit dem Lineal die eigene Reaktionszeit messen."
+competencies: [reiz-reaktion]
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Im Sportunterricht wirft Jona Mia einen Ball zu, und Mia fängt ihn. Dein Körper hat dafür eine Kette, die immer gleich läuft. Nach dieser Seite kannst du sie Glied für Glied beschreiben und sagen, wozu jedes Glied dient.
+  - type: section
+    id: einstieg
+    title: Erst messen, dann erklären
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Du brauchst ein Lineal und eine zweite Person. Sie hält das Lineal oben fest, die Null unten. Dein Daumen und Zeigefinger sind offen, ohne das Lineal zu berühren. Ohne Ansage lässt die andere Person los. Fang das Lineal und lies ab, wie viele Zentimeter es gefallen ist. Mach fünf Versuche und gib sie in den Rechner ein.
+      - type: vue-component
+        component: Reaktionstest
+        props:
+          label: "Das Lineal ist gefallen (in cm)"
+          add: "In die Reihe aufnehmen"
+          clear: "Reihe löschen"
+          result: "{cm} cm Fall entsprechen etwa {s} Sekunden."
+          invalid: "Gib eine Zahl von 1 bis 60 ein."
+          mean: "Mittelwert (n = {n}): etwa {s} Sekunden."
+          values: "Deine Werte in cm: {list}"
+          empty: "Gib ein, wie weit das Lineal gefallen ist."
+        nojs: |
+          Ein Rechner für den Lineal-Versuch. Du tippst ein, wie viele Zentimeter das Lineal gefallen ist, und er
+          nennt die Reaktionszeit. Die Tabelle weiter unten auf dieser Seite zeigt die Werte für 10 bis 30 Zentimeter.
+  - type: section
+    id: erklaerung
+    title: Der Weg vom Reiz zur Reaktion
+    blocks:
+      - type: text
+        text: |
+          Ein **Reiz** ist alles, was ein Sinnesorgan aufnehmen kann, zum Beispiel Licht, Schall oder eine Berührung.
+          Die **Reaktion** ist die Antwort des Körpers. Dazwischen liegt eine Kette. Ein **Signal** ist eine kurze elektrische Botschaft in den Nerven. **Sensorisch** heißt: von den Sinnen zum Gehirn, **motorisch**: vom Gehirn zum Muskel. Tippe auf „Nächstes Glied“ und lies bei jedem Glied: Wie ist es gebaut, was macht es und warum?
+      - type: vue-component
+        component: SignalKette
+        props:
+          name: "Die Reiz-Reaktions-Kette beim Ballfangen"
+          start: 1
+          nextLabel: "Nächstes Glied"
+          lupeLabel: "Mehr zu: {link}"
+          lupeClose: "Weniger"
+          hidden: "Nächstes Glied"
+          links:
+            - label: "Reiz"
+              text: "Jonas Ball fliegt auf Mia zu. Licht von ihm trifft Mias Auge."
+            - label: "Sinnesorgan mit Sinneszellen"
+              text: "Die Sinneszellen im Auge nehmen das Licht auf und machen daraus ein Signal."
+              detail: "Das Auge bündelt das Licht auf die Netzhaut, die lichtempfindliche Schicht hinten im Auge. Dort liegen die Sinneszellen. Mehr dazu auf der nächsten Seite. Jede Sinneszelle ist auf einen Reiz eingestellt, im Auge auf Licht, im Ohr auf Schall, in der Haut auf Berührung. Weil jede Sinneszelle nur eine Art von Reiz aufnimmt, braucht der Körper viele verschiedene Sinneszellen."
+            - label: "Sensorischer Nerv"
+              text: "Der Nerv leitet das Signal vom Auge zum Gehirn."
+              detail: "Ein Nerv ist ein Bündel sehr langer, dünner Ausläufer von Nervenzellen (Zellen, die Signale weitergeben), ähnlich vielen Drähten in einem Kabel. Weil sie so lang sind, reicht ein Nerv von der Hand bis zum Rückenmark. Wie das Signal in einer Nervenzelle läuft, lernst du bei der Nervenzelle."
+            - label: "Gehirn und Rückenmark"
+              text: "Hier wird das Signal verarbeitet und die Antwort entsteht."
+              detail: "Gehirn und Rückenmark heißen zusammen Zentralnervensystem. Im Gehirn bilden sehr viele Nervenzellen ein riesiges Netz. Weil sie so verbunden sind, kann das Gehirn Signale verarbeiten, sich Erfahrungen merken und Befehle senden. Das Rückenmark ist ein dicker Nervenstrang im Kanal der Wirbelsäule, vom Gehirn bis in die Beine. Reflexe werden hier umgeschaltet, darum braucht ein Reflex nicht den Weg bis zum Gehirn. Beide sind weich und empfindlich und liegen geschützt: das Gehirn im Schädel, das Rückenmark in der Wirbelsäule."
+            - label: "Motorischer Nerv"
+              text: "Er leitet den Befehl von Gehirn und Rückenmark zum Muskel."
+              detail: "Er ist so gebaut wie der sensorische Nerv, ein Bündel langer Fortsätze, aber er leitet in die andere Richtung. Weil jeder Muskel seinen eigenen Nerv hat, kannst du einen Muskel einzeln bewegen, zum Beispiel nur den Daumen."
+            - label: "Muskel"
+              text: "Er zieht sich zusammen und Mias Hand schließt sich um den Ball. Das ist die Reaktion."
+              detail: "Ein Muskel besteht aus vielen Fasern, die sich verkürzen können. Weil er sich nur verkürzen kann und nicht schieben, kann er nur ziehen. Das kennst du aus Klasse 5 und 6."
+        nojs: |
+          Die Reiz-Reaktions-Kette beim Ballfangen besteht aus sechs Gliedern, die durch gestrichelte Pfeile verbunden
+          sind. 1. Reiz: Der Ball fliegt auf Mia zu, Licht trifft ihr Auge. 2. Sinnesorgan mit Sinneszellen: Das Auge
+          nimmt das Licht auf und macht daraus ein Signal. 3. Sensorischer Nerv: Er leitet das Signal zum Gehirn.
+          4. Gehirn und Rückenmark: Hier wird das Signal verarbeitet und die Antwort entsteht. 5. Motorischer Nerv: Er
+          leitet den Befehl zum Muskel. 6. Muskel: Er zieht sich zusammen, Mias Hand fängt den Ball.
+      - type: definition
+        term: Zentralnervensystem
+        explanation: Gehirn und Rückenmark zusammen. Hier laufen die Signale zusammen und die Antworten entstehen.
+      - type: definition
+        term: Reflex
+        explanation: Eine angeborene Reaktion, die ohne Nachdenken abläuft. Bei vielen Reflexen schaltet das Rückenmark das Signal direkt auf den Befehl zum Muskel um, das Gehirn erfährt es erst danach.
+      - type: section
+        id: reflex
+        title: Warum ein Reflex schneller ist
+        blocks:
+          - type: text
+            text: |
+              Beim Ballfangen entscheidet das Gehirn, und du hast es geübt. Ein **Reflex** ist angeboren und läuft ohne Nachdenken ab. Bei vielen Reflexen ist das Gehirn nicht nötig: Wer eine heiße Herdplatte berührt,
+              zieht die Hand zurück, fast bevor er den Schmerz spürt. Das Signal läuft nur bis ins Rückenmark und geht dort gleich auf den motorischen Nerv über. Weil der Weg kürzer ist, ist die Hand weg, bevor das Gehirn Bescheid weiß. So schützt ein Reflex dich.
+      - type: section
+        id: reaktionszeit
+        title: Wie lange dauert die Kette?
+        blocks:
+          - type: text
+            text: |
+              Das Lineal fällt bei jedem Versuch gleich und wird dabei immer schneller. Je später du zugreifst, desto weiter ist es gefallen. Aus der Strecke lässt sich darum die Zeit berechnen. Sie umfasst die ganze Kette, nicht nur den Muskel. Sie beträgt meist einige Zehntelsekunden.
+          - type: table
+            caption: "Fallstrecke des Lineals und Reaktionszeit"
+            header: ["Fallstrecke", "Reaktionszeit"]
+            rows:
+              - ["10 cm", "0,14 s"]
+              - ["15 cm", "0,17 s"]
+              - ["20 cm", "0,20 s"]
+              - ["25 cm", "0,23 s"]
+              - ["30 cm", "0,25 s"]
+  - type: section
+    id: merke
+    title: Das merkst du dir
+    blocks:
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motorischer Nerv → Muskel → Reaktion.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: zeiten-vergleich
+        text: "Jona misst zwei Zeiten. A: Seine Hand zuckt von einer heißen Platte zurück, nach etwa 0,05 Sekunden. B: Er drückt einen Knopf, sobald eine Lampe leuchtet, nach etwa 0,25 Sekunden. Welche Erklärung passt?"
+        options:
+          - text: Bei A leiten die Nerven schneller als bei B, weil der Schmerz sie besonders antreibt.
+            correct: false
+            info: Die Nerven leiten in beiden Fällen gleich schnell. Der Weg ist bei A kürzer.
+          - text: Bei A schaltet schon das Rückenmark um, bei B läuft das Signal bis ins Gehirn.
+            correct: true
+            info: Der Reflex nimmt den kurzen Weg über das Rückenmark.
+          - text: Bei A braucht der Körper keinen Nerv, weil der Reflex ganz allein von selbst abläuft.
+            correct: false
+            info: Auch ein Reflex läuft über Nerven bis zum Muskel.
+          - text: Bei B bremst das Auge das Signal erst einmal, weil Licht langsamer ist als Schmerz.
+            correct: false
+            info: Das Auge nimmt das Licht auf, die Zeit hängt vom Weg im Körper ab.
+        explanation: Je kürzer der Weg, desto schneller die Reaktion. Beim Reflex wird im Rückenmark umgeschaltet.
+      - type: number
+        id: lineal-tim
+        text: "Tim misst fünfmal: 14, 16, 15, 31 und 15 cm. Bei einem Versuch hat er gerade weggesehen. Welche Reaktionszeit ist für ihn typisch? Antworte in Sekunden."
+        answer: 0.17
+        tolerance: 0.01
+        unit: s
+        mistakes:
+          - answer: 0.19
+            message: Du hast 31 cm mitgerechnet. Tim hat dort nicht aufgepasst.
+          - answer: 0.15
+            message: 0,15 ist hier keine Zeit. Du hast die Strecke 15 cm als Zahl genommen. Lies in der Tabelle die Zeit zu dieser Strecke ab.
+          - answer: 0.2
+            message: 0,2 s passt zu 20 cm in der Tabelle. Tims typischer Wert liegt bei 15 cm.
+          - answer: 15
+            message: 15 sind die Zentimeter. Gefragt ist die Zeit in Sekunden.
+        explanation: Der Wert 31 cm passt nicht zu den anderen. Die vier übrigen haben den Mittelwert 15 cm, und dazu gehören laut Tabelle 0,17 s.
+      - type: single-choice
+        id: nerv-durchtrennt
+        text: Bei einem Unfall wird der sensorische Nerv vom Daumen zum Rückenmark durchtrennt. Der motorische Nerv zum Daumenmuskel und der Muskel sind heil. Der Daumen liegt unbemerkt auf einer heißen Herdplatte. Was geschieht beim Reflex?
+        options:
+          - text: Der Daumen zuckt zurück, weil der Reflex nur den motorischen Nerv braucht.
+            correct: false
+            info: Ohne sensorischen Nerv kommt kein Signal im Rückenmark an.
+          - text: Der Daumen zuckt langsamer zurück, weil dann das Gehirn den Weg übernimmt.
+            correct: false
+            info: Auch das Gehirn bekommt kein Signal vom Daumen.
+          - text: Er bleibt liegen, weil im Rückenmark kein Signal vom Daumen ankommt.
+            correct: true
+            info: Ohne Signal gibt es keinen Befehl an den Muskel.
+          - text: Der Muskel am Daumen kann sich gar nicht mehr zusammenziehen.
+            correct: false
+            info: Muskel und motorischer Nerv sind heil. Es fehlt das Signal.
+        explanation: Fällt der sensorische Nerv aus, kommt kein Signal an, auch wenn Muskel und motorischer Nerv gesund sind.
+      - type: matching
+        id: ausfall-glied
+        text: Drei Kinder haben verschiedene Probleme. Wo ist die Kette jeweils unterbrochen?
+        pairs:
+          - left: Die Hand spürt nichts, lässt sich aber normal bewegen.
+            right: der sensorische Nerv der Hand
+          - left: Die Hand spürt alles, lässt sich aber nicht bewegen, obwohl der Muskel gesund ist.
+            right: der motorische Nerv der Hand
+          - left: Das Auge nimmt kein Licht auf, obwohl es hineinfällt. Spüren und Bewegen sind normal.
+            right: die Sinneszellen im Auge
+        distractors:
+          - der Muskel der Hand
+        explanation: Spürt die Hand nichts, fehlt der Weg zum Zentralnervensystem. Bewegt sie sich nicht, fehlt der Weg zum Muskel. Nimmt das Auge kein Licht auf, fehlt schon die Aufnahme des Reizes.

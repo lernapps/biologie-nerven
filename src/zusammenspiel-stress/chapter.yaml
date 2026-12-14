@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Nerven und Hormone im Zusammenspiel: Stress"
+summary: "Du vergleichst beide Wege des Körpers und siehst am Beispiel Stress, wie sie zusammenarbeiten."
+pages: [hormon-und-nervensystem, stressreaktion]
+selfAssessment:
+  pages:
+    - exercises:
+        - /zusammenspiel-stress/hormon-und-nervensystem/#situationen
+        - /zusammenspiel-stress/hormon-und-nervensystem/#nerven-langsam
+        - /zusammenspiel-stress/hormon-und-nervensystem/#nervenweg
+    - exercises:
+        - /zusammenspiel-stress/stressreaktion/#beobachtung-weg
+        - /zusammenspiel-stress/stressreaktion/#urteil-stress
+        - /zusammenspiel-stress/stressreaktion/#strategien

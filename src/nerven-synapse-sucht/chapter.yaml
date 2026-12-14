@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Nervenzelle, Synapse und Sucht"
+summary: "Du öffnest den Nerv: Wie eine Nervenzelle ein Signal leitet, wie die Synapse es weitergibt und was Suchtmittel dort ändern."
+pages: [das-brauchst-du, nervenzelle, synapse, sucht]
+selfAssessment:
+  pages:
+    - exercises:
+        - /nerven-synapse-sucht/nervenzelle/#signal-fuss
+        - /nerven-synapse-sucht/nervenzelle/#huelle-zerstoert
+        - /nerven-synapse-sucht/nervenzelle/#zelle-vergleich
+    - exercises:
+        - /nerven-synapse-sucht/synapse/#rezeptoren-blockiert
+        - /nerven-synapse-sucht/synapse/#abbau-gehemmt
+        - /nerven-synapse-sucht/synapse/#richtung
+    - exercises:
+        - /nerven-synapse-sucht/sucht/#stufen-zuordnen
+        - /nerven-synapse-sucht/sucht/#anna-rezeptoren
+        - /nerven-synapse-sucht/sucht/#urteil

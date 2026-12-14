@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Hormone und Blutzucker"
+summary: "Der Körper hat eine zweite Leitung: Hormone gehen mit dem Blut zu ihren Zielzellen. Du lernst, wie der Blutzucker geregelt wird und was bei Diabetes anders ist."
+pages: [das-brauchst-du, hormone, blutzuckerregulation, diabetes]
+selfAssessment:
+  pages:
+    - exercises:
+        - /hormone-blutzucker/hormone/#zielzelle-deuten
+        - /hormone-blutzucker/hormone/#telefon-rundbrief
+    - exercises:
+        - /hormone-blutzucker/blutzuckerregulation/#sport-vorhersage
+        - /hormone-blutzucker/blutzuckerregulation/#thermostat-grenze
+    - exercises:
+        - /hormone-blutzucker/diabetes/#insulin-vergessen
+        - /hormone-blutzucker/diabetes/#ke-rechnen
+        - /hormone-blutzucker/diabetes/#vorbeugen

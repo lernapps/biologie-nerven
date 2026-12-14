@@ -1,0 +1,15 @@
+# Nachweis zu models/auge.glb, den die Medienübersicht aufführt. Gebaut mit .vibe/research/werkzeug/auge3d.mjs.
+title: Das rechte Auge, aufgeschnitten
+source: >-
+  Bearbeitung von BodyParts3D, Version 4.0 (https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html,
+  abgerufen am 2026-12-13): "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0
+  International" (ursprüngliche Lizenz CC BY 4.0). Benutzte Teile aus isa_BP3D_4.0_obj_99.zip, nur rechtes Auge:
+  Lederhaut FJ1368.obj, Aderhaut FJ1337.obj und FJ1336.obj, Netzhaut FJ1367.obj (optic part of right retina),
+  Glaskörper FJ1382.obj, Linse FJ1356.obj, Zonulafasern FJ1371.obj, Regenbogenhaut FJ1348.obj, Hornhaut FJ1340.obj,
+  Sehnerv FJ1364.obj. Bearbeitet: lose Kleinteile entfernt, Lederhaut, Aderhaut, Netzhaut und Zonulafasern vereinfacht
+  (weniger Dreiecke), gedreht, verkleinert und zentriert, die Hälfte zur Schläfe hin entlang der Sehachse abgeschnitten
+  und die Schnittflächen geschlossen (die Linse bleibt ganz), Glaskörper um 0,3 mm verkleinert, Sehnerv 9 mm hinter
+  dem Auge gekürzt, jedes Teil mit einer eigenen Farbe eingefärbt (Farben sind nicht naturgetreu). Die Netzhaut ist
+  das Originalteil FJ1367 aus BodyParts3D, nicht aus der Aderhaut abgeleitet.
+author: The Database Center for Life Science (DBCLS), bearbeitet für diese App
+licence: CC-BY-SA-4.0
