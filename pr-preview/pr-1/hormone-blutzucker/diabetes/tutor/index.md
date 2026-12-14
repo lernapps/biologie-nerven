@@ -92,8 +92,6 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 
 - Aufgabe `vorbeugen` (unten)
 
-- Aufgabe `typ2-urteil` (unten)
-
 - Aufgabe `unterzucker` (unten)
 
 ### Aufgabe insulin-vergessen
@@ -103,8 +101,8 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sein Blutzucker sinkt, weil sein Körper die Kohlenhydrate aus dem Brötchen nicht aufnimmt. – Aufgenommen wird der Zucker aus dem Darm ins Blut. Es fehlt das Insulin, das ihn in die Zellen bringt.
   - ✗ Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut. – Glukagon hebt den Blutzucker und senkt ihn nicht.
-  - ✓ Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
-- Lösung: Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+  - ✓ Sein Blutzucker steigt und bleibt hoch, weil ohne Insulin kaum Zucker in die Zellen kommt. – Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
+- Lösung: Sein Blutzucker steigt und bleibt hoch, weil ohne Insulin kaum Zucker in die Zellen kommt.
 - Erklärung: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
 - Link: [../?via=tutor#insulin-vergessen](../?via=tutor#insulin-vergessen)
 
@@ -122,41 +120,34 @@ Typ 1: Insulin fehlt. Typ 2: Die Zellen reagieren schlecht auf Insulin. Dem Typ 
 
 ### Aufgabe typen-vergleich
 
-- Aufgabe: Ordne jede Aussage dem richtigen Typ zu.
+- Aufgabe: Ordne jeden Befund dem richtigen Fall zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Das Immunsystem zerstört die Insulin bildenden Zellen. – Typ 1; Das Insulin ist da, aber die Zellen reagieren schlecht darauf. – Typ 2
-- Erklärung: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach.
+- Lösung: Es gibt kein Insulin im Blut, die Zellen nehmen kaum Zucker auf. – Typ 1; Insulin ist da, der Zucker bleibt trotzdem im Blut. – Typ 2; Nach dem Essen steigt der Zucker und sinkt dann wieder auf etwa 90 mg/dl. – kein Diabetes
+- Erklärung: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach, und ohne Diabetes regelt der Körper den Wert.
 - Link: [../?via=tutor#typen-vergleich](../?via=tutor#typen-vergleich)
 
 ### Aufgabe vorbeugen
 
-- Aufgabe: In Noahs Familie gibt es Typ 2. Er sitzt viel, isst oft fett- und zuckerreich und hat Übergewicht. Was kann sein Risiko senken?
+- Aufgabe: In Hannas und Noahs Familien gibt es Typ 2. Hanna bewegt sich täglich und isst ausgewogen. Noah sitzt viel, isst fett- und zuckerreich und hat Übergewicht. Wer hat vermutlich das geringere Risiko, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Vorsorglich Insulin spritzen, damit die Bauchspeicheldrüse nichts tun muss. – Insulin ist keine Vorsorge. Es wird nur bei Bedarf gespritzt.
-  - ✗ Nichts, denn Typ 2 liegt allein in der Familie. – Die Familie erhöht das Risiko, aber Bewegung und Ernährung zählen auch.
-  - ✓ Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre. – Das ist die wichtigste Vorbeugung gegen Typ 2.
-- Lösung: Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre.
+  - ✗ Beide gleich, weil das Risiko allein in der Familie liegt und sich nicht ändern lässt. – Die Familie erhöht das Risiko, aber Bewegung und Ernährung zählen auch.
+  - ✗ Noah, weil seine Bauchspeicheldrüse durch viel Insulin zunehmend besser trainiert wird. – Übergewicht und Bewegungsmangel erhöhen das Risiko.
+  - ✗ Hanna, weil sie durch ihre tägliche Bewegung sicher nicht an Typ 2 erkranken wird, anders als Noah. – Sicher schützen kann man sich nicht.
+  - ✓ Hanna, weil Bewegung und gutes Essen das Risiko senken, auch bei erblichem Risiko. – Das verzögert den Beginn oft um Jahre.
+- Lösung: Hanna, weil Bewegung und gutes Essen das Risiko senken, auch bei erblichem Risiko.
 - Erklärung: Man kann sich nicht sicher schützen, aber Bewegung und gutes Essen senken das Risiko.
 - Link: [../?via=tutor#vorbeugen](../?via=tutor#vorbeugen)
 
-### Aufgabe typ2-urteil
-
-- Aufgabe: Jona sagt: „Typ 2 bekommt man nur vom Zuckeressen.“ Welche Fakten sprechen dagegen?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Typ 2 entsteht, weil zu viel Insulin im Blut ist. – Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
-  - ✓ Zu den Risiken gehören auch Bewegungsmangel und Übergewicht. – Es gibt mehrere Risikofaktoren.
-  - ✗ Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung. – Diabetes ist nicht ansteckend.
-  - ✓ Auch Veranlagung in der Familie erhöht das Risiko. – Nicht jeder Mensch ist gleich anfällig.
-- Lösung: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.; Auch Veranlagung in der Familie erhöht das Risiko.
-- Erklärung: Typ 2 hat viele Ursachen. Nur Zucker zu essen erklärt es nicht.
-- Link: [../?via=tutor#typ2-urteil](../?via=tutor#typ2-urteil)
-
 ### Aufgabe unterzucker
 
-- Aufgabe: Lea zittert und schwitzt, ist aber ansprechbar. Ihr Gerät zeigt 62 mg/dl. Bring die Schritte der Hilfe in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Lea nimmt schnell wirkenden Zucker, zum Beispiel Traubenzucker oder Saft., 2. Nach etwa 15 Minuten misst sie noch einmal., 3. Ist der Wert wieder normal, isst sie eine kleine Mahlzeit.
-- Erklärung: Zuerst muss der Blutzucker schnell steigen. Schokolade wäre falsch, denn Fett bremst die Aufnahme. Wer bewusstlos ist, braucht den Notruf 112.
+- Aufgabe: Lea zittert und schwitzt, ist aber ansprechbar. Ihr Gerät zeigt 62 mg/dl. Jona gibt ihr ein Stück Schokolade. Was ist daran nicht gut, und was wäre besser?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nichts, denn Schokolade hat viel Zucker und wirkt darum am schnellsten. – Fett bremst die Aufnahme des Zuckers.
+  - ✗ Lea darf jetzt nichts essen und muss ruhig warten, bis der Notarzt eintrifft. – Den Notruf 112 braucht, wer bewusstlos ist. Lea ist ansprechbar.
+  - ✓ Das Fett bremst die Aufnahme. Traubenzucker oder Saft wirken schneller. – Zuerst muss der Blutzucker schnell steigen.
+  - ✗ Schokolade lässt den Blutzucker zu hoch steigen, darum wäre ein Brot besser. – Ein Brot wirkt langsam. Zuerst braucht Lea schnell wirkenden Zucker.
+- Lösung: Das Fett bremst die Aufnahme. Traubenzucker oder Saft wirken schneller.
+- Erklärung: Erst schnell wirkender Zucker, nach etwa 15 Minuten neu messen, dann eine kleine Mahlzeit.
 - Link: [../?via=tutor#unterzucker](../?via=tutor#unterzucker)

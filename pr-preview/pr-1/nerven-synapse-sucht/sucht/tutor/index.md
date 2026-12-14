@@ -87,7 +87,7 @@ Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für 
 
 - Aufgabe `stufen-zuordnen` (unten)
 
-- Aufgabe `entzug-deuten` (unten)
+- Aufgabe `anna-rezeptoren` (unten)
 
 - Aufgabe `wirkstelle` (unten)
 
@@ -95,41 +95,42 @@ Suchtmittel wirken auf das Belohnungssystem. Gewöhnung heißt: immer mehr für 
 
 ### Aufgabe stufen-zuordnen
 
-- Aufgabe: Ordne jeden Fall der richtigen Stufe zu.
+- Aufgabe: Ordne jeden Fall der Stufe zu, die am besten passt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Mädchen spielt gern am Sonntag und hört auf, wenn es etwas anderes vorhat. – Genuss; Ein Junge braucht mehr Spielzeit für dasselbe Gefühl, geht aber pünktlich zur Schule. – Gewöhnung; Ein anderer Junge spielt nachts weiter, obwohl es Streit gibt und er aufhören will, und wird ohne Spiel gereizt. – Sucht
+- Lösung: Ein Jugendlicher schaut jeden Tag länger Videos, damit es sich gleich gut anfühlt. Ohne Gerät ist er nicht gereizt. – Gewöhnung; Ein Kind liest abends gern Comics und hört auf, wenn die Eltern rufen. – Genuss; Eine Jugendliche chattet nachts weiter, obwohl sie aufhören will, und ist ohne Handy unruhig. – Sucht
 - Erklärung: Für die Stufen zählt, ob man kontrollieren kann, was man tut, und wie der Körper reagiert, wenn es fehlt.
 - Link: [../?via=tutor#stufen-zuordnen](../?via=tutor#stufen-zuordnen)
 
-### Aufgabe entzug-deuten
+### Aufgabe anna-rezeptoren
 
-- Aufgabe: Onkel Tom raucht eine Woche lang gar nicht. Er ist unruhig und gereizt und denkt ständig an Zigaretten. Was erklärt das am besten?
+- Aufgabe: Anna raucht seit einem Jahr. Früher reichte eine Zigarette für das gute Gefühl, jetzt braucht sie drei. Was ist in ihrem Gehirn passiert?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er hat zu wenig Willenskraft. – Das Gehirn hat sich an Nikotin gewöhnt. Willenskraft allein erklärt es nicht.
-  - ✓ Sein Körper reagiert auf das fehlende Nikotin mit Entzug. – Das Gehirn hat sich auf das Nikotin eingestellt, und fehlt es, entsteht Unruhe.
-  - ✗ Zigaretten beruhigen ihn, weil Rauch die Nerven entspannt. – Nikotin wirkt an den Rezeptoren. Die Unruhe entsteht beim Weglassen.
-- Lösung: Sein Körper reagiert auf das fehlende Nikotin mit Entzug.
-- Erklärung: Das Gehirn hat sich auf Nikotin eingestellt. Fehlt es, entsteht Entzug.
-- Link: [../?via=tutor#entzug-deuten](../?via=tutor#entzug-deuten)
+  - ✗ Ihr Gehirn gibt kein Dopamin mehr ab, darum fehlt ihr das gute Gefühl völlig. – Dopamin wird abgegeben. Es wirkt aber schwächer.
+  - ✓ Sie hat mehr Rezeptoren gebildet, darum wirkt dieselbe Menge schwächer. – Wer oft raucht, bildet mehr Rezeptoren und braucht mehr Nikotin.
+  - ✗ Das Nikotin in den Zigaretten ist im Lauf des Jahres schwächer geworden. – Die Wirkung hat sich im Gehirn verändert, nicht in der Zigarette.
+  - ✗ Ihre Endknöpfchen sind gewachsen und geben deshalb jetzt mehr Nikotin ab. – Nikotin wird nicht von Nervenzellen abgegeben.
+- Lösung: Sie hat mehr Rezeptoren gebildet, darum wirkt dieselbe Menge schwächer.
+- Erklärung: Das Gehirn passt sich an. Mehr Rezeptoren heißt: Es braucht mehr für dieselbe Wirkung.
+- Link: [../?via=tutor#anna-rezeptoren](../?via=tutor#anna-rezeptoren)
 
 ### Aufgabe wirkstelle
 
-- Aufgabe: Auf drei verschiedene Weisen wirkt etwas auf das Belohnungssystem. Ordne jede Wirkung dem richtigen Beispiel zu.
+- Aufgabe: Drei Stoffe wirken an einer Synapse. Was geschieht jeweils mit dem Signal der Empfängerzelle?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Stoff bindet an Rezeptoren der Empfängerzelle und ahmt einen Botenstoff nach. – Nikotin; Der Stoff verhindert, dass Botenstoffe aus dem Spalt zurückgeholt werden. – Kokain; Es gibt keinen Stoff. Spielerfolge und neue Nachrichten lösen die Belohnung aus. – Eine Verhaltenssucht
-- Erklärung: Alle drei greifen am Belohnungssystem an, aber an verschiedenen Stellen der Synapse oder ganz ohne Stoff.
+- Lösung: Der Stoff beschleunigt, dass Botenstoffe aus dem Spalt zurückgeholt werden. – Das Signal endet früher.; Wie bei Kokain wird das Zurückholen der Botenstoffe aus dem Spalt verhindert. – Das Signal bleibt länger an.; Wie bei Nikotin besetzt der Stoff Rezeptoren und ahmt einen Botenstoff nach. – Das Signal wird ausgelöst.
+- Erklärung: Je länger Botenstoffe im Spalt bleiben, desto länger bleibt das Signal an. Ein Stoff, der Rezeptoren besetzt, kann es auch selbst auslösen.
 - Link: [../?via=tutor#wirkstelle](../?via=tutor#wirkstelle)
 
 ### Aufgabe urteil
 
-- Aufgabe: Jona sagt über Onkel Tom: „Der ist selbst schuld und soll einfach aufhören.“ Welche Gründe sprechen gegen diese Aussage?
+- Aufgabe: Mias Onkel Tom raucht seit zwanzig Jahren. Welche Aussagen über ihn sind Fakten und keine Wertungen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht. – Das ist ein Fakt über das Gehirn.
-  - ✗ Wer raucht, kann jederzeit aufhören, wenn er nur will. – Genau das gilt bei Sucht nicht.
-  - ✓ Hilfe wie Beratung am Telefon macht das Aufhören leichter. – Beratung wie rauchfrei-info.de gibt es kostenlos.
-  - ✗ Tom hat die Sucht mit Absicht gewählt. – Eine Sucht entsteht schrittweise, niemand entscheidet sich für sie.
-- Lösung: Das Belohnungssystem hat sich an Nikotin gewöhnt, deshalb reicht Willenskraft oft nicht.; Hilfe wie Beratung am Telefon macht das Aufhören leichter.
-- Erklärung: Fakten sind Gründe. Dass jemand „selbst schuld“ ist, ist eine Wertung, die die Fakten nicht stützen.
+  - ✓ Nach einer Woche ohne Zigarette ist Tom unruhig und gereizt. – Das ist ein Entzug, und er lässt sich beobachten.
+  - ✗ Tom ist selbst schuld an seiner Sucht. – Das ist eine Wertung. Eine Sucht entsteht schrittweise.
+  - ✗ Mit mehr Willen könnte Tom sofort aufhören. – Das Belohnungssystem hat sich verändert, Willenskraft allein reicht oft nicht.
+  - ✓ Beratung am Telefon kann Tom beim Aufhören unterstützen. – Hilfe wie rauchfrei-info.de gibt es kostenlos.
+- Lösung: Nach einer Woche ohne Zigarette ist Tom unruhig und gereizt.; Beratung am Telefon kann Tom beim Aufhören unterstützen.
+- Erklärung: Fakten kann man beobachten und prüfen. „Selbst schuld“ ist eine Wertung.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

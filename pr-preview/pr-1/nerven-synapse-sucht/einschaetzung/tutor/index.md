@@ -84,5 +84,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A5: Aufgabe abbau-gehemmt der Seite „Die Synapse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe richtung der Seite „Die Synapse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A7: Aufgabe stufen-zuordnen der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A8: Aufgabe entzug-deuten der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A8: Aufgabe anna-rezeptoren der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A9: Aufgabe urteil der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

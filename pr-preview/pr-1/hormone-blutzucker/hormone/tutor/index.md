@@ -28,11 +28,11 @@ sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Ti
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=drueesen-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=druese-zuordnen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/hormone-blutzucker/hormone/?via=tutor#drueesen-benennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/hormone-blutzucker/hormone/?via=tutor#druese-zuordnen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -83,21 +83,21 @@ Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganz
 
 ### Übung
 
-- Aufgabe `drueesen-benennen` (unten)
+- Aufgabe `druese-zuordnen` (unten)
 
 - Aufgabe `zielzelle-deuten` (unten)
 
 - Aufgabe `telefon-rundbrief` (unten)
 
-- Aufgabe `hormonweg` (unten)
+- Aufgabe `herz-rezeptoren` (unten)
 
-### Aufgabe drueesen-benennen
+### Aufgabe druese-zuordnen
 
-- Aufgabe: Ordne jeder Drüse im Bild ihren Namen zu.
+- Aufgabe: Ordne jedes Hormon der Drüse zu, die es bildet.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Hypophyse; 2 – Schilddrüse; 3 – Nebenniere; 4 – Bauchspeicheldrüse
-- Erklärung: Hormondrüsen sitzen an vielen Stellen im Körper, im Kopf, am Hals und im Bauchraum.
-- Link: [../?via=tutor#drueesen-benennen](../?via=tutor#drueesen-benennen)
+- Lösung: Insulin senkt den Blutzucker. – Bauchspeicheldrüse; Adrenalin lässt bei Angst das Herz schneller schlagen. – Nebenniere; Thyroxin steuert den Stoff- und Energiewechsel. – Schilddrüse
+- Erklärung: Die Bauchspeicheldrüse bildet Insulin, die Nebenniere Adrenalin und die Schilddrüse Thyroxin.
+- Link: [../?via=tutor#druese-zuordnen](../?via=tutor#druese-zuordnen)
 
 ### Aufgabe zielzelle-deuten
 
@@ -124,10 +124,15 @@ Drüse → Blut → Zielzelle mit Rezeptor. Das Blut verteilt das Hormon im ganz
 - Erklärung: Nerven wirken schnell und kurz, Hormone brauchen Sekunden bis Stunden und wirken länger.
 - Link: [../?via=tutor#telefon-rundbrief](../?via=tutor#telefon-rundbrief)
 
-### Aufgabe hormonweg
+### Aufgabe herz-rezeptoren
 
-- Aufgabe: Das Hormon Adrenalin soll bei einem Schreck das Herz schneller schlagen lassen. Bring die Schritte in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Nebenniere gibt Adrenalin ins Blut ab., 2. Das Blut verteilt das Adrenalin im ganzen Körper., 3. Adrenalin passt an Rezeptoren von Herzzellen., 4. Das Herz schlägt schneller.
-- Erklärung: Das Hormon wird abgegeben, vom Blut verteilt, von Zielzellen mit Rezeptor erkannt, und erst dann reagiert das Herz.
-- Link: [../?via=tutor#hormonweg](../?via=tutor#hormonweg)
+- Aufgabe: Ein Medikament besetzt die Rezeptoren der Herzzellen für Adrenalin. Bei einem Schreck gibt die Nebenniere Adrenalin ab. Was geschieht?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Adrenalin ist im Blut, kann aber nicht andocken, darum bleibt das Herz ruhig. – Ohne freien Rezeptor kann die Zelle das Hormon nicht „lesen“.
+  - ✗ Die Nebenniere gibt kein Adrenalin mehr ab, weil das Medikament sie dort hemmt. – Das Medikament wirkt an den Rezeptoren, nicht an der Drüse.
+  - ✗ Das Herz schlägt noch schneller, weil sich das Adrenalin im Blut zunehmend anstaut. – Eine Wirkung entsteht nur durch Andocken am Rezeptor.
+  - ✗ Das Adrenalin läuft in einem Nerv zum Herzen und erreicht es dadurch trotzdem. – Hormone laufen mit dem Blut, nicht in Nerven.
+- Lösung: Adrenalin ist im Blut, kann aber nicht andocken, darum bleibt das Herz ruhig.
+- Erklärung: Ein Hormon wirkt nur, wenn es an einen freien passenden Rezeptor andockt.
+- Link: [../?via=tutor#herz-rezeptoren](../?via=tutor#herz-rezeptoren)

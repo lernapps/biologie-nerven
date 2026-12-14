@@ -28,11 +28,11 @@ sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Ti
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=legostein-ball`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=zeiten-vergleich`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/sinne/reiz-reaktion/?via=tutor#legostein-ball`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/sinne/reiz-reaktion/?via=tutor#zeiten-vergleich`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -97,7 +97,7 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 
 ### Übung
 
-- Aufgabe `legostein-ball` (unten)
+- Aufgabe `zeiten-vergleich` (unten)
 
 - Aufgabe `lineal-tim` (unten)
 
@@ -105,18 +105,18 @@ Reiz → Sinnesorgan → sensorischer Nerv → Gehirn und Rückenmark → motori
 
 - Aufgabe `ausfall-glied` (unten)
 
-### Aufgabe legostein-ball
+### Aufgabe zeiten-vergleich
 
-- Aufgabe: Jona tritt barfuß auf einen Legostein und zieht den Fuß sofort weg. Mia sieht einen Ball und fängt ihn. Worin unterscheiden sich die beiden Wege?
+- Aufgabe: Jona misst zwei Zeiten. A: Seine Hand zuckt von einer heißen Platte zurück, nach etwa 0,05 Sekunden. B: Er drückt einen Knopf, sobald eine Lampe leuchtet, nach etwa 0,25 Sekunden. Welche Erklärung passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beim Legostein läuft das Signal zuerst ins Gehirn und erst von dort zurück zum Fuß. – Das ist der lange Weg des Balls.
-  - ✗ Beim Legostein braucht der Körper keinen motorischen Nerv, weil der Fuß von selbst reagiert. – Auch ein Reflex braucht den Befehl über einen motorischen Nerv zum Muskel.
-  - ✓ Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet. – Der Weg über das Rückenmark ist kürzer.
-  - ✗ Beim Ball laufen die Signale in den Nerven langsamer, weil das Gehirn sie bremst. – Die Signale sind nicht langsamer, der Weg ist länger.
-- Lösung: Beim Ball entscheidet das Gehirn, beim Legostein wird schon im Rückenmark umgeschaltet.
-- Erklärung: Wo umgeschaltet wird, bestimmt die Länge des Weges.
-- Link: [../?via=tutor#legostein-ball](../?via=tutor#legostein-ball)
+  - ✗ Bei A leiten die Nerven schneller als bei B, weil der Schmerz sie besonders antreibt. – Die Nerven leiten in beiden Fällen gleich schnell. Der Weg ist bei A kürzer.
+  - ✓ Bei A schaltet schon das Rückenmark um, bei B läuft das Signal bis ins Gehirn. – Der Reflex nimmt den kurzen Weg über das Rückenmark.
+  - ✗ Bei A braucht der Körper keinen Nerv, weil der Reflex ganz allein von selbst abläuft. – Auch ein Reflex läuft über Nerven bis zum Muskel.
+  - ✗ Bei B bremst das Auge das Signal erst einmal, weil Licht langsamer ist als Schmerz. – Das Auge nimmt das Licht auf, die Zeit hängt vom Weg im Körper ab.
+- Lösung: Bei A schaltet schon das Rückenmark um, bei B läuft das Signal bis ins Gehirn.
+- Erklärung: Je kürzer der Weg, desto schneller die Reaktion. Beim Reflex wird im Rückenmark umgeschaltet.
+- Link: [../?via=tutor#zeiten-vergleich](../?via=tutor#zeiten-vergleich)
 
 ### Aufgabe lineal-tim
 

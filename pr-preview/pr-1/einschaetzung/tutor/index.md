@@ -77,7 +77,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe legostein-ball der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe zeiten-vergleich der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe nerv-durchtrennt der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe ausfall-glied der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe kurzsichtig-deuten der Seite „Das Auge“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -93,7 +93,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A14: Aufgabe abbau-gehemmt der Seite „Die Synapse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A15: Aufgabe richtung der Seite „Die Synapse“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A16: Aufgabe stufen-zuordnen der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A17: Aufgabe entzug-deuten der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A17: Aufgabe anna-rezeptoren der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A18: Aufgabe urteil der Seite „Sucht“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A19: Aufgabe zielzelle-deuten der Seite „Hormone“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A20: Aufgabe telefon-rundbrief der Seite „Hormone“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

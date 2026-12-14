@@ -100,13 +100,14 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 
 ### Aufgabe nerven-langsam
 
-- Aufgabe: Jona sagt, Hormone seien einfach langsame Nerven. Was stimmt daran nicht?
+- Aufgabe: Ein Forscher spritzt ein Hormon in eine Armvene. Nach etwa einer Minute reagieren Zellen im ganzen Körper, die den passenden Rezeptor haben. Was schließt er daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Hormone sind schneller als Nerven, weil sie direkt im Blut schwimmen und nicht umgeleitet werden. – Nerven sind meist deutlich schneller.
-  - ✓ Hormone laufen mit dem Blut zu allen Zellen mit Rezeptor, nicht an Nerven. – Es ist ein anderer Weg und ein anderes Prinzip, nicht nur ein anderes Tempo.
-  - ✗ Hormone wirken nur im Gehirn, weil sie dort allein gebildet und gespeichert werden. – Hormondrüsen sitzen im ganzen Körper und die Hormone wirken über das Blut an vielen Organen.
-- Lösung: Hormone laufen mit dem Blut zu allen Zellen mit Rezeptor, nicht an Nerven.
+  - ✗ Das Hormon läuft in den Nerven vom Arm aus zu allen anderen Organen im Körper. – Hormone laufen mit dem Blut, nicht in Nerven.
+  - ✗ Das Hormon wirkt bloß am Arm, weil es genau dort in die Vene gespritzt wurde. – Das Blut verteilt es im ganzen Körper.
+  - ✗ Hormone wirken schneller als Nerven, weil sie schon nach einer Minute wirken. – Nerven wirken in Sekundenbruchteilen. Eine Minute ist langsam.
+  - ✓ Das Blut verteilt das Hormon, es wirkt dort, wo Zellen den Rezeptor haben. – Der Weg über das Blut macht Hormone langsamer als Nerven, aber breit wirksam.
+- Lösung: Das Blut verteilt das Hormon, es wirkt dort, wo Zellen den Rezeptor haben.
 - Erklärung: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
 - Link: [../?via=tutor#nerven-langsam](../?via=tutor#nerven-langsam)
 
@@ -123,13 +124,13 @@ Nerven: eigener Weg, schnell, gezielt, kurz. Hormone: Weg über das Blut, langsa
 
 ### Aufgabe zusammen
 
-- Aufgabe: Welche Aussagen beschreiben, wie Nerven und Hormone zusammenwirken?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Bei einem Versuch wird die Verbindung zwischen Hypothalamus und Hypophyse unterbrochen. Was fällt aus?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Gehirn regt über den Hypothalamus die Hypophyse an. – So löst ein Nervensignal eine Hormonwirkung aus.
-  - ✗ Hormone leiten Signale in Nervenzellen weiter. – Nervenzellen leiten ihre Signale selbst weiter.
-  - ✗ Beide Systeme wirken immer getrennt. – Es gibt Schaltstellen, an denen sie zusammenarbeiten.
-  - ✓ Die Hypophyse steuert andere Hormondrüsen. – Sie ist eine Art Schaltstelle für weitere Drüsen.
-- Lösung: Das Gehirn regt über den Hypothalamus die Hypophyse an.; Die Hypophyse steuert andere Hormondrüsen.
+  - ✗ Das Blut kann dann keine Hormone mehr zu den Organen des Körpers transportieren. – Das Blut transportiert weiter. Es fehlt das Signal an die Hypophyse.
+  - ✓ Das Gehirn kann die Hypophyse nicht mehr anregen, darum fehlen deren Signale. – So löst ein Signal aus dem Gehirn sonst eine Hormonwirkung aus.
+  - ✗ Nichts, denn sämtliche Hormone werden unabhängig vom Gehirn gebildet und ins Blut abgegeben. – Das Gehirn steuert über Hypothalamus und Hypophyse weitere Drüsen.
+  - ✗ Die Nerven zu den Armen und Beinen fallen aus, und es ist keine Bewegung mehr möglich. – Das sind andere Nerven. Gestört ist die Verbindung zur Hypophyse.
+- Lösung: Das Gehirn kann die Hypophyse nicht mehr anregen, darum fehlen deren Signale.
 - Erklärung: Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab.
 - Link: [../?via=tutor#zusammen](../?via=tutor#zusammen)

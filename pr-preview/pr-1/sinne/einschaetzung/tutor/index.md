@@ -77,7 +77,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe legostein-ball der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe zeiten-vergleich der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe nerv-durchtrennt der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe ausfall-glied der Seite „Reiz und Reaktion“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe kurzsichtig-deuten der Seite „Das Auge“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

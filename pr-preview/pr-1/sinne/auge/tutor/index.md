@@ -105,48 +105,52 @@ Hornhaut und Linse bündeln das Licht, die Pupille regelt die Menge, die Netzhau
 
 ### Aufgabe kurzsichtig-deuten
 
-- Aufgabe: Selins Augapfel ist etwas zu lang gebaut. Wo entsteht das scharfe Bild von der Tafel, und was sieht sie?
+- Aufgabe: Selin trägt eine Brille, weil ihr Augapfel etwas zu lang ist. Sie sagt: „Meine Brille macht mein Auge kürzer, darum sehe ich scharf.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Vor der Netzhaut, Entferntes sieht sie unscharf. – Das Licht wird zu früh gebündelt. Nahes liegt dichter und ist darum noch scharf.
-  - ✗ Hinter der Netzhaut, und alles sieht sie unscharf. – Das wäre bei einem zu kurzen Auge so.
-  - ✗ Auf der Netzhaut, und sie sieht trotzdem unscharf. – Liegt das Bild genau auf der Netzhaut, sieht man scharf.
-- Lösung: Vor der Netzhaut, Entferntes sieht sie unscharf.
-- Erklärung: Bei einem zu langen Auge liegt der Brennpunkt vor der Netzhaut. Eine Brille mit nach innen gewölbten Gläsern gleicht das aus.
+  - ✗ Die Brille drückt den Augapfel sanft zusammen, bis er wieder die richtige Länge hat. – Eine Brille verändert den Augapfel nicht.
+  - ✓ Die Brille lenkt das Licht so, dass das Bild auf der Netzhaut liegt. – Die Gläser gleichen aus, dass das Licht im zu langen Auge zu früh gebündelt wird.
+  - ✗ Die Brille macht die Netzhaut empfindlicher für Licht, darum sieht Selin schärfer. – Die Netzhaut wird nicht verändert. Es ändert sich, wo das Bild entsteht.
+  - ✗ Die Brille lässt mehr Licht in das Auge fallen, darum wird das Bild schärfer. – Mehr Licht macht ein Bild heller, aber nicht scharf.
+- Lösung: Die Brille lenkt das Licht so, dass das Bild auf der Netzhaut liegt.
+- Erklärung: Die Brille ändert den Weg des Lichts, nicht das Auge.
 - Link: [../?via=tutor#kurzsichtig-deuten](../?via=tutor#kurzsichtig-deuten)
 
 ### Aufgabe daemmerung
 
-- Aufgabe: In der Dämmerung erkennt Jona Formen, aber die Farben der Fahrräder sind kaum zu unterscheiden. Wie erklärst du das?
+- Aufgabe: Bei Jonas Cousin sind die Stäbchen der Netzhaut ausgefallen, die Zapfen sind gesund. Was fällt ihm auf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Linse ist im Dunkeln zu flach und lässt darum keine Farben mehr hindurch. – Die Linse bündelt Licht, sie filtert keine Farben.
-  - ✓ Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel. – Bei wenig Licht arbeiten vor allem die Stäbchen.
-  - ✗ Die Pupille ist weit, darum reicht das Licht für Farben leider nicht mehr aus. – Eine weite Pupille lässt mehr Licht herein, nicht weniger.
-- Lösung: Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel.
-- Erklärung: Für Farben und scharfes Sehen sind die Zapfen zuständig, und die brauchen mehr Licht.
+  - ✓ Tagsüber sieht er Farben und scharf, in der Dämmerung kaum etwas. – Zapfen brauchen viel Licht, und in der Dämmerung arbeiten vor allem die Stäbchen.
+  - ✗ Tagsüber sieht er bloß hell und dunkel, in der Dämmerung sieht er normal. – Das wäre bei einem Ausfall der Zapfen so.
+  - ✗ In der Dämmerung sieht er Farben besser als andere, weil dann bloß Zapfen übrig sind. – Zapfen brauchen viel Licht und arbeiten in der Dämmerung kaum.
+  - ✗ Er sieht schlecht, weil seine Pupille sich in der Dämmerung nicht weitet. – Die Pupille ist gesund. Es fehlen die Zellen, die wenig Licht aufnehmen.
+- Lösung: Tagsüber sieht er Farben und scharf, in der Dämmerung kaum etwas.
+- Erklärung: Zapfen sind für Farben und scharfes Sehen bei viel Licht da, Stäbchen für wenig Licht.
 - Link: [../?via=tutor#daemmerung](../?via=tutor#daemmerung)
 
 ### Aufgabe pupille-fall
 
-- Aufgabe: Mia tritt aus dem dunklen Keller in die helle Sonne und blinzelt. Was ändert sich in ihrem Auge, und warum?
+- Aufgabe: Bei Mia bleibt die Pupille immer weit, auch in der prallen Sonne. Was ist die wahrscheinliche Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Pupille wird weit, damit mehr Licht auf die Netzhaut gelangt. – Das geschieht im Dunkeln, nicht im Hellen.
-  - ✗ Die Linse wird dicker, damit das helle Bild schärfer auf der Netzhaut liegt. – Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
-  - ✓ Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt. – Die Regenbogenhaut regelt die Lichtmenge.
-- Lösung: Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt.
-- Erklärung: Die Pupille wird im Hellen eng und im Dunkeln weit.
+  - ✗ Sie sieht in der Sonne besonders gut, weil mehr Licht auf die Netzhaut ankommt. – Zu viel Licht blendet und kann die Netzhaut belasten.
+  - ✗ Sie sieht im Dunkeln schlechter, weil dann weniger Licht in ihr Auge hineinfällt. – Eine weite Pupille lässt mehr Licht herein, nicht weniger.
+  - ✗ Ihre Linse wird dicker, damit das Bild auch bei dem hellen Licht schärfer wird. – Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
+  - ✓ Sie wird stark geblendet, weil die Pupille die Lichtmenge nicht begrenzt. – Die Pupille regelt, wie viel Licht auf die Netzhaut fällt.
+- Lösung: Sie wird stark geblendet, weil die Pupille die Lichtmenge nicht begrenzt.
+- Erklärung: Die Pupille begrenzt im Hellen die Lichtmenge. Fällt das aus, wird man geblendet.
 - Link: [../?via=tutor#pupille-fall](../?via=tutor#pupille-fall)
 
 ### Aufgabe blinder-fleck-deuten
 
-- Aufgabe: Warum bemerkst du im Alltag nicht, dass du an einer Stelle des Blickfelds nichts siehst?
+- Aufgabe: Mia schließt ein Auge und schaut auf ein Kreuz. Ein Punkt daneben verschwindet. Mit beiden Augen offen sieht sie ihn immer. Wie erklärst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Gehirn ergänzt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit. – Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Dort fehlen Sinneszellen.
-  - ✗ Der blinde Fleck liegt in der Mitte der Netzhaut, wo wir am schärfsten sehen. – In der Mitte sitzen sehr viele Zapfen. Der blinde Fleck liegt seitlich.
-  - ✗ Der Sehnerv ersetzt die Sinneszellen an dieser Stelle. – Der Sehnerv leitet nur weiter, er nimmt kein Licht auf.
-- Lösung: Das Gehirn ergänzt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit.
-- Erklärung: Das Gehirn füllt die Lücke mit dem, was es um sie herum sieht.
+  - ✗ Mit zwei Augen ist das Bild doppelt so hell, darum fällt der Punkt dann auf. – Der Punkt ist nicht zu dunkel, er liegt auf einer Stelle ohne Sinneszellen.
+  - ✗ Das Gehirn blendet den Punkt aus, sobald beide Augen offen sind und sehen. – Es ist umgekehrt. Mit zwei Augen sieht das Gehirn die Stelle.
+  - ✓ Der Punkt liegt bei einem Auge auf dem blinden Fleck, beim anderen nicht. – Die Augen sehen die Stelle von verschiedenen Orten, und eines gleicht das andere aus.
+  - ✗ Mit zwei offenen Augen ersetzt der Sehnerv die fehlenden Sinneszellen am Rand. – Der Sehnerv leitet nur weiter, er nimmt kein Licht auf.
+- Lösung: Der Punkt liegt bei einem Auge auf dem blinden Fleck, beim anderen nicht.
+- Erklärung: Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Das andere Auge sieht die Stelle mit.
 - Link: [../?via=tutor#blinder-fleck-deuten](../?via=tutor#blinder-fleck-deuten)

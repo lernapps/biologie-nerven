@@ -35,11 +35,11 @@ der Schularzt, eine Lehrkraft oder die Nummer gegen Kummer (116 111, kostenlos u
 sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Tieren.</p>
 <h2>Wo das Kind gerade ist</h2>
 <ul>
-<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=kurve-deuten</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
+<li>Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. <code>?uebung=situation-hormon</code>. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt <code>uebung=</code> die Aufgabe und <code>abschnitt=</code> ihren Abschnitt.</li>
 <li>Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.</li>
 <li>Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.</li>
 <li>„Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.</li>
-<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/hormone-blutzucker/blutzuckerregulation/?via=tutor#kurve-deuten</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
+<li>Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne <code>tutor/</code> und ohne <code>?…</code>, mit der Nummer und <code>via=tutor</code>, z. B. <code>…/hormone-blutzucker/blutzuckerregulation/?via=tutor#situation-hormon</code>. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. <code>https://</code>). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“</li>
 </ul>
 <h2>Besondere Anforderungen</h2>
 <p>Nennt die Adresse dieser Seite <code>bedarf=</code>, gilt jeder Abschnitt, den sie nennt, mehrere durch Komma getrennt. Er geht dem oben Gesagten vor; widersprechen sich zwei, gilt der strengere. Ohne <code>bedarf=</code> gilt keiner.</p>
@@ -78,62 +78,65 @@ sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Ti
 <p>Zu viel Zucker im Blut: Insulin senkt. Zu wenig: Glukagon hebt. Beide arbeiten als Gegenspieler in einem Regelkreis und halten den Blutzucker nahe am Sollwert.</p>
 <h3>Übung</h3>
 <ul>
-<li><p>Aufgabe <code>kurve-deuten</code> (unten)</p>
+<li><p>Aufgabe <code>situation-hormon</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>sport-vorhersage</code> (unten)</p>
 </li>
-<li><p>Aufgabe <code>regelkreis-saft</code> (unten)</p>
+<li><p>Aufgabe <code>glukagon-fehler</code> (unten)</p>
 </li>
 <li><p>Aufgabe <code>thermostat-grenze</code> (unten)</p>
 </li>
 </ul>
-<h3>Aufgabe kurve-deuten</h3>
+<h3>Aufgabe situation-hormon</h3>
 <ul>
-<li>Aufgabe: In der Kurve steigt der Blutzucker nach dem Mittagessen und sinkt in den nächsten Stunden wieder auf etwa 90 mg/dl. Wie erklärst du den Rückgang?</li>
-<li>Antwortformat: eine Antwort wählen</li>
-<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Der Körper verbraucht den Zucker in den Zellen sofort vollständig, darum fällt der Wert. – Zucker wird nicht sofort verbraucht. Er wird aus dem Blut aufgenommen und teils gespeichert.</li>
-<li>✗ Glukagon baut den überschüssigen Zucker im Blut ab und senkt so den Wert wieder. – Glukagon hebt den Blutzucker, es senkt ihn nicht.</li>
-<li>✓ Insulin lässt Zellen Zucker aufnehmen, Leber und Muskeln speichern ihn. – So sinkt der Blutzucker wieder in Richtung des Sollwerts.</li>
-</ul>
-</li>
-<li>Lösung: Insulin lässt Zellen Zucker aufnehmen, Leber und Muskeln speichern ihn.</li>
-<li>Erklärung: Nach dem Essen senkt Insulin den Blutzucker, bis er wieder nahe am Sollwert liegt.</li>
-<li>Link: <a href="../?via=tutor#kurve-deuten">../?via=tutor#kurve-deuten</a></li>
+<li>Aufgabe: Welches Hormon wird in dieser Lage vor allem abgegeben? Ordne zu.</li>
+<li>Antwortformat: jedem Eintrag links den passenden rechts zuordnen</li>
+<li>Lösung: Mia trinkt ein großes Glas Saft, und ihr Blutzucker steigt über den Sollwert. – Insulin; Jona rennt nüchtern eine halbe Stunde, und sein Blutzucker sinkt. – Glukagon</li>
+<li>Erklärung: Steigt der Blutzucker, gibt die Bauchspeicheldrüse Insulin ab. Sinkt er, gibt sie Glukagon ab.</li>
+<li>Link: <a href="../?via=tutor#situation-hormon">../?via=tutor#situation-hormon</a></li>
 </ul>
 <h3>Aufgabe sport-vorhersage</h3>
 <ul>
-<li>Aufgabe: Jona rennt nüchtern eine halbe Stunde. Sein Blutzucker sinkt. Was geschieht im Körper, und warum?</li>
+<li>Aufgabe: Jona rennt nüchtern eine halbe Stunde. Ein Medikament verhindert, dass seine Inselzellen Glukagon abgeben. Was erwartest du?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✓ Mehr Glukagon wird abgegeben, die Leber gibt Zucker ins Blut ab. – Glukagon hebt den Blutzucker und gleicht den Verbrauch der Muskeln aus.</li>
-<li>✗ Mehr Insulin wird abgegeben, damit die Muskeln mehr Zucker aus dem Blut aufnehmen. – Insulin senkt den Blutzucker noch weiter. Das wäre bei sinkendem Wert das falsche Signal.</li>
-<li>✗ Nichts geschieht, denn der Körper hat dafür keinen Ausgleich und wartet aufs Essen. – Genau dafür gibt es den Regelkreis.</li>
+<li>✗ Sein Blutzucker steigt, weil kein Glukagon den Zucker im Blut mehr abbauen kann. – Glukagon hebt den Blutzucker und baut ihn nicht ab.</li>
+<li>✗ Nichts Besonderes, weil das Insulin den Blutzucker ganz allein konstant hält. – Insulin kann den Blutzucker nur senken, nicht heben.</li>
+<li>✗ Sein Blutzucker bleibt gleich, weil die Muskeln beim Sport keinen Zucker aus dem Blut brauchen. – Beim Sport verbrauchen die Muskeln Zucker.</li>
+<li>✓ Sein Blutzucker sinkt stärker, weil die Leber weniger Zucker abgibt. – Glukagon lässt die Leber Glykogen abbauen und Zucker abgeben.</li>
 </ul>
 </li>
-<li>Lösung: Mehr Glukagon wird abgegeben, die Leber gibt Zucker ins Blut ab.</li>
-<li>Erklärung: Sinkt der Blutzucker, geben die Inselzellen Glukagon ab. Die Leber baut Glykogen ab.</li>
+<li>Lösung: Sein Blutzucker sinkt stärker, weil die Leber weniger Zucker abgibt.</li>
+<li>Erklärung: Ohne Glukagon fehlt der Ausgleich, wenn der Blutzucker sinkt.</li>
 <li>Link: <a href="../?via=tutor#sport-vorhersage">../?via=tutor#sport-vorhersage</a></li>
 </ul>
-<h3>Aufgabe regelkreis-saft</h3>
+<h3>Aufgabe glukagon-fehler</h3>
 <ul>
-<li>Aufgabe: Mia trinkt ein großes Glas Saft, und ihr Blutzucker steigt. Bring die Schritte des Regelkreises in die richtige Reihenfolge.</li>
-<li>Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)</li>
-<li>Lösung: 1. Der Blutzucker steigt über den Sollwert., 2. Die Inselzellen messen den hohen Wert., 3. Sie geben Insulin ins Blut ab., 4. Die Zellen nehmen Zucker auf, Leber und Muskeln speichern ihn., 5. Der Blutzucker sinkt wieder.</li>
-<li>Erklärung: Zuerst weicht der Wert ab, dann wird er gemessen, dann wirkt das Hormon, und der Wert kehrt zurück.</li>
-<li>Link: <a href="../?via=tutor#regelkreis-saft">../?via=tutor#regelkreis-saft</a></li>
+<li>Aufgabe: Lukas sagt: „Nach dem Essen gibt die Bauchspeicheldrüse Glukagon ab, damit der Zucker aus dem Blut verschwindet.“ Was ist falsch?</li>
+<li>Antwortformat: eine Antwort wählen</li>
+<li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
+<li>✓ Nach dem Essen gibt sie Insulin ab. Glukagon hebt den Blutzucker. – Insulin lässt Zellen Zucker aufnehmen und senkt den Wert.</li>
+<li>✗ Nichts, denn nach dem Essen sind beide Hormone gleich wichtig für den Wert. – Nach dem Essen steigt der Blutzucker, und dagegen wirkt Insulin.</li>
+<li>✗ Es ist nicht die Bauchspeicheldrüse, sondern die Leber, die das Glukagon bildet. – Glukagon wird von den Inselzellen gebildet.</li>
+<li>✗ Der Zucker verschwindet nicht, er bleibt im Blut, bis man am Abend schläft. – Der Wert sinkt wieder, weil Zellen und Speicher den Zucker aufnehmen.</li>
+</ul>
+</li>
+<li>Lösung: Nach dem Essen gibt sie Insulin ab. Glukagon hebt den Blutzucker.</li>
+<li>Erklärung: Nach dem Essen steigt der Blutzucker, und Insulin senkt ihn wieder.</li>
+<li>Link: <a href="../?via=tutor#glukagon-fehler">../?via=tutor#glukagon-fehler</a></li>
 </ul>
 <h3>Aufgabe thermostat-grenze</h3>
 <ul>
-<li>Aufgabe: Wo passt der Vergleich zwischen Thermostat und Blutzucker-Regelkreis nicht?</li>
+<li>Aufgabe: Lukas meint: „Der Körper braucht nur Insulin, ein Thermostat hat ja auch nur eine Heizung.“ Was spricht dagegen?</li>
 <li>Antwortformat: eine Antwort wählen</li>
 <li>Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):<ul>
-<li>✗ Ein Thermostat hat keinen Sollwert, der Körper dagegen hat einen festen Sollwert. – Auch ein Thermostat hat einen Sollwert, die gewünschte Temperatur.</li>
-<li>✓ Der Körper hat zwei Gegenspieler-Hormone, der Thermostat nur eine Heizung. – Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.</li>
-<li>✗ Der Körper misst seinen Wert gar nicht, der Thermostat misst die Temperatur ständig. – Die Inselzellen messen den Blutzucker.</li>
+<li>✗ Der Körper hat keinen festen Sollwert, ein Thermostat dagegen schon. – Auch der Körper hat einen Sollwert, etwa 90 mg/dl.</li>
+<li>✗ Beide Hormone müssten gleichzeitig wirken, sonst läuft der Regelkreis nicht. – Sie wirken als Gegenspieler und meist nacheinander.</li>
+<li>✓ Ohne Glukagon könnte der Blutzucker nach Hunger nicht wieder steigen. – Insulin senkt, Glukagon hebt. Ein Thermostat kann nur heizen.</li>
+<li>✗ Ein Thermostat misst die Temperatur, der Körper misst seinen Blutzucker nicht. – Die Inselzellen messen den Blutzucker.</li>
 </ul>
 </li>
-<li>Lösung: Der Körper hat zwei Gegenspieler-Hormone, der Thermostat nur eine Heizung.</li>
+<li>Lösung: Ohne Glukagon könnte der Blutzucker nach Hunger nicht wieder steigen.</li>
 <li>Erklärung: Die Gegenspieler sind der Unterschied: Der Körper kann den Blutzucker in beide Richtungen verändern.</li>
 <li>Link: <a href="../?via=tutor#thermostat-grenze">../?via=tutor#thermostat-grenze</a></li>
 </ul>

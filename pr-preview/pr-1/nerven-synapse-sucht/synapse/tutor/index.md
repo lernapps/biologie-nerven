@@ -28,11 +28,11 @@ sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Ti
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=synapse-teile`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=aufgabe-teil`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/nerven-synapse-sucht/synapse/?via=tutor#synapse-teile`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/nerven-synapse-sucht/synapse/?via=tutor#aufgabe-teil`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -85,7 +85,7 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 
 ### Übung
 
-- Aufgabe `synapse-teile` (unten)
+- Aufgabe `aufgabe-teil` (unten)
 
 - Aufgabe `rezeptoren-blockiert` (unten)
 
@@ -93,13 +93,13 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 
 - Aufgabe `richtung` (unten)
 
-### Aufgabe synapse-teile
+### Aufgabe aufgabe-teil
 
-- Aufgabe: Ordne jedem Teil der Synapse im Bild seinen Namen zu.
+- Aufgabe: Ordne jede Aufgabe dem Teil der Synapse zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Endknöpfchen; 2 – Bläschen; 4 – Botenstoffe; 5 – Empfängerzelle
-- Erklärung: Die Bläschen im Endknöpfchen geben Botenstoffe ab, die Empfängerzelle fängt sie auf.
-- Link: [../?via=tutor#synapse-teile](../?via=tutor#synapse-teile)
+- Lösung: Hier warten Botenstoffe in kleinen Blasen auf das Signal. – Bläschen; Hier docken Botenstoffe an und lösen ein neues Signal aus. – Rezeptoren; Durch diesen schmalen Raum zwischen den Zellen wandern die Botenstoffe. – Spalt
+- Erklärung: Die Bläschen geben Botenstoffe ab, die durch den Spalt wandern und an Rezeptoren der Empfängerzelle andocken.
+- Link: [../?via=tutor#aufgabe-teil](../?via=tutor#aufgabe-teil)
 
 ### Aufgabe rezeptoren-blockiert
 
@@ -128,12 +128,13 @@ Signal → Bläschen → Botenstoffe im Spalt → Rezeptoren → neues Signal. D
 
 ### Aufgabe richtung
 
-- Aufgabe: Mia vermutet, ein Signal könne an einer Synapse auch zurück in die sendende Zelle laufen. Was spricht dagegen?
+- Aufgabe: Ein Forscher stellt sich eine Synapse vor, bei der Bläschen und Rezeptoren auf beiden Seiten des Spalts liegen. Was wäre die Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Spalt ist so schmal, dass nur eine Richtung hindurchpasst. – Ein Spalt hat keine Richtung. Die liegt in der Anordnung von Bläschen und Rezeptoren.
-  - ✓ Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle. – Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
-  - ✗ Nerven leiten Signale grundsätzlich nur nach vorn, das ist ein festes Naturgesetz der Nerven. – Das ist keine Begründung. Die Richtung ergibt sich erst aus dem Bau der Synapse.
-- Lösung: Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle.
+  - ✗ Das Signal wäre schneller, weil die Botenstoffe kürzere Wege haben. – Es geht nicht um den Weg, sondern um die Richtung.
+  - ✗ Nichts würde sich ändern, denn die Richtung legt der Spalt fest. – Ein Spalt hat keine Richtung. Sie liegt in der Anordnung von Bläschen und Rezeptoren.
+  - ✓ Das Signal könnte in beide Richtungen weitergegeben werden. – Erst weil Bläschen nur auf einer und Rezeptoren nur auf der anderen Seite liegen, geht es in eine Richtung.
+  - ✗ Es entstünde gar kein Signal, weil sich die Botenstoffe gegenseitig aufheben. – Botenstoffe heben sich nicht auf.
+- Lösung: Das Signal könnte in beide Richtungen weitergegeben werden.
 - Erklärung: Der Bau der Synapse legt die Richtung fest.
 - Link: [../?via=tutor#richtung](../?via=tutor#richtung)

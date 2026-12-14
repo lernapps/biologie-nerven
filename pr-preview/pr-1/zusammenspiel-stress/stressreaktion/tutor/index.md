@@ -85,42 +85,52 @@ Schnell: Nerven und Adrenalin. Langsamer und länger: Cortisol über Hypothalamu
 
 ### Aufgabe beobachtung-weg
 
-- Aufgabe: Ordne jede Beobachtung dem Weg zu, der dafür vor allem verantwortlich ist.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Als der Hund bellt, rast Selins Herz sofort. – Nerven und Adrenalin; Hält der Stress an, stellt ein Hormon der Nebennierenrinde länger Energie bereit. – Cortisol; Nach einer Mahlzeit sinkt Selins Blutzucker wieder. – Insulin
+- Aufgabe: Vor einer Prüfung klopft Mias Herz drei Minuten lang stark und beruhigt sich dann. Nach einem Streit zu Hause fühlt sie sich stundenlang „unter Strom“. Was passt zu den zwei Zeiten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Beides ist Adrenalin, bloß in verschiedener Menge und für verschieden lange. – Der längere Weg läuft über Hypothalamus, Hypophyse und Nebennierenrinde.
+  - ✗ Kurz wirkt das Cortisol, lange wirkt dagegen das Adrenalin aus der Nebenniere. – Es ist umgekehrt. Adrenalin wirkt schnell und kurz.
+  - ✓ Kurz wirkt vor allem Adrenalin, lange wirkt die Kette mit dem Cortisol. – Cortisol stellt länger Energie bereit.
+  - ✗ Das Herzklopfen kommt vom Körper, das „unter Strom“ hat keine körperliche Ursache. – Auch das Dauergefühl hat Ursachen im Körper, etwa Hormone.
+- Lösung: Kurz wirkt vor allem Adrenalin, lange wirkt die Kette mit dem Cortisol.
 - Erklärung: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
 - Link: [../?via=tutor#beobachtung-weg](../?via=tutor#beobachtung-weg)
 
 ### Aufgabe hormonkette
 
-- Aufgabe: Der Stress hält an. Bring die Schritte der Hormonkette in die richtige Reihenfolge.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Hypothalamus regt die Hypophyse an., 2. Die Hypophyse setzt ACTH frei., 3. Die Nebennierenrinde gibt Cortisol ins Blut ab., 4. Zellen stellen Energie für länger bereit.
-- Erklärung: Jede Stufe regt die nächste an, wie eine Kette.
+- Aufgabe: Ein Wirkstoff verhindert, dass die Hypophyse ACTH freisetzt. Der Stress hält an. Was folgt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Nebenniere gibt trotzdem noch gleich viel Cortisol ab wie vor dem Wirkstoff. – Ohne ACTH bekommt die Nebennierenrinde kein Signal.
+  - ✓ Die Nebennierenrinde bekommt kein Signal mehr, also fehlt das Cortisol. – Jede Stufe regt die nächste an.
+  - ✗ Der Hypothalamus bildet dann selbst mehr ACTH, um das auszugleichen. – ACTH kommt aus der Hypophyse.
+  - ✗ Das Herz schlägt langsamer, weil dann auch das Adrenalin ausbleibt. – Adrenalin gehört zum schnellen Weg und ist nicht betroffen.
+- Lösung: Die Nebennierenrinde bekommt kein Signal mehr, also fehlt das Cortisol.
+- Erklärung: Fällt eine Stufe der Kette aus, kommt das Signal bei den späteren Stufen nicht an.
 - Link: [../?via=tutor#hormonkette](../?via=tutor#hormonkette)
 
 ### Aufgabe urteil-stress
 
-- Aufgabe: Mia sagt: „Stress ist immer schlecht, den muss man immer vermeiden.“ Welche Gründe sprechen dagegen?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Jona hat vor einem Vortrag fünf Minuten Stress und danach Ruhe. Mia hat seit Wochen jede Nacht Sorgen und kaum Erholung. Was stimmt?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Stress ist nur ein Gefühl und hat keine Wirkung im Körper. – Herzschlag, Blutzucker und Hormone verändern sich messbar.
-  - ✗ Dauerstress ist gesund, weil der Körper sich daran gewöhnt. – Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
-  - ✓ Kurzer Stress kann die Konzentration schärfen. – Der Körper stellt kurzzeitig mehr Energie bereit.
-  - ✓ Für Gefahr wie den Hund ist die Alarmreaktion nützlich. – Sie bereitet Kampf oder Flucht vor.
-- Lösung: Kurzer Stress kann die Konzentration schärfen.; Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
+  - ✗ Bei beiden ist Stress schädlich, weil der Körper dabei bloß Energie verbraucht. – Kurzer Stress kann nützlich sein.
+  - ✓ Bei Jona ist die Reaktion nützlich, bei Mia droht Dauerstress zu schaden. – Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
+  - ✗ Bei beiden ist Stress nützlich, weil der Körper dabei viel Energie bereitstellt. – Dauerstress ohne Erholung schadet.
+  - ✗ Nur bei Mia ist er nützlich, weil sie sich schon an den Stress gewöhnt hat. – Gewöhnung schützt nicht vor den Folgen.
+- Lösung: Bei Jona ist die Reaktion nützlich, bei Mia droht Dauerstress zu schaden.
 - Erklärung: Stress ist in kurzen Phasen nützlich. Dauerstress ohne Erholung schadet.
 - Link: [../?via=tutor#urteil-stress](../?via=tutor#urteil-stress)
 
 ### Aufgabe strategien
 
-- Aufgabe: Selin schläft schlecht, hat Kopfschmerzen und fürchtet jede Arbeit. Welche Schritte passen?
+- Aufgabe: Selin lernt nachts länger und erzählt niemandem von ihren Sorgen. Welche Gründe sprechen dagegen, dass das den Stress senkt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Niemandem davon erzählen und alles allein lösen. – Wer Dauerstress hat, sollte sich Hilfe holen.
-  - ✓ Täglich draußen bewegen und Pausen einplanen. – Bewegung und Erholung bauen Stress ab.
-  - ✗ Nachts länger lernen, damit weniger bleibt. – Wenig Schlaf verstärkt den Stress.
-  - ✓ Mit einer Vertrauensperson sprechen. – Reden entlastet, und Hilfe zu holen ist kein Versagen.
-- Lösung: Täglich draußen bewegen und Pausen einplanen.; Mit einer Vertrauensperson sprechen.
+  - ✗ Wer müde ist, hat automatisch weniger Stress. – Wenig Schlaf verstärkt den Stress.
+  - ✓ Wenig Schlaf verstärkt den Stress. – Schlaf und Erholung bauen Stress ab.
+  - ✓ Mit einer Vertrauensperson zu sprechen, entlastet. – Hilfe zu holen ist kein Versagen.
+  - ✗ Pausen und Bewegung verstärken den Stress, darum sollte sie darauf verzichten. – Bewegung und Pausen bauen Stress ab.
+- Lösung: Wenig Schlaf verstärkt den Stress.; Mit einer Vertrauensperson zu sprechen, entlastet.
 - Erklärung: Pausen, Bewegung, Schlaf und Gespräche helfen. Bei Sorgen hilft auch die Nummer gegen Kummer, 116 111.
 - Link: [../?via=tutor#strategien](../?via=tutor#strategien)

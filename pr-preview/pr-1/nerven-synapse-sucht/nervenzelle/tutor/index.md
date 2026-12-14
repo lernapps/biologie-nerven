@@ -28,11 +28,11 @@ sind. Versuche der Seiten macht die Klasse zusammen oder du zu Hause, nie mit Ti
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=teile-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=stoerung-teil`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/nerven-synapse-sucht/nervenzelle/?via=tutor#teile-benennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/nerven-synapse-sucht/nervenzelle/?via=tutor#stoerung-teil`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -89,7 +89,7 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 
 ### Übung
 
-- Aufgabe `teile-benennen` (unten)
+- Aufgabe `stoerung-teil` (unten)
 
 - Aufgabe `signal-fuss` (unten)
 
@@ -97,13 +97,13 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 
 - Aufgabe `zelle-vergleich` (unten)
 
-### Aufgabe teile-benennen
+### Aufgabe stoerung-teil
 
-- Aufgabe: Ordne jedem Teil der Nervenzelle im Bild seinen Namen zu.
+- Aufgabe: Ein Teil der Nervenzelle ist gestört. Ordne jede Beobachtung dem gestörten Teil zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: 1 – Dendriten; 2 – Zellkörper; 4 – Axon; 5 – Myelinscheide; 7 – Endknöpfchen
-- Erklärung: Die Dendriten empfangen, das Axon leitet und die Endknöpfchen geben das Signal weiter.
-- Link: [../?via=tutor#teile-benennen](../?via=tutor#teile-benennen)
+- Lösung: Die Zelle bekommt keine Signale mehr von ihren Nachbarzellen. – Dendriten; Das Signal läuft durch das Axon, aber viel langsamer als sonst. – Myelinscheide; Das Signal kommt am Ende des Axons an, aber die nächste Zelle erfährt nichts davon. – Endknöpfchen
+- Erklärung: Die Dendriten empfangen, die Myelinscheide macht die Leitung schnell und die Endknöpfchen geben das Signal weiter.
+- Link: [../?via=tutor#stoerung-teil](../?via=tutor#stoerung-teil)
 
 ### Aufgabe signal-fuss
 
@@ -113,31 +113,30 @@ Dendriten empfangen, das Axon leitet, die Endknöpfchen geben weiter. Die Myelin
 - Erklärung: Zeit gleich Länge durch Geschwindigkeit, also 1 m durch 100 m/s gleich 0,01 s, das sind 10 ms.
 - Typische Fehler und was die App sagt:
   - 1000: 1000 ms wären es bei 1 m/s, also ohne Myelinscheide. Hier läuft das Signal mit 100 m/s.
-  - 0.01: 0,012 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden.
+  - 0.01: 0,01 ist richtig in Sekunden. Gefragt ist die Zeit in Millisekunden.
   - 100: Du hast die Länge mit der Geschwindigkeit malgenommen. Die Zeit ist Länge geteilt durch Geschwindigkeit.
 - Link: [../?via=tutor#signal-fuss](../?via=tutor#signal-fuss)
 
 ### Aufgabe huelle-zerstoert
 
-- Aufgabe: Bei einer Krankheit werden die Myelinscheiden von Axonen beschädigt. Was ändert sich in diesen Nerven?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Signal wird langsamer oder kommt gar nicht an. – Ohne Isolierung kann das Signal nicht mehr von Schnürring zu Schnürring springen.
-  - ✗ Die Dendriten dieser Zellen können keine Signale mehr empfangen. – Die Dendriten haben keine Myelinscheide. Sie sind nicht betroffen.
-  - ✗ Das Signal läuft rückwärts zum Zellkörper zurück statt nach vorn. – Die Hülle bestimmt die Geschwindigkeit, nicht die Richtung.
-  - ✗ Das Signal wird stärker, weil die Hülle nicht mehr bremst. – Die Hülle bremst nicht. Sie macht die Leitung schnell.
-- Lösung: Das Signal wird langsamer oder kommt gar nicht an.
-- Erklärung: Die Myelinscheide macht die Leitung schnell. Ist sie beschädigt, wird das Signal langsamer oder gestört.
+- Aufgabe: Bei einer Krankheit ist die Myelinscheide eines 0,6 m langen Axons beschädigt. Das Signal braucht jetzt 60 ms statt 6 ms. Wie schnell läuft es jetzt? Antworte in m/s.
+- Antwortformat: eine Zahl eintippen (m/s)
+- Lösung: 10 m/s (erlaubte Abweichung: 0,5 m/s)
+- Erklärung: Geschwindigkeit gleich Länge durch Zeit, also 0,6 m durch 0,06 s gleich 10 m/s. Vorher waren es 100 m/s. Ohne Hülle ist die Leitung zehnmal langsamer.
+- Typische Fehler und was die App sagt:
+  - 100: 100 m/s war die Geschwindigkeit vorher: 0,6 m in 6 ms. Gefragt ist die Geschwindigkeit nach der Schädigung.
+  - 0.1: Rechne die Zeit in Sekunden: 60 ms sind 0,06 s. Geschwindigkeit ist Länge geteilt durch Zeit.
 - Link: [../?via=tutor#huelle-zerstoert](../?via=tutor#huelle-zerstoert)
 
 ### Aufgabe zelle-vergleich
 
-- Aufgabe: Zwei Nervenzellen im Vergleich. Zelle A hat wenige, kurze Dendriten. Zelle B hat viele, stark verzweigte. Welche kann Signale von mehr anderen Zellen empfangen, und warum?
+- Aufgabe: Mia sagt: „Im Axon wandert wie beim Stab in der Staffel ein Stoff von der Zelle bis zum Fuß.“ Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zelle B, weil die Verzweigungen viel Platz für Kontakte bieten. – Je mehr Verzweigungen, desto mehr Zellen können sich an den Dendriten anheften.
-  - ✗ Zelle A, weil kurze Dendriten die Signale schneller aufnehmen können. – Es kommt auf die Zahl der Kontakte an, nicht auf die Länge.
-  - ✗ Beide gleich, weil der Zellkörper alle Signale selbst aufnimmt. – Die Signale kommen über die Dendriten. Der Zellkörper sammelt sie nur.
-- Lösung: Zelle B, weil die Verzweigungen viel Platz für Kontakte bieten.
-- Erklärung: Wo viele Zellen Kontakt aufnehmen sollen, braucht eine Zelle viel Oberfläche. Das schaffen viele verzweigte Dendriten.
+  - ✗ Das stimmt, denn ein Stoff wird vom Zellkörper bis zu den Endknöpfchen getragen. – Nur das Signal wandert, es wird nichts weitertransportiert.
+  - ✗ Das stimmt, aber bloß bei Axonen, die von einer Myelinscheide umgeben sind. – Auch dort wandert nur das Signal.
+  - ✓ Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz. – Darum passt die Staffel beim Weitergeben, aber nicht beim Stab.
+  - ✗ Das stimmt nicht, denn im Axon wandert gar nichts, nicht einmal ein Signal. – Das Signal wandert vom Zellkörper bis zu den Endknöpfchen.
+- Lösung: Es wandert das Signal weiter, in der Zelle bleibt alles an seinem Platz.
+- Erklärung: Die Staffel zeigt das Weitergeben. Es wird aber kein Stab mitgetragen.
 - Link: [../?via=tutor#zelle-vergleich](../?via=tutor#zelle-vergleich)
