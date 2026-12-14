@@ -72,57 +72,71 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: matching
+      - type: single-choice
         id: beobachtung-weg
-        text: Ordne jede Beobachtung dem Weg zu, der dafür vor allem verantwortlich ist.
-        pairs:
-          - left: Als der Hund bellt, rast Selins Herz sofort.
-            right: Nerven und Adrenalin
-          - left: Hält der Stress an, stellt ein Hormon der Nebennierenrinde länger Energie bereit.
-            right: Cortisol
-          - left: Nach einer Mahlzeit sinkt Selins Blutzucker wieder.
-            right: Insulin
-        explanation: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
-      - type: ordering
-        id: hormonkette
-        text: Der Stress hält an. Bring die Schritte der Hormonkette in die richtige Reihenfolge.
-        items:
-          - Der Hypothalamus regt die Hypophyse an.
-          - Die Hypophyse setzt ACTH frei.
-          - Die Nebennierenrinde gibt Cortisol ins Blut ab.
-          - Zellen stellen Energie für länger bereit.
-        explanation: Jede Stufe regt die nächste an, wie eine Kette.
-      - type: multiple-choice
-        id: urteil-stress
-        text: "Mia sagt: „Stress ist immer schlecht, den muss man immer vermeiden.“ Welche Gründe sprechen dagegen?"
+        text: Vor einer Prüfung klopft Mias Herz drei Minuten lang stark und beruhigt sich dann. Nach einem Streit zu Hause fühlt sie sich stundenlang „unter Strom“. Was passt zu den zwei Zeiten?
         options:
-          - text: Stress ist nur ein Gefühl und hat keine Wirkung im Körper.
+          - text: Beides ist Adrenalin, bloß in verschiedener Menge und für verschieden lange.
             correct: false
-            info: Herzschlag, Blutzucker und Hormone verändern sich messbar.
-          - text: Dauerstress ist gesund, weil der Körper sich daran gewöhnt.
+            info: Der längere Weg läuft über Hypothalamus, Hypophyse und Nebennierenrinde.
+          - text: Kurz wirkt das Cortisol, lange wirkt dagegen das Adrenalin aus der Nebenniere.
             correct: false
+            info: Es ist umgekehrt. Adrenalin wirkt schnell und kurz.
+          - text: Kurz wirkt vor allem Adrenalin, lange wirkt die Kette mit dem Cortisol.
+            correct: true
+            info: Cortisol stellt länger Energie bereit.
+          - text: Das Herzklopfen kommt vom Körper, das „unter Strom“ hat keine körperliche Ursache.
+            correct: false
+            info: Auch das Dauergefühl hat Ursachen im Körper, etwa Hormone.
+        explanation: Der schnelle Weg gibt Adrenalin ab, der langsamere über Hypothalamus, Hypophyse und Nebennierenrinde stellt mit Cortisol länger Energie bereit.
+      - type: single-choice
+        id: hormonkette
+        text: Ein Wirkstoff verhindert, dass die Hypophyse ACTH freisetzt. Der Stress hält an. Was folgt?
+        options:
+          - text: Die Nebenniere gibt trotzdem noch gleich viel Cortisol ab wie vor dem Wirkstoff.
+            correct: false
+            info: Ohne ACTH bekommt die Nebennierenrinde kein Signal.
+          - text: Die Nebennierenrinde bekommt kein Signal mehr, also fehlt das Cortisol.
+            correct: true
+            info: Jede Stufe regt die nächste an.
+          - text: Der Hypothalamus bildet dann selbst mehr ACTH, um das auszugleichen.
+            correct: false
+            info: ACTH kommt aus der Hypophyse.
+          - text: Das Herz schlägt langsamer, weil dann auch das Adrenalin ausbleibt.
+            correct: false
+            info: Adrenalin gehört zum schnellen Weg und ist nicht betroffen.
+        explanation: Fällt eine Stufe der Kette aus, kommt das Signal bei den späteren Stufen nicht an.
+      - type: single-choice
+        id: urteil-stress
+        text: Jona hat vor einem Vortrag fünf Minuten Stress und danach Ruhe. Mia hat seit Wochen jede Nacht Sorgen und kaum Erholung. Was stimmt?
+        options:
+          - text: Bei beiden ist Stress schädlich, weil der Körper dabei bloß Energie verbraucht.
+            correct: false
+            info: Kurzer Stress kann nützlich sein.
+          - text: Bei Jona ist die Reaktion nützlich, bei Mia droht Dauerstress zu schaden.
+            correct: true
             info: Ohne Erholung leiden Schlaf, Konzentration und Abwehr.
-          - text: Kurzer Stress kann die Konzentration schärfen.
-            correct: true
-            info: Der Körper stellt kurzzeitig mehr Energie bereit.
-          - text: Für Gefahr wie den Hund ist die Alarmreaktion nützlich.
-            correct: true
-            info: Sie bereitet Kampf oder Flucht vor.
+          - text: Bei beiden ist Stress nützlich, weil der Körper dabei viel Energie bereitstellt.
+            correct: false
+            info: Dauerstress ohne Erholung schadet.
+          - text: Nur bei Mia ist er nützlich, weil sie sich schon an den Stress gewöhnt hat.
+            correct: false
+            info: Gewöhnung schützt nicht vor den Folgen.
         explanation: Stress ist in kurzen Phasen nützlich. Dauerstress ohne Erholung schadet.
       - type: multiple-choice
         id: strategien
-        text: Selin schläft schlecht, hat Kopfschmerzen und fürchtet jede Arbeit. Welche Schritte passen?
+        text: Selin lernt nachts länger und erzählt niemandem von ihren Sorgen. Welche Gründe sprechen dagegen, dass das den Stress senkt?
         options:
-          - text: Niemandem davon erzählen und alles allein lösen.
-            correct: false
-            info: Wer Dauerstress hat, sollte sich Hilfe holen.
-          - text: Täglich draußen bewegen und Pausen einplanen.
-            correct: true
-            info: Bewegung und Erholung bauen Stress ab.
-          - text: Nachts länger lernen, damit weniger bleibt.
+          - text: Wer müde ist, hat automatisch weniger Stress.
             correct: false
             info: Wenig Schlaf verstärkt den Stress.
-          - text: Mit einer Vertrauensperson sprechen.
+          - text: Wenig Schlaf verstärkt den Stress.
             correct: true
-            info: Reden entlastet, und Hilfe zu holen ist kein Versagen.
+            info: Schlaf und Erholung bauen Stress ab.
+          - text: Mit einer Vertrauensperson zu sprechen, entlastet.
+            correct: true
+            info: Hilfe zu holen ist kein Versagen.
+          - text: Pausen und Bewegung verstärken den Stress, darum sollte sie darauf verzichten.
+            correct: false
+            info: Bewegung und Pausen bauen Stress ab.
         explanation: Pausen, Bewegung, Schlaf und Gespräche helfen. Bei Sorgen hilft auch die Nummer gegen Kummer, 116 111.

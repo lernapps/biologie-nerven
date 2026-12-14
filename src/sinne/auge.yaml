@@ -81,73 +81,100 @@ blocks:
         material:
           - type: labelled-figure
             image: images/auge-3d-poster.webp
-            alt: "Das rechte Auge, aufgeschnitten. 1 Hornhaut, die gewölbte Haut vorn rechts. 2 Linse, die hellgelbe Scheibe. 3 Glaskörper, die durchsichtige Füllung. 4 Netzhaut, die rot-orange Schicht an der Rückwand. 5 Sehnerv, der gelbe Strang hinten links."
+            alt: Das rechte Auge, aufgeschnitten. 1 Hornhaut, die gewölbte Haut vorn rechts. 2 Linse, die hellgelbe Scheibe. 3 Glaskörper, die durchsichtige Füllung. 4 Netzhaut, die rot-orange Schicht an der Rückwand. 5 Sehnerv, der gelbe Strang hinten links.
             caption: Das Auge mit fünf nummerierten Teilen.
             legend: false
             labels:
-              - { marker: "1", x: 87.9, y: 62, text: Hornhaut }
-              - { marker: "2", x: 76.3, y: 51.1, text: Linse }
-              - { marker: "3", x: 56.1, y: 56.6, text: Glaskörper }
-              - { marker: "4", x: 36.8, y: 62.2, text: Netzhaut }
-              - { marker: "5", x: 20, y: 34.8, text: Sehnerv }
-            source: "Bearbeitung von BodyParts3D (DBCLS), Version 4.0, abgerufen am 2026-12-13, CC BY 4.0; Rendering des Modells"
-            author: "The Database Center for Life Science (DBCLS), bearbeitet von Oliver Jägle"
+              - marker: "1"
+                x: 87.9
+                y: 62
+                text: Hornhaut
+              - marker: "2"
+                x: 76.3
+                y: 51.1
+                text: Linse
+              - marker: "3"
+                x: 56.1
+                y: 56.6
+                text: Glaskörper
+              - marker: "4"
+                x: 36.8
+                y: 62.2
+                text: Netzhaut
+              - marker: "5"
+                x: 20
+                y: 34.8
+                text: Sehnerv
+            source: Bearbeitung von BodyParts3D (DBCLS), Version 4.0, abgerufen am 2026-12-13, CC BY 4.0; Rendering des Modells
+            author: The Database Center for Life Science (DBCLS), bearbeitet von Oliver Jägle
             licence: CC-BY-SA-4.0
         pairsFrom: material
         explanation: Hornhaut und Linse bündeln das Licht, die Netzhaut nimmt es auf und der Sehnerv leitet es weiter.
       - type: single-choice
         id: kurzsichtig-deuten
-        text: Selins Augapfel ist etwas zu lang gebaut. Wo entsteht das scharfe Bild von der Tafel, und was sieht sie?
+        text: "Selin trägt eine Brille, weil ihr Augapfel etwas zu lang ist. Sie sagt: „Meine Brille macht mein Auge kürzer, darum sehe ich scharf.“ Was stimmt?"
         options:
-          - text: Vor der Netzhaut, Entferntes sieht sie unscharf.
+          - text: Die Brille drückt den Augapfel sanft zusammen, bis er wieder die richtige Länge hat.
+            correct: false
+            info: Eine Brille verändert den Augapfel nicht.
+          - text: Die Brille lenkt das Licht so, dass das Bild auf der Netzhaut liegt.
             correct: true
-            info: Das Licht wird zu früh gebündelt. Nahes liegt dichter und ist darum noch scharf.
-          - text: Hinter der Netzhaut, und alles sieht sie unscharf.
+            info: Die Gläser gleichen aus, dass das Licht im zu langen Auge zu früh gebündelt wird.
+          - text: Die Brille macht die Netzhaut empfindlicher für Licht, darum sieht Selin schärfer.
             correct: false
-            info: Das wäre bei einem zu kurzen Auge so.
-          - text: Auf der Netzhaut, und sie sieht trotzdem unscharf.
+            info: Die Netzhaut wird nicht verändert. Es ändert sich, wo das Bild entsteht.
+          - text: Die Brille lässt mehr Licht in das Auge fallen, darum wird das Bild schärfer.
             correct: false
-            info: Liegt das Bild genau auf der Netzhaut, sieht man scharf.
-        explanation: Bei einem zu langen Auge liegt der Brennpunkt vor der Netzhaut. Eine Brille mit nach innen gewölbten Gläsern gleicht das aus.
+            info: Mehr Licht macht ein Bild heller, aber nicht scharf.
+        explanation: Die Brille ändert den Weg des Lichts, nicht das Auge.
       - type: single-choice
         id: daemmerung
-        text: In der Dämmerung erkennt Jona Formen, aber die Farben der Fahrräder sind kaum zu unterscheiden. Wie erklärst du das?
+        text: Bei Jonas Cousin sind die Stäbchen der Netzhaut ausgefallen, die Zapfen sind gesund. Was fällt ihm auf?
         options:
-          - text: Die Linse ist im Dunkeln zu flach und lässt darum keine Farben mehr hindurch.
-            correct: false
-            info: Die Linse bündelt Licht, sie filtert keine Farben.
-          - text: Für Farben brauchen Zapfen mehr Licht, Stäbchen sehen nur hell und dunkel.
+          - text: Tagsüber sieht er Farben und scharf, in der Dämmerung kaum etwas.
             correct: true
-            info: Bei wenig Licht arbeiten vor allem die Stäbchen.
-          - text: Die Pupille ist weit, darum reicht das Licht für Farben leider nicht mehr aus.
+            info: Zapfen brauchen viel Licht, und in der Dämmerung arbeiten vor allem die Stäbchen.
+          - text: Tagsüber sieht er bloß hell und dunkel, in der Dämmerung sieht er normal.
             correct: false
-            info: Eine weite Pupille lässt mehr Licht herein, nicht weniger.
-        explanation: Für Farben und scharfes Sehen sind die Zapfen zuständig, und die brauchen mehr Licht.
+            info: Das wäre bei einem Ausfall der Zapfen so.
+          - text: In der Dämmerung sieht er Farben besser als andere, weil dann bloß Zapfen übrig sind.
+            correct: false
+            info: Zapfen brauchen viel Licht und arbeiten in der Dämmerung kaum.
+          - text: Er sieht schlecht, weil seine Pupille sich in der Dämmerung nicht weitet.
+            correct: false
+            info: Die Pupille ist gesund. Es fehlen die Zellen, die wenig Licht aufnehmen.
+        explanation: Zapfen sind für Farben und scharfes Sehen bei viel Licht da, Stäbchen für wenig Licht.
       - type: single-choice
         id: pupille-fall
-        text: Mia tritt aus dem dunklen Keller in die helle Sonne und blinzelt. Was ändert sich in ihrem Auge, und warum?
+        text: Bei Mia bleibt die Pupille immer weit, auch in der prallen Sonne. Was ist die wahrscheinliche Folge?
         options:
-          - text: Die Pupille wird weit, damit mehr Licht auf die Netzhaut gelangt.
+          - text: Sie sieht in der Sonne besonders gut, weil mehr Licht auf die Netzhaut ankommt.
             correct: false
-            info: Das geschieht im Dunkeln, nicht im Hellen.
-          - text: Die Linse wird dicker, damit das helle Bild schärfer auf der Netzhaut liegt.
+            info: Zu viel Licht blendet und kann die Netzhaut belasten.
+          - text: Sie sieht im Dunkeln schlechter, weil dann weniger Licht in ihr Auge hineinfällt.
+            correct: false
+            info: Eine weite Pupille lässt mehr Licht herein, nicht weniger.
+          - text: Ihre Linse wird dicker, damit das Bild auch bei dem hellen Licht schärfer wird.
             correct: false
             info: Die Linse ändert ihre Wölbung für Nähe und Ferne, nicht für die Helligkeit.
-          - text: Die Pupille wird eng, damit nicht zu viel Licht auf die Netzhaut fällt.
+          - text: Sie wird stark geblendet, weil die Pupille die Lichtmenge nicht begrenzt.
             correct: true
-            info: Die Regenbogenhaut regelt die Lichtmenge.
-        explanation: Die Pupille wird im Hellen eng und im Dunkeln weit.
+            info: Die Pupille regelt, wie viel Licht auf die Netzhaut fällt.
+        explanation: Die Pupille begrenzt im Hellen die Lichtmenge. Fällt das aus, wird man geblendet.
       - type: single-choice
         id: blinder-fleck-deuten
-        text: Warum bemerkst du im Alltag nicht, dass du an einer Stelle des Blickfelds nichts siehst?
+        text: Mia schließt ein Auge und schaut auf ein Kreuz. Ein Punkt daneben verschwindet. Mit beiden Augen offen sieht sie ihn immer. Wie erklärst du das?
         options:
-          - text: Das Gehirn ergänzt die Lücke aus der Umgebung, und das andere Auge sieht die Stelle mit.
-            correct: true
-            info: Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Dort fehlen Sinneszellen.
-          - text: Der blinde Fleck liegt in der Mitte der Netzhaut, wo wir am schärfsten sehen.
+          - text: Mit zwei Augen ist das Bild doppelt so hell, darum fällt der Punkt dann auf.
             correct: false
-            info: In der Mitte sitzen sehr viele Zapfen. Der blinde Fleck liegt seitlich.
-          - text: Der Sehnerv ersetzt die Sinneszellen an dieser Stelle.
+            info: Der Punkt ist nicht zu dunkel, er liegt auf einer Stelle ohne Sinneszellen.
+          - text: Das Gehirn blendet den Punkt aus, sobald beide Augen offen sind und sehen.
+            correct: false
+            info: Es ist umgekehrt. Mit zwei Augen sieht das Gehirn die Stelle.
+          - text: Der Punkt liegt bei einem Auge auf dem blinden Fleck, beim anderen nicht.
+            correct: true
+            info: Die Augen sehen die Stelle von verschiedenen Orten, und eines gleicht das andere aus.
+          - text: Mit zwei offenen Augen ersetzt der Sehnerv die fehlenden Sinneszellen am Rand.
             correct: false
             info: Der Sehnerv leitet nur weiter, er nimmt kein Licht auf.
-        explanation: Das Gehirn füllt die Lücke mit dem, was es um sie herum sieht.
+        explanation: Der blinde Fleck liegt dort, wo der Sehnerv das Auge verlässt. Das andere Auge sieht die Stelle mit.

@@ -5,7 +5,7 @@ pages: [reiz-reaktion, auge, ohr]
 selfAssessment:
   pages:
     - exercises:
-        - /sinne/reiz-reaktion/#legostein-ball
+        - /sinne/reiz-reaktion/#zeiten-vergleich
         - /sinne/reiz-reaktion/#nerv-durchtrennt
         - /sinne/reiz-reaktion/#ausfall-glied
     - exercises:

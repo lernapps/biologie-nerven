@@ -91,24 +91,18 @@ blocks:
     title: Übung
     blocks:
       - type: matching
-        id: synapse-teile
-        text: Ordne jedem Teil der Synapse im Bild seinen Namen zu.
-        material:
-          - type: labelled-figure
-            image: images/synapse-schema.webp
-            alt: "Eine Synapse im Schnitt. 1 Endknöpfchen, die große orange Zelle oben. 2 Bläschen, die kleine Blase oben im Endknöpfchen. 4 Botenstoffe, die dunklen Kügelchen. 5 Empfängerzelle, die grüne Zelle unten."
-            caption: Die Synapse mit vier nummerierten Teilen.
-            legend: false
-            labels:
-              - { marker: "1", x: 50, y: 40, text: Endknöpfchen }
-              - { marker: "2", x: 58, y: 22, text: Bläschen }
-              - { marker: "4", x: 87, y: 54, text: Botenstoffe }
-              - { marker: "5", x: 45, y: 88, text: Empfängerzelle }
-            source: "Servier Medical Art, Synapse (synapse_04.png), https://smart.servier.com; als WebP gespeichert"
-            author: Servier Medical Art
-            licence: CC-BY-4.0
-        pairsFrom: material
-        explanation: Die Bläschen im Endknöpfchen geben Botenstoffe ab, die Empfängerzelle fängt sie auf.
+        id: aufgabe-teil
+        text: Ordne jede Aufgabe dem Teil der Synapse zu.
+        pairs:
+          - left: Hier warten Botenstoffe in kleinen Blasen auf das Signal.
+            right: Bläschen
+          - left: Hier docken Botenstoffe an und lösen ein neues Signal aus.
+            right: Rezeptoren
+          - left: Durch diesen schmalen Raum zwischen den Zellen wandern die Botenstoffe.
+            right: Spalt
+        distractors:
+          - Zellkern
+        explanation: Die Bläschen geben Botenstoffe ab, die durch den Spalt wandern und an Rezeptoren der Empfängerzelle andocken.
       - type: single-choice
         id: rezeptoren-blockiert
         text: Ein Wirkstoff besetzt alle Rezeptoren einer Empfängerzelle, löst aber selbst kein Signal aus. Wie geht es an dieser Synapse weiter?
@@ -142,15 +136,18 @@ blocks:
         explanation: Der Abbau beendet das Signal. Fehlt er, bleibt das Signal an.
       - type: single-choice
         id: richtung
-        text: Mia vermutet, ein Signal könne an einer Synapse auch zurück in die sendende Zelle laufen. Was spricht dagegen?
+        text: Ein Forscher stellt sich eine Synapse vor, bei der Bläschen und Rezeptoren auf beiden Seiten des Spalts liegen. Was wäre die Folge?
         options:
-          - text: Der Spalt ist so schmal, dass nur eine Richtung hindurchpasst.
+          - text: Das Signal wäre schneller, weil die Botenstoffe kürzere Wege haben.
             correct: false
-            info: Ein Spalt hat keine Richtung. Die liegt in der Anordnung von Bläschen und Rezeptoren.
-          - text: Bläschen gibt es nur im Endknöpfchen, Rezeptoren nur in der Empfängerzelle.
+            info: Es geht nicht um den Weg, sondern um die Richtung.
+          - text: Nichts würde sich ändern, denn die Richtung legt der Spalt fest.
+            correct: false
+            info: Ein Spalt hat keine Richtung. Sie liegt in der Anordnung von Bläschen und Rezeptoren.
+          - text: Das Signal könnte in beide Richtungen weitergegeben werden.
             correct: true
-            info: Der Spalt wird nur von den Botenstoffen in einer Richtung überquert.
-          - text: Nerven leiten Signale grundsätzlich nur nach vorn, das ist ein festes Naturgesetz der Nerven.
+            info: Erst weil Bläschen nur auf einer und Rezeptoren nur auf der anderen Seite liegen, geht es in eine Richtung.
+          - text: Es entstünde gar kein Signal, weil sich die Botenstoffe gegenseitig aufheben.
             correct: false
-            info: Das ist keine Begründung. Die Richtung ergibt sich erst aus dem Bau der Synapse.
+            info: Botenstoffe heben sich nicht auf.
         explanation: Der Bau der Synapse legt die Richtung fest.

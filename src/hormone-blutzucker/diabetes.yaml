@@ -72,69 +72,68 @@ blocks:
           - text: Sein Blutzucker bleibt gleich, weil das Glukagon den Zucker im Blut sofort abbaut.
             correct: false
             info: Glukagon hebt den Blutzucker und senkt ihn nicht.
-          - text: Sein Blutzucker steigt und bleibt lange hoch, weil die Zellen ohne Insulin kaum Zucker aufnehmen.
+          - text: Sein Blutzucker steigt und bleibt hoch, weil ohne Insulin kaum Zucker in die Zellen kommt.
             correct: true
             info: Ohne Insulin geht der Zucker nicht aus dem Blut in die Zellen.
         explanation: Bei Typ 1 fehlt das Insulin, darum bleibt der Zucker im Blut.
       - type: number
         id: ke-rechnen
-        text: "Ein alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?"
+        text: Ein alter Plan nennt 3 BE zum Frühstück, Leas Plan nennt 3 KE. Wie viele Gramm Kohlenhydrate sind 3 BE mehr als 3 KE?
         answer: 6
         tolerance: 0
         unit: g
         mistakes:
           - answer: 36
-            message: "36 g sind 3 BE. Gefragt ist der Unterschied zu 3 KE."
+            message: 36 g sind 3 BE. Gefragt ist der Unterschied zu 3 KE.
           - answer: 30
-            message: "30 g sind 3 KE. Gefragt ist der Unterschied zu 3 BE."
+            message: 30 g sind 3 KE. Gefragt ist der Unterschied zu 3 BE.
           - answer: 0
             message: "BE und KE sind verschieden groß: 1 BE sind 12 g, 1 KE sind 10 g."
         explanation: 3 BE sind 36 g, 3 KE sind 30 g. Der Unterschied sind 6 g.
       - type: matching
         id: typen-vergleich
-        text: Ordne jede Aussage dem richtigen Typ zu.
+        text: Ordne jeden Befund dem richtigen Fall zu.
         pairs:
-          - left: Das Immunsystem zerstört die Insulin bildenden Zellen.
+          - left: Es gibt kein Insulin im Blut, die Zellen nehmen kaum Zucker auf.
             right: Typ 1
-          - left: Das Insulin ist da, aber die Zellen reagieren schlecht darauf.
+          - left: Insulin ist da, der Zucker bleibt trotzdem im Blut.
             right: Typ 2
-        explanation: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach.
+          - left: Nach dem Essen steigt der Zucker und sinkt dann wieder auf etwa 90 mg/dl.
+            right: kein Diabetes
+        distractors:
+          - Unterzucker
+        explanation: Bei Typ 1 fehlt das Insulin, bei Typ 2 wirkt es zu schwach, und ohne Diabetes regelt der Körper den Wert.
       - type: single-choice
         id: vorbeugen
-        text: In Noahs Familie gibt es Typ 2. Er sitzt viel, isst oft fett- und zuckerreich und hat Übergewicht. Was kann sein Risiko senken?
+        text: In Hannas und Noahs Familien gibt es Typ 2. Hanna bewegt sich täglich und isst ausgewogen. Noah sitzt viel, isst fett- und zuckerreich und hat Übergewicht. Wer hat vermutlich das geringere Risiko, und warum?
         options:
-          - text: Vorsorglich Insulin spritzen, damit die Bauchspeicheldrüse nichts tun muss.
-            correct: false
-            info: Insulin ist keine Vorsorge. Es wird nur bei Bedarf gespritzt.
-          - text: Nichts, denn Typ 2 liegt allein in der Familie.
+          - text: Beide gleich, weil das Risiko allein in der Familie liegt und sich nicht ändern lässt.
             correct: false
             info: Die Familie erhöht das Risiko, aber Bewegung und Ernährung zählen auch.
-          - text: Mehr Bewegung und ausgewogenes Essen verzögern den Beginn oft um Jahre.
+          - text: Noah, weil seine Bauchspeicheldrüse durch viel Insulin zunehmend besser trainiert wird.
+            correct: false
+            info: Übergewicht und Bewegungsmangel erhöhen das Risiko.
+          - text: Hanna, weil sie durch ihre tägliche Bewegung sicher nicht an Typ 2 erkranken wird, anders als Noah.
+            correct: false
+            info: Sicher schützen kann man sich nicht.
+          - text: Hanna, weil Bewegung und gutes Essen das Risiko senken, auch bei erblichem Risiko.
             correct: true
-            info: Das ist die wichtigste Vorbeugung gegen Typ 2.
+            info: Das verzögert den Beginn oft um Jahre.
         explanation: Man kann sich nicht sicher schützen, aber Bewegung und gutes Essen senken das Risiko.
-      - type: multiple-choice
-        id: typ2-urteil
-        text: "Jona sagt: „Typ 2 bekommt man nur vom Zuckeressen.“ Welche Fakten sprechen dagegen?"
-        options:
-          - text: Typ 2 entsteht, weil zu viel Insulin im Blut ist.
-            correct: false
-            info: Bei Typ 2 reagieren die Zellen schlecht auf Insulin. Es ist nicht zu viel davon die Ursache.
-          - text: Zu den Risiken gehören auch Bewegungsmangel und Übergewicht.
-            correct: true
-            info: Es gibt mehrere Risikofaktoren.
-          - text: Typ 2 ist ansteckend, deshalb ist es keine Frage der Ernährung.
-            correct: false
-            info: Diabetes ist nicht ansteckend.
-          - text: Auch Veranlagung in der Familie erhöht das Risiko.
-            correct: true
-            info: Nicht jeder Mensch ist gleich anfällig.
-        explanation: Typ 2 hat viele Ursachen. Nur Zucker zu essen erklärt es nicht.
-      - type: ordering
+      - type: single-choice
         id: unterzucker
-        text: Lea zittert und schwitzt, ist aber ansprechbar. Ihr Gerät zeigt 62 mg/dl. Bring die Schritte der Hilfe in die richtige Reihenfolge.
-        items:
-          - Lea nimmt schnell wirkenden Zucker, zum Beispiel Traubenzucker oder Saft.
-          - Nach etwa 15 Minuten misst sie noch einmal.
-          - Ist der Wert wieder normal, isst sie eine kleine Mahlzeit.
-        explanation: Zuerst muss der Blutzucker schnell steigen. Schokolade wäre falsch, denn Fett bremst die Aufnahme. Wer bewusstlos ist, braucht den Notruf 112.
+        text: Lea zittert und schwitzt, ist aber ansprechbar. Ihr Gerät zeigt 62 mg/dl. Jona gibt ihr ein Stück Schokolade. Was ist daran nicht gut, und was wäre besser?
+        options:
+          - text: Nichts, denn Schokolade hat viel Zucker und wirkt darum am schnellsten.
+            correct: false
+            info: Fett bremst die Aufnahme des Zuckers.
+          - text: Lea darf jetzt nichts essen und muss ruhig warten, bis der Notarzt eintrifft.
+            correct: false
+            info: Den Notruf 112 braucht, wer bewusstlos ist. Lea ist ansprechbar.
+          - text: Das Fett bremst die Aufnahme. Traubenzucker oder Saft wirken schneller.
+            correct: true
+            info: Zuerst muss der Blutzucker schnell steigen.
+          - text: Schokolade lässt den Blutzucker zu hoch steigen, darum wäre ein Brot besser.
+            correct: false
+            info: Ein Brot wirkt langsam. Zuerst braucht Lea schnell wirkenden Zucker.
+        explanation: Erst schnell wirkender Zucker, nach etwa 15 Minuten neu messen, dann eine kleine Mahlzeit.

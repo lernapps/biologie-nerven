@@ -75,46 +75,51 @@ blocks:
           - left: Selin schreckt auf, ihr Herz rast sofort und die Hände zittern noch Minuten später.
             right: beide nacheinander
         explanation: Was in Sekundenbruchteilen und gezielt geschieht, läuft über Nerven. Was langsam und lange wirkt, über Hormone. Beim Schreck folgen beide aufeinander.
+        distractors:
+          - die Muskeln allein
       - type: single-choice
         id: nerven-langsam
-        text: Jona sagt, Hormone seien einfach langsame Nerven. Was stimmt daran nicht?
+        text: Ein Forscher spritzt ein Hormon in eine Armvene. Nach etwa einer Minute reagieren Zellen im ganzen Körper, die den passenden Rezeptor haben. Was schließt er daraus?
         options:
-          - text: Hormone sind schneller als Nerven, weil sie direkt im Blut schwimmen und nicht umgeleitet werden.
+          - text: Das Hormon läuft in den Nerven vom Arm aus zu allen anderen Organen im Körper.
             correct: false
-            info: Nerven sind meist deutlich schneller.
-          - text: Hormone laufen mit dem Blut zu allen Zellen mit Rezeptor, nicht an Nerven.
+            info: Hormone laufen mit dem Blut, nicht in Nerven.
+          - text: Das Hormon wirkt bloß am Arm, weil es genau dort in die Vene gespritzt wurde.
+            correct: false
+            info: Das Blut verteilt es im ganzen Körper.
+          - text: Hormone wirken schneller als Nerven, weil sie schon nach einer Minute wirken.
+            correct: false
+            info: Nerven wirken in Sekundenbruchteilen. Eine Minute ist langsam.
+          - text: Das Blut verteilt das Hormon, es wirkt dort, wo Zellen den Rezeptor haben.
             correct: true
-            info: Es ist ein anderer Weg und ein anderes Prinzip, nicht nur ein anderes Tempo.
-          - text: Hormone wirken nur im Gehirn, weil sie dort allein gebildet und gespeichert werden.
-            correct: false
-            info: Hormondrüsen sitzen im ganzen Körper und die Hormone wirken über das Blut an vielen Organen.
+            info: Der Weg über das Blut macht Hormone langsamer als Nerven, aber breit wirksam.
         explanation: Nerven und Hormone unterscheiden sich im Weg, nicht nur im Tempo.
       - type: number
         id: nervenweg
-        text: "Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?"
+        text: Ein Axon ist 0,3 m lang. Ein Signal läuft in einer markhaltigen Faser mit 100 m/s und in einer marklosen mit 1 m/s. Wie viele Millisekunden länger braucht das Signal in der marklosen Faser?
         answer: 297
         tolerance: 1
         unit: ms
         mistakes:
           - answer: 300
-            message: "300 ms braucht das Signal in der marklosen Faser insgesamt. Gefragt ist der Unterschied zur markhaltigen."
+            message: 300 ms braucht das Signal in der marklosen Faser insgesamt. Gefragt ist der Unterschied zur markhaltigen.
           - answer: 3
-            message: "3 ms braucht das Signal in der markhaltigen Faser. Gefragt ist, wie viel länger die marklose braucht."
+            message: 3 ms braucht das Signal in der markhaltigen Faser. Gefragt ist, wie viel länger die marklose braucht.
         explanation: Markhaltig 0,3 m durch 100 m/s gleich 3 ms, marklos 0,3 m durch 1 m/s gleich 300 ms. Das sind 297 ms Unterschied.
-      - type: multiple-choice
+      - type: single-choice
         id: zusammen
-        text: Welche Aussagen beschreiben, wie Nerven und Hormone zusammenwirken?
+        text: Bei einem Versuch wird die Verbindung zwischen Hypothalamus und Hypophyse unterbrochen. Was fällt aus?
         options:
-          - text: Das Gehirn regt über den Hypothalamus die Hypophyse an.
-            correct: true
-            info: So löst ein Nervensignal eine Hormonwirkung aus.
-          - text: Hormone leiten Signale in Nervenzellen weiter.
+          - text: Das Blut kann dann keine Hormone mehr zu den Organen des Körpers transportieren.
             correct: false
-            info: Nervenzellen leiten ihre Signale selbst weiter.
-          - text: Beide Systeme wirken immer getrennt.
-            correct: false
-            info: Es gibt Schaltstellen, an denen sie zusammenarbeiten.
-          - text: Die Hypophyse steuert andere Hormondrüsen.
+            info: Das Blut transportiert weiter. Es fehlt das Signal an die Hypophyse.
+          - text: Das Gehirn kann die Hypophyse nicht mehr anregen, darum fehlen deren Signale.
             correct: true
-            info: Sie ist eine Art Schaltstelle für weitere Drüsen.
+            info: So löst ein Signal aus dem Gehirn sonst eine Hormonwirkung aus.
+          - text: Nichts, denn sämtliche Hormone werden unabhängig vom Gehirn gebildet und ins Blut abgegeben.
+            correct: false
+            info: Das Gehirn steuert über Hypothalamus und Hypophyse weitere Drüsen.
+          - text: Die Nerven zu den Armen und Beinen fallen aus, und es ist keine Bewegung mehr möglich.
+            correct: false
+            info: Das sind andere Nerven. Gestört ist die Verbindung zur Hypophyse.
         explanation: "Das Gehirn verbindet beide Systeme: Nerven regen Drüsen an, und die Drüsen geben Hormone ab."
