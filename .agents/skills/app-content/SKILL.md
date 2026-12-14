@@ -17,19 +17,16 @@ Die Karte wird nicht geändert; Funde gehen an den Orchestrator.
 
 ## Competencies
 
-Die Ids und „Ich kann …“-Sätze stehen in der Karte (nicht umformulieren). Seite = Datei in `src/<kapitel>/<id>.yaml`.
-- Kapitel `sinne`: `reiz-reaktion` (Seite `reiz-reaktion`), `auge-und-ohr` (Seiten `auge` und `ohr`).
-- Kapitel `nerven-synapse-sucht`: Recap (`tierzelle-pflanzenzelle`, `rauchen`), `nervenzelle`, `synapse`, `sucht`.
-- Kapitel `hormone-blutzucker`: Recap (`herz-und-blutkreislauf`), `hormone`, `blutzuckerregulation`, `diabetes`.
-- Kapitel `zusammenspiel-stress`: `hormon-und-nervensystem`, `stressreaktion`.
-Übungs-Ids stehen in der Tabelle `.vibe/research/struktur-funktion.md` (Teil | Bau | Funktion | Grund | Stelle | Übung).
+Ids und „Ich kann …“-Sätze stehen in der Karte (`https://lernapps.net/apps/map/biologie.json`), nicht umformulieren. Seite = Datei `src/<kapitel>/<seite>.yaml`, in `chapter.yaml` gelistet.
+- `sinne`: `reiz-reaktion` (Seite `reiz-reaktion`), `auge-und-ohr` (zwei Seiten `auge` und `ohr`).
+- `nerven-synapse-sucht`: Recap `das-brauchst-du` (tierzelle-pflanzenzelle, rauchen), `nervenzelle`, `synapse`, `sucht`.
+- `hormone-blutzucker`: Recap `das-brauchst-du` (herz-und-blutkreislauf), `hormone`, `blutzuckerregulation`, `diabetes`.
+- `zusammenspiel-stress`: `hormon-und-nervensystem`, `stressreaktion`.
+Übungs-Ids und die Zuordnung Teil, Bau, Funktion, Grund, Stelle, Übung stehen je Seite in `.vibe/research/struktur-funktion.md`.
 
 ## Content structure
 
-Jede Seite: `ziel` (was du kannst, mit Frage) → `einstieg` (Versuch, Fall oder Beobachtung) → `erklaerung` (Bild mit
-Legende, Text „Bau → Aufgabe, weil …“, Definitionen) → `merke` → `uebung` → `ausblick`. Erst die ganze Erklärung, dann
-die Übungen (Nachtrag 7). Höchstens 350 Wörter Lesetext je Seite im Sinne der Prüfung. Figuren der Klasse 7b: Jona,
-Selin, Mia, Frau Berg.
+Jede Seite: `ziel` (Figur der Klasse 7b mit Frage, „Nach dieser Seite kannst du …“) → `einstieg` (Versuch, Fall oder Bild, wo es passt) → `erklaerung` (Bild mit Legende oder Komponente, Text „Bau → Aufgabe, weil …“, `definition`-Blöcke) → `merke` (Kasten) → `uebung`. Erst die ganze Erklärung, dann die Übungen. Höchstens 350 Wörter Lesetext und 350 Wörter in Aufgaben und Rückmeldungen je Seite (`explainer-text-load`). Figuren: Jona, Selin, Mia, Frau Berg (Klasse 7b); Tom (Mias Onkel), Lea (Selins Cousine, 13); Fälle zu Sucht nennen keine Kinder der Klasse beim Namen. Texte mit „: “ in Anführungszeichen setzen (`.vibe/research/werkzeug/yaml-doppelpunkt.py` tut das).
 
 ## Terminology
 
@@ -40,27 +37,23 @@ unter 100 mg/dl“. Nervenleitung markhaltig: „über 100 m/s“.
 
 ## Exercise patterns
 
-Beschrieben im Plan („Content method“): Teile und Aufgaben (`labelled-figure`, `matching`), Kette und Weg
-(`SignalKette`, `ordering`), Versuch mit Messwerten (`number`), Deuten (Kurve, `single-choice`), Modell anwenden,
-Bewerten am Fall (`sucht`, `diabetes`, `stressreaktion`), Vergleichen (`table` mit 3 Spalten). Mindestens die Hälfte der
-Übungen je Seite verlangt Anwenden, Erklären oder Deuten; keine Übung ist ohne die Seite lösbar. Typische Fehler der
-Prüfer: richtige Option die längste oder freundlichste; Wörter der Frage in der richtigen Option; Regel im Aufgabentext;
-„immer/nie“ nur in falschen Optionen; absurde Ablenker; richtige Option meist an Platz 1.
-Keine Übung fragt nach eigenem Konsum oder eigener Krankheit.
+- Teile benennen: `matching` mit `labelled-figure` als `material`, `legend: false`, `pairsFrom: material` (auge, ohr, nervenzelle, synapse, hormone).
+- Kette ordnen: `ordering` mit neuem Fall (ohr, hormone, blutzucker, diabetes, stress).
+- Fälle deuten und Vorhersagen: `single-choice` mit Fehlvorstellungen als Ablenkern, jede Option mit `info`.
+- Rechnen mit Einheit: `number` mit `mistakes` (reiz-reaktion Tim, nervenzelle Signal, hormon-und-nervensystem Nervenweg, diabetes KE und BE).
+- Bewerten am Fall: `multiple-choice` mit Fakten als Gründen, keine Frage nach eigenem Konsum oder eigener Krankheit (sucht, diabetes, stress).
+- Regeln zur Prüfung: die richtigen Optionen stehen an wechselnden Plätzen, nie durchgehend die längste; `python3 -I .vibe/research/werkzeug/pruefen-uebungen.py` zeigt Verstöße.
 
 ## Figures
 
-Frei lizenzierte Zeichnungen zuerst (Servier CC BY 4.0, Commons, NIH BioArt), Beschriftung deutsch über
-`labelled-figure`, nicht im Bild. Eigene Zeichnungen CC BY-SA 4.0, Urheber Oliver Jägle. 3D (BodyParts3D, CC BY 4.0)
-als `model` von `labelled-figure` mit Datei `src/models/<name>.glb` und `<name>.yaml`. Körperumriss: Ebenen
-`ebene-nerven` (Linie #3d4a5c, Füllung #d5dbe5, Linie mit Knoten) und `ebene-hormone` (Linie #6b5a00, Füllung #f4e88a,
-Tropfen). Signalpfeil Nerv gestrichelt #3d4a5c, Hormonpfeil Strich-Punkt #6b5a00. Kein Text im SVG.
+- Komponenten in `src/components/` (je `.vue`, `.ts`, `.test.ts`, mit `nojs`-Text): `SignalKette` (wachsende Kette, optional zweiter Weg, Lupe), `Reaktionstest`, `BlinderFleck`, `Blutzuckerkurve`, `Regelkreis`, `Koerperumriss` (Ebenen skelett, muskeln, verdauung, atmung, kreislauf, nerven, hormone; Herkunft biologie-kreislauf, eigene Zeichnung CC BY-SA 4.0 Oliver Jägle).
+- Farben: Nerven #3d4a5c (dunkel #b4c0d4), Hormone #6b5a00 (dunkel #e6d56e); Signalpfeil Nerv gestrichelt, Hormonpfeil Strich-Punkt.
+- Fremde Bilder (Servier Medical Art CC BY 4.0: Nervenzelle, Synapse, Ohr) mit `source`, `author`, `licence`. 3D als `model:` von `labelled-figure`: `src/models/auge.glb` (BodyParts3D) und `src/models/ohr.glb` (Z-Anatomy), je mit Nachweis `<name>.yaml`; Poster ist ein Rendering der ersten Ansicht, Marker mit `node`. Bau der Modelle: `.vibe/research/werkzeug/auge3d*.mjs`, `ohr3d*`.
+- Kein Text im SVG; Beschriftung über Legende.
 
 ## Sources
 
-Je Seite geöffnete Quellen aus `.vibe/research/fakten-kap1-2.md` und `fakten-kap3-4.md`; Wikipedia nie allein.
-Ungeprüftes bleibt draußen, bis es belegt ist (Liste dort und im Plan unter Notes). Hilfen: Nummer gegen Kummer 116 111,
-rauchfrei 0800 8 31 31 31, Zeiten vor der Veröffentlichung prüfen. Bildnachweise: `.vibe/research/bilderliste.md`.
+Je Seite geöffnete Quellen in `.vibe/research/fakten-kap1-2.md` und `fakten-kap3-4.md` (mit der Liste des Ungeprüften), `src/app.yaml` unter `sources`. Wikipedia nie allein. Ungeprüftes bleibt draußen: Verstärkungszahlen des Mittelohrs, Weitsichtigkeit, Schlüssel-Schloss als wörtliche Schulbuchquelle, Regelkreis-Begriffe (Sollwert, Fühler, Regler als Schulwissen), die Dreiteilung Genuss/Gewöhnung/Sucht (als vereinfachtes Schulmodell gekennzeichnet). Hilfen: Nummer gegen Kummer 116 111 (Mo-Sa 14-20 Uhr), rauchfrei-info.de 0800 8 31 31 31, Telefonseelsorge 116 123; Zeiten vor jeder Veröffentlichung prüfen. Bildnachweise: `.vibe/research/bilderliste.md`.
 
 ## Adding a chapter or round
 

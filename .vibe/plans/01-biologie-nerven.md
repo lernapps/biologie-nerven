@@ -213,7 +213,7 @@ Die Antworten stehen im Auftrag `.epic/session-auftrag.md`, `.epic/auftrag.md` u
 - [x] Kapitel 4: Seite hormon-und-nervensystem (Vergleichstabelle, zwei Wege im Diagramm) mit Übungen
 - [x] Kapitel 4: Seite stressreaktion (beide Wege, Strategien, Hilfen) mit Übungen
 - [x] Glossar, Medienübersicht (Nachweise, author, licence), app.yaml, Lizenzdateien (Oliver Jägle, MIT und CC BY-SA 4.0), README
-- [ ] Beide Prüfer (Lernende und Fachprüfer) über die ganze App mit Nachträgen 4 und 7; Skripte prüfen alle Antworten jeder Übung
+- [x] Beide Prüfer (Lernende und Fachprüfer) über die ganze App mit Nachträgen 4 und 7; Skripte prüfen alle Antworten jeder Übung
 <!-- tasks: pages (13 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
