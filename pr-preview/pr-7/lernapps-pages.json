@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "strand": "biologie/mensch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "sinne/reiz-reaktion/",
+      "title": "Reiz und Reaktion",
+      "competencies": [
+        "reiz-reaktion"
+      ]
+    },
+    {
+      "path": "sinne/auge/",
+      "title": "Das Auge",
+      "competencies": [
+        "auge-und-ohr"
+      ]
+    },
+    {
+      "path": "sinne/ohr/",
+      "title": "Das Ohr",
+      "competencies": [
+        "auge-und-ohr"
+      ]
+    },
+    {
+      "path": "nerven-synapse-sucht/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "biologie/tierzelle-pflanzenzelle",
+        "biologie/rauchen"
+      ]
+    },
+    {
+      "path": "nerven-synapse-sucht/nervenzelle/",
+      "title": "Die Nervenzelle",
+      "competencies": [
+        "nervenzelle"
+      ]
+    },
+    {
+      "path": "nerven-synapse-sucht/synapse/",
+      "title": "Die Synapse",
+      "competencies": [
+        "synapse"
+      ]
+    },
+    {
+      "path": "nerven-synapse-sucht/sucht/",
+      "title": "Sucht",
+      "competencies": [
+        "sucht"
+      ]
+    },
+    {
+      "path": "hormone-blutzucker/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "biologie/herz-und-blutkreislauf"
+    },
+    {
+      "path": "hormone-blutzucker/hormone/",
+      "title": "Hormone",
+      "competencies": [
+        "hormone"
+      ]
+    },
+    {
+      "path": "hormone-blutzucker/blutzuckerregulation/",
+      "title": "Regulation des Blutzuckers",
+      "competencies": [
+        "blutzuckerregulation"
+      ]
+    },
+    {
+      "path": "hormone-blutzucker/diabetes/",
+      "title": "Diabetes",
+      "competencies": [
+        "diabetes"
+      ]
+    },
+    {
+      "path": "zusammenspiel-stress/hormon-und-nervensystem/",
+      "title": "Hormonsystem und Nervensystem im Vergleich",
+      "competencies": [
+        "hormon-und-nervensystem"
+      ]
+    },
+    {
+      "path": "zusammenspiel-stress/stressreaktion/",
+      "title": "Die Stressreaktion",
+      "competencies": [
+        "stressreaktion"
+      ]
+    }
+  ]
+}
